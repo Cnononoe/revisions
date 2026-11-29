@@ -31,6 +31,9 @@ header.top .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding
 header.top .brand{font:700 20px Literata,serif;color:#fff;text-decoration:none;margin-right:auto}
 header.top a.nv{color:#fff;opacity:.8;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
 header.top a.nv.on{opacity:1;background:rgba(255,255,255,.14)}
+.mmw{position:relative;left:50%;transform:translateX(-50%);padding:10px;max-width:none}
+@media print{.mmw{left:0;transform:none;width:100%!important}}
+ul.mml{list-style:none;padding-left:0;margin:0}ul.mml ul{list-style:none;padding-left:18px;border-left:2px solid var(--c,#ccc);margin:4px 0 8px 6px}ul.mml>li{--c:#16171b;margin:0 0 12px}.mm1{display:inline-block;background:var(--c);color:#fff;font-weight:700;padding:4px 12px;border-radius:999px}.mm2{font-weight:700;color:var(--c)}.mm3{color:var(--soft,#555)}ul.mml li li{margin:3px 0}
 mark{background:#ffe27a;padding:0 2px;border-radius:3px}
 @media(max-width:600px){#srch{order:9;width:100%}#sq{width:100%!important}}
 header.top a.add{background:#fff;color:#16171b;opacity:1}
@@ -207,14 +210,14 @@ function vMatiere(id){
 }
 
 /* ---------- un cours ---------- */
-const TABS=[['fiche','Fiche'],['cours','Cours'],['quiz','Quiz'],['redac','Rédaction'],['cartes','Cartes'],['progres','Progrès']];
+const TABS=[['fiche','Fiche'],['carte','Carte mentale'],['cours','Cours'],['quiz','Quiz'],['redac','Rédaction'],['cartes','Cartes'],['progres','Progrès']];
 async function vCourse(id,tab){
  const c=await getCourse(id);if(!c){app.innerHTML='<p class="empty">Cours introuvable.</p><a class="btn" href="#home">Retour</a>';return}
  const p=getProg(id);app.style.setProperty('--c',mcol(c.matiere));
  app.innerHTML=`<a class="crumb meta" href="#m/${esc(c.matiere)}">← ${esc(mat(c.matiere).nom)}</a><div style="margin-top:6px"><h1>${esc(c.titre)}</h1><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${masteryOf(p)} %</span>${c.enrichi?` <span class="badge">enrichi le ${esc(c.enrichi)}</span>`:''}</div>
  <nav class="tabs">${TABS.map(([k,l])=>`<a href="#c/${esc(id)}/${k}" class="${k===tab?'on':''}">${l}</a>`).join('')}</nav><div id="tb"></div>`;
  const tb=$('#tb');
- if(tab==='fiche')renderFiche(tb,c);else if(tab==='cours')renderCours(tb,c);else if(tab==='quiz')renderQuizList(tb,c,p);else if(tab==='redac')renderRedac(tb,c,p);else if(tab==='cartes')renderCartes(tb,c,p);else renderProgres(tb,c,p);
+ if(tab==='fiche')renderFiche(tb,c);else if(tab==='carte')renderCarte(tb,c);else if(tab==='cours')renderCours(tb,c);else if(tab==='quiz')renderQuizList(tb,c,p);else if(tab==='redac')renderRedac(tb,c,p);else if(tab==='cartes')renderCartes(tb,c,p);else renderProgres(tb,c,p);
 }
 function fit(){if(!matchMedia('(min-width:840px)').matches)return;document.querySelectorAll('.page.fix').forEach(pg=>{let f=9.2;pg.style.fontSize=f+'pt';while(pg.scrollHeight>pg.clientHeight+1&&f>6.6){f-=.15;pg.style.fontSize=f+'pt'}})}
 function renderFiche(tb,c){
@@ -226,6 +229,50 @@ function renderFiche(tb,c){
  $('#pr').onclick=()=>{try{window.print()}catch(e){toast('Impression indisponible ici.')}};
  fit();if(document.fonts)document.fonts.ready.then(fit);
 }
+/* ---------- carte mentale ---------- */
+const court=(t,n=46,keep)=>{t=strip(String(t||'')).replace(/\*\*/g,'').replace(/^(\d+[.)]|ch\.?\s*\d+\s*:|chapitre\s*\d+\s*:)\s*/i,'').trim();
+ const cut=keep?-1:t.search(/ : | ; |\. |, (?=[a-zà-ÿ]{4,})/);if(cut>5&&cut<n)t=t.slice(0,cut);return t.length>n?t.slice(0,n-1).replace(/\s+\S*$/,'')+'…':t};
+function mindTree(c){
+ if(c.carteMentale&&Array.isArray(c.carteMentale.branches))return {t:c.carteMentale.centre||c.titre,k:(c.carteMentale.branches||[]).map(b=>({t:b.titre,k:(b.items||[]).map(i=>typeof i==='string'?{t:i,k:[]}:{t:i.t,k:(i.sous||[]).map(x=>({t:x,k:[]}))})}))};
+ const br=(c.chapitres||[]).map(ch=>{const subs=[];let cur=null;
+  const pushLeaf=t=>{t=court(t,64,true);if(!t)return;if(!cur){cur={t:'',k:[]};subs.push(cur)}if(cur.k.length<4)cur.k.push({t,k:[]})};
+  if(ch.html){const d=new DOMParser().parseFromString('<div>'+ch.html+'</div>','text/html');
+   d.body.querySelectorAll('h3,h4,h5,h6,li,b,strong').forEach(e=>{if(/^H/.test(e.tagName)){cur={t:court(e.textContent),k:[]};subs.push(cur)}else if(e.tagName==='LI')pushLeaf(e.textContent);else if(!e.closest('li')&&cur&&cur.k.length<2)pushLeaf(e.textContent)})}
+  else String(ch.contenu||'').split('\n').forEach(l=>{const h=l.match(/^#{2,6}\s+(.*)/);if(h){cur={t:court(h[1]),k:[]};subs.push(cur);return}const li=l.match(/^\s*(?:[-*]|\d+[.)])\s+(.*)/);if(li)pushLeaf(li[1]);else if(/\*\*/.test(l)&&!/^\|/.test(l)){const b=l.match(/\*\*(.+?)\*\*/);if(b&&cur&&cur.k.length<2)pushLeaf(b[1])}});
+  let k=subs.filter(x=>x.t||x.k.length);const loose=k.filter(x=>!x.t).flatMap(x=>x.k);k=k.filter(x=>x.t);
+  if(!k.length)k=loose;else if(loose.length&&k.length<6)k.unshift(...loose.slice(0,2));
+  return {t:court(ch.titre,40),k:k.slice(0,6)}});
+ return {t:c.titre,k:br}}
+function mindSVG(tree,colorOf,deep){
+ const tl=court(tree.t,30),cw=Math.max(110,tl.length*8.4+26);
+ const LH=deep?26:34,GAP=.7,W=[0,cw/2+34,deep?250:260,250],MAX=[0,32,deep?34:40,58],CW=[0,7.7,7.3,6.6];
+ if(!deep)tree={...tree,k:tree.k.map(b=>({...b,k:b.k.map(x=>({...x,k:[]}))}))};
+ const lv=n=>n.k&&n.k.length?n.k.reduce((a,x)=>a+lv(x),0):1;const tw=(t,d)=>t.length*CW[d];
+ const half=[[],[]],tot=[0,0];tree.k.forEach((b,i)=>{const sd=tot[0]<=tot[1]?0:1;half[sd].push({b,i});tot[sd]+=lv(b)+GAP});
+ const H=Math.max(tot[0],tot[1])*LH+30;const ext=deep?W[1]+W[2]+W[3]+MAX[3]*CW[3]+10:W[1]+W[2]+MAX[2]*CW[2]+10;let L='',T='';
+ let mn=-cw/2-10,mx=cw/2+10;const node=(n,d,y0,side,xp,col)=>{const leaf=!(n.k&&n.k.length);const t=court(n.t,leaf?58:MAX[d],leaf);const far=xp+side*W[d]+side*(tw(t,Math.min(d,3))+(d===1?14:4));mn=Math.min(mn,far);mx=Math.max(mx,far);const x=xp+side*W[d];const y=y0+lv(n)*LH/2;
+  let yy=y0;(n.k||[]).forEach(ch=>{const cy=node(ch,d+1,yy,side,x,col);yy+=lv(ch)*LH;const xa=x+side*(tw(t,d)+(d===1?14:6)),xb=x+side*W[d+1]-side*4;
+   L+=`<path d="M${xa} ${y}C${(xa+xb)/2} ${y} ${(xa+xb)/2} ${cy} ${xb} ${cy}" fill="none" stroke="${col}" stroke-opacity=".5" stroke-width="${d===1?2:1.3}"/>`});
+  const anc=side>0?'start':'end';
+  if(d===1){const w=tw(t,1)+18;T+=`<g data-f="${tree.k.indexOf(n)}" style="cursor:pointer"><rect x="${side>0?x-6:x-w+6}" y="${y-13}" width="${w}" height="26" rx="13" fill="${col}"/><text x="${x+side*3}" y="${y+4.5}" text-anchor="${anc}" fill="#fff" font-weight="700" font-size="13">${esc(t)}</text></g>`}
+  else T+=`<text x="${x}" y="${y+4}" text-anchor="${anc}" fill="${d===2?col:'#3a3b40'}" font-weight="${d===2?700:400}" font-size="${d===2?12.5:11.5}">${esc(t)}</text>`;
+  return y};
+ half.forEach((arr,si)=>{const side=si===0?1:-1;let y=(H-arr.reduce((a,z)=>a+lv(z.b)+GAP,0)*LH)/2;
+  arr.forEach(({b,i})=>{const col=colorOf(i);const by=node(b,1,y,side,0,col);y+=(lv(b)+GAP)*LH;
+   L+=`<path d="M${side*cw/2} ${H/2}C${side*(cw/2+10)} ${H/2} ${side*(cw/2)} ${by} ${side*(W[1]-8)} ${by}" fill="none" stroke="${col}" stroke-width="3" stroke-opacity=".75"/>`})});
+ mn-=12;mx+=12;return `<svg viewBox="${mn} 0 ${mx-mn} ${H}" style="width:100%;height:auto;display:block;font-family:Inter,sans-serif" role="img" aria-label="Carte mentale : ${esc(tree.t)}">${L}${T}<rect x="${-cw/2}" y="${H/2-22}" width="${cw}" height="44" rx="12" fill="#16171b"/><text x="0" y="${H/2+5}" text-anchor="middle" fill="#fff" font-weight="800" font-size="15" font-family="Literata,serif">${esc(tl)}</text></svg>`}
+function mindList(tree,colorOf){const li=(n,d)=>`<li${d===1?` style="--c:${colorOf(tree.k.indexOf(n))}"`:''}><span class="mm${d}">${esc(n.t)}</span>${n.k&&n.k.length?'<ul>'+n.k.map(x=>li(x,d+1)).join('')+'</ul>':''}</li>`;
+ return `<ul class="mml">${tree.k.map(b=>li(b,1)).join('')}</ul>`}
+function renderCarte(tb,c){
+ const tree=mindTree(c);if(!tree.k.length){tb.innerHTML='<p class="empty">Pas encore de chapitres pour ce cours.</p>';return}
+ const pal=['#b3121f','#0b4f8a','#11734b','#a05a00','#6b2fa3','#0e7c86','#c2185b','#16171b'];const colorOf=i=>pal[((i%pal.length)+pal.length)%pal.length];
+ let focus=-1,mode=matchMedia('(max-width:700px)').matches?'liste':'carte';
+ const draw=()=>{const t=focus<0?tree:{t:tree.k[focus].t,k:tree.k[focus].k.map(x=>({...x,k:x.k}))};const cf=focus<0?colorOf:()=>colorOf(focus);
+  tb.innerHTML=`<div class="chips noprint"><button class="chip${focus<0?' on':''}" data-f="-1">Tout le cours</button>${tree.k.map((b,i)=>`<button class="chip${focus===i?' on':''}" data-f="${i}" style="border-left:4px solid ${colorOf(i)}">${esc(b.t)}</button>`).join('')}</div>
+  <div class="chips noprint"><button class="btn${mode==='carte'?' pri':''}" data-m="carte">Carte</button><button class="btn${mode==='liste'?' pri':''}" data-m="liste">Plan</button><button class="btn ghost" id="mpr">Imprimer</button>${c.carteMentale?'':'<span class="meta" style="align-self:center">Construite automatiquement à partir du cours.</span>'}</div>
+  ${mode==='carte'?`${focus<0?'<p class="meta noprint">Clique sur un chapitre pour voir son détail.</p>':''}<div class="card mmw" id="mmw">${mindSVG(t,cf,focus>=0)}</div>`:`<div class="card">${mindList(t,cf)}</div>`}`;
+  tb.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{if(focus>=0&&b.tagName==='g')return;focus=+b.dataset.f;draw()});const w=$('#mmw');if(w){const sv=w.querySelector('svg');const vw=+sv.getAttribute('viewBox').split(' ')[2];w.style.width='min('+(vw+24)+'px, calc(100vw - 24px))';if(matchMedia('(max-width:700px)').matches){w.style.overflowX='auto';sv.style.width=vw*.8+'px'}}tb.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;draw()});$('#mpr').onclick=()=>print()};
+ draw()}
 function renderCours(tb,c){
  const dv=(c.divergences||[]).length?`<div class="note"><b>Cours de la prof et cours de référence comparés</b><ul>${c.divergences.map(d=>'<li>'+inl(esc(d))+'</li>').join('')}</ul></div>`:'';
  tb.innerHTML=dv+(c.chapitres||[]).map((ch,i)=>`<details class="ch"${i===0?' open':''}><summary>${esc(ch.titre)}</summary><div class="in">${ch.html?ch.html:md(ch.contenu)}</div></details>`).join('')+(c.source==='reference'?'<div class="note">Cours rédigé d’après le programme national, sans tes photos : vérifie-le avec ton cours.</div>':'');
