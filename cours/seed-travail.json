@@ -205,6 +205,121 @@
      "explication": "Elle est interdite, sous peine de 3 750 € d'amende."
     }
    ]
+  },
+  {
+   "titre": "Mini cas pratiques (n° 1)",
+   "questions": [
+    {
+     "q": "Un salarié à 35 h effectue 45 h sur une semaine civile, sans accord collectif particulier. Combien d'heures supplémentaires, et quelles majorations ?",
+     "options": [
+      "10 h : 8 à +25 %, puis 2 à +50 %",
+      "10 h : toutes à +25 %",
+      "5 h : toutes à +25 %",
+      "10 h : toutes à +50 %"
+     ],
+     "bonne": 0,
+     "explication": "45 h − 35 h = 10 h. Sans accord, les 8 premières heures sont majorées de 25 %, puis les suivantes de 50 %."
+    },
+    {
+     "q": "Un salarié arrive en retard à trois reprises. Son employeur décide de retenir 100 € sur son salaire du mois. Que peut-on dire ?",
+     "options": [
+      "C'est légal si le règlement intérieur le prévoit",
+      "C'est interdit : une sanction pécuniaire n'est jamais permise",
+      "C'est légal si le salarié l'accepte par écrit",
+      "C'est légal si la retenue ne dépasse pas 10 % du salaire"
+     ],
+     "bonne": 1,
+     "explication": "Les sanctions pécuniaires (amendes, retenues sur salaire) sont interdites, sous peine de 3 750 € d'amende."
+    },
+    {
+     "q": "Un employeur apprend le 3 mars une faute de son salarié, mais ne convoque l'intéressé à l'entretien préalable que le 15 juin. Que peut-il faire ?",
+     "options": [
+      "Sanctionner, car le délai de prescription est de 3 ans",
+      "Rien : la faute est prescrite, le délai de 2 mois est dépassé",
+      "Sanctionner, car le délai est de 1 mois après l'entretien",
+      "Sanctionner seulement avec l'accord du CSE"
+     ],
+     "bonne": 1,
+     "explication": "La faute doit être sanctionnée dans les 2 mois à compter du jour où l'employeur en a connaissance. Les 3 ans concernent les salaires, pas les sanctions."
+    },
+    {
+     "q": "Une salariée en CDD de 12 mois continue de travailler après le terme, sans avenant ni nouvel écrit. Quelle est la conséquence ?",
+     "options": [
+      "Le contrat reste un CDD jusqu'à 18 mois",
+      "Le contrat se transforme en CTT",
+      "Le contrat devient un CDI",
+      "Le contrat est nul et la salariée n'a droit à aucune rémunération"
+     ],
+     "bonne": 2,
+     "explication": "La poursuite de l'activité après le terme d'un CDD fait passer le salarié en CDI."
+    },
+    {
+     "q": "Lors d'un entretien d'embauche, un recruteur écarte une candidate qu'il soupçonne d'avoir un jour des enfants. Quelle est la qualification ?",
+     "options": [
+      "Aucune : l'employeur choisit librement ses salariés",
+      "Une discrimination : nullité de la décision et délit de 3 ans d'emprisonnement et 45 000 € d'amende",
+      "Une simple contravention de 750 €",
+      "Une faute grave justifiant une sanction du candidat"
+     ],
+     "bonne": 1,
+     "explication": "Aucune discrimination à l'embauche n'est admise ; la sanction pénale est de 3 ans et 45 000 € pour l'employeur."
+    },
+    {
+     "q": "Une rupture conventionnelle prévoit une indemnité égale à 80 % de l'indemnité légale de licenciement. Que dire de la convention ?",
+     "options": [
+      "Elle est valable, puisque les parties sont d'accord",
+      "Elle est valable si la DREETS l'accepte",
+      "Elle est non conforme : l'indemnité doit être au moins égale à l'indemnité légale de licenciement",
+      "Elle est valable si le salarié signe une rétractation"
+     ],
+     "bonne": 2,
+     "explication": "L'indemnité de rupture conventionnelle doit être au moins égale à l'indemnité de licenciement ; la DREETS homologue la convention, elle ne fixe pas le montant."
+    },
+    {
+     "q": "Un CDI d'employé prévoit une période d'essai de 3 mois, sans accord de branche ni renouvellement. Que dire ?",
+     "options": [
+      "Elle est valable : 3 mois est le maximum",
+      "Elle est excessive : la période d'essai d'un employé est de 2 mois au maximum",
+      "Elle est valable si le salarié l'accepte par écrit",
+      "Elle est valable pour un agent de maîtrise"
+     ],
+     "bonne": 1,
+     "explication": "Essai CDI : 2 mois pour un ouvrier ou employé, 3 mois pour un agent de maîtrise, 4 mois pour un cadre. Le renouvellement suppose un accord de branche, une clause du contrat et un accord écrit du salarié."
+    },
+    {
+     "q": "Un CDD de 12 mois, sans contrat d'usage, verse une rémunération brute totale de 18 000 € ; aucun congé n'a été pris. Quel est le montant cumulé de l'ICCP et de l'indemnité de précarité ?",
+     "options": [
+      "1 800 €",
+      "2 700 €",
+      "3 600 €",
+      "900 €"
+     ],
+     "bonne": 2,
+     "explication": "ICCP 10 % (1 800 €) + indemnité de précarité 10 % (1 800 €) = 3 600 €. Les deux se calculent sur la rémunération brute totale."
+    },
+    {
+     "q": "Un salarié à temps plein est payé au SMIC horaire de 12,31 € pour 151,67 h par mois. Quel est son salaire mensuel brut de base ?",
+     "options": [
+      "1 867 €",
+      "1 520 €",
+      "1 900 €",
+      "1 676 €"
+     ],
+     "bonne": 0,
+     "explication": "12,31 € × 151,67 h ≈ 1 867 € brut. 1 676 € correspond au cas de l'exemple du cours avec heures supplémentaires, non au salaire de base."
+    },
+    {
+     "q": "Une salariée a été embauchée en CDI depuis 5 mois. Combien de jours ouvrables de congés payés a-t-elle acquis ?",
+     "options": [
+      "12 jours",
+      "12,5 jours",
+      "13 jours",
+      "15 jours"
+     ],
+     "bonne": 2,
+     "explication": "2,5 jours par mois de travail effectif : 5 × 2,5 = 12,5, arrondi au nombre supérieur, soit 13 jours."
+    }
+   ]
   }
  ],
  "cartes": [
@@ -280,5 +395,5 @@
    "corrigeHtml": "<ol><li><b>Faute grave</b> : son maintien est impossible, et elle part sans préavis ni indemnité. Pas de faute lourde, car aucune intention de nuire n'est prouvée.</li><li>Agir dans les <b>2 mois</b> ; mise à pied conservatoire possible. Convocation en LRAR, puis <b>5 jours ouvrables</b> minimum avant l'entretien.</li><li>Lettre en <b>LRAR</b> envoyée entre <b>2 jours ouvrables et 1 mois</b> après l'entretien, avec des motifs précis.</li><li>Si les délais ne sont pas respectés : licenciement irrégulier, <b>1 mois</b> de salaire maximum. Si la faute est prescrite : licenciement injustifié, <b>0,5 à 20 mois</b> de salaire.</li></ol>"
   }
  ],
- "enrichi": null
+ "enrichi": "2026-11-29"
 }
