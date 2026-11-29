@@ -143,7 +143,7 @@ function md(src){const lines=esc(src).split('\n');let out='',list=null,tbl=[];
  fl();ft();return out}
 const $=s=>document.querySelector(s);
 const app=$('#app');
-const today=()=>new Date().toISOString().slice(0,10);
+const today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
 let toastT;const toast=m=>{let t=$('.toast');if(!t){t=document.createElement('div');t.className='toast';document.body.append(t)}t.textContent=m;clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),3500)};
 const COL={r:'#b3121f',b:'#0b4f8a',g:'#11734b',o:'#a05a00',v:'#6b2fa3',k:'#16171b',t:'#0e7c86',p:'#c2185b'};
 const SRC={prof:'Cours de la prof',photos:'Photos',fusion:'Photos + référence',reference:'Cours de référence'};
@@ -214,7 +214,7 @@ const TABS=[['fiche','Fiche'],['carte','Carte mentale'],['cours','Cours'],['quiz
 async function vCourse(id,tab){
  const c=await getCourse(id);if(!c){app.innerHTML='<p class="empty">Cours introuvable.</p><a class="btn" href="#home">Retour</a>';return}
  const p=getProg(id);app.style.setProperty('--c',mcol(c.matiere));
- app.innerHTML=`<a class="crumb meta" href="#m/${esc(c.matiere)}">← ${esc(mat(c.matiere).nom)}</a><div style="margin-top:6px"><h1>${esc(c.titre)}</h1><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${masteryOf(p)} %</span>${c.enrichi?` <span class="badge">enrichi le ${esc(c.enrichi)}</span>`:''}</div>
+ app.innerHTML=`<a class="crumb meta" href="#m/${esc(c.matiere)}">← ${esc(mat(c.matiere).nom)}</a><div style="margin-top:6px"><h1>${esc(c.titre)}</h1><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${masteryOf(p)} %</span>${c.enrichi?` <span class="badge">enrichi le ${esc(c.enrichi)}</span>`:''}${c.relu?` <span class="badge" style="background:var(--okbg);color:var(--ok)">relu le ${esc(c.relu)}</span>`:''}</div>
  <nav class="tabs">${TABS.map(([k,l])=>`<a href="#c/${esc(id)}/${k}" class="${k===tab?'on':''}">${l}</a>`).join('')}</nav><div id="tb"></div>`;
  const tb=$('#tb');
  if(tab==='fiche')renderFiche(tb,c);else if(tab==='carte')renderCarte(tb,c);else if(tab==='cours')renderCours(tb,c);else if(tab==='quiz')renderQuizList(tb,c,p);else if(tab==='redac')renderRedac(tb,c,p);else if(tab==='cartes')renderCartes(tb,c,p);else renderProgres(tb,c,p);
@@ -225,7 +225,8 @@ function renderFiche(tb,c){
  if(c.ficheHtml)body=c.ficheHtml.replace(/class="page /g,'class="page fix ');
  else{const bx=(c.fiche||[]).map(b=>`<div class="bx ${/^[rbgovk]$/.test(b.couleur)?b.couleur:'k'}"><span class="h">${inl(esc(b.titre))}</span><ul>${(b.points||[]).map(t=>'<li>'+inl(esc(t))+'</li>').join('')}</ul></div>`).join('');
   body=`<div class="page"><h4>${esc(c.titre)}</h4><div class="sub4" style="--pc:${mcol(c.matiere)}"><span>Fiche de révision</span><span>${esc(mat(c.matiere).nom)}</span></div><div class="cols">${bx||'<p>Pas de fiche.</p>'}</div></div>`}
- tb.innerHTML=`<div class="chips noprint"><button class="btn pri" id="pr">Imprimer / PDF</button><a class="btn" href="#c/${esc(c.id)}/quiz">Passer au quiz →</a></div>${body}`;
+ tb.innerHTML=`<div class="chips noprint"><button class="btn pri" id="pr">Imprimer / PDF</button><button class="btn" id="ecf">🔊 Écouter la fiche</button><a class="btn" href="#c/${esc(c.id)}/quiz">Passer au quiz →</a></div>${body}`;
+ $('#ecf').onclick=e=>{const parts=c.ficheHtml?[...new DOMParser().parseFromString(c.ficheHtml,'text/html').querySelectorAll('h4,h5,h6,.h,li,p')].map(x=>x.textContent):[c.titre,...(c.fiche||[]).flatMap(b=>[b.titre+'.',...(b.points||[])])];speak(parts,e.currentTarget)};
  $('#pr').onclick=()=>{try{window.print()}catch(e){toast('Impression indisponible ici.')}};
  fit();if(document.fonts)document.fonts.ready.then(fit);
 }
@@ -288,7 +289,7 @@ async function postIssue(titre,body){
  if(!k){window.open(DEPOT+'/issues/new?title='+encodeURIComponent(titre)+'&body='+encodeURIComponent(body),'_blank');toast('Valide avec « Create ». Astuce : enregistre ta clé dans Suivi pour envoyer en un clic.');return false}
  try{const r=await fetch('https://api.github.com/repos/Cnononoe/revisions-depot/issues',{method:'POST',headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({title:titre,body})});
   if(r.status===401||r.status===403||r.status===404){toast('Clé refusée : vérifie-la dans Suivi.');return false}
-  if(!r.ok)throw new Error(r.status);return true
+  if(!r.ok)throw new Error(r.status);const j=await r.json().catch(()=>({}));return j.number||true
  }catch(e){toast('Envoi impossible pour le moment. Réessaie.');return false}}
 /* dates d'éval (synchronisées comme la progression) */
 const getEvals=()=>{const p=LS.get('rev_p__evals');return (p&&p.dates)||{'droit-s3':'2026-11-30'}};
@@ -409,6 +410,23 @@ async function vSearch(qs){const q=decodeURIComponent(qs||'').trim();$('#sq').va
  const lim=hits.slice(0,60);
  app.innerHTML=`<h1>Recherche</h1><p class="lead">${hits.length} résultat${hits.length>1?'s':''} pour « ${esc(q)} »${hits.length>60?' (60 premiers)':''}</p>${lim.map(h=>`<a class="card" href="#c/${esc(h.c.id)}/${h.tab}" style="display:block;text-decoration:none;color:inherit;border-left:6px solid ${mcol(h.c.matiere)}"><span class="meta">${esc(h.c.titre)} · ${esc(h.where)}</span><p style="margin:6px 0 0">${h.s}</p></a>`).join('')||'<p class="empty">Rien trouvé. Essaie un autre mot.</p>'}`}
 
+/* ---------- planning jusqu'aux évals ---------- */
+function planHtml(cs,progs,ev){
+ const up=Object.entries(ev).map(([m,d])=>({m,d,n:joursAvant(d)})).filter(z=>z.n>=0&&z.n<=30).sort((a,b)=>a.n-b.n);
+ if(!up.length)return '<div class="card"><h3>Ton planning</h3><p class="meta">Ajoute tes dates d’éval dans Suivi : je te prépare chaque jour quoi réviser.</p><a class="btn" href="#suivi">Ajouter mes dates</a></div>';
+ const act=(c,pr,n)=>{const m=masteryOf(pr);const w=Object.keys(pr.wrong).length;
+  if(n<=1)return m>=70?['Mode examen, puis tes erreurs','quiz']:['Fiche + carte mentale, puis mode examen','fiche'];
+  if(!pr.sessions.length)return ['Lire la fiche et la carte mentale, puis « Les essentiels »','fiche'];
+  if(m<50)return ['Relire le cours, puis une série de quiz','cours'];
+  if(w)return [`Refaire tes ${w} erreur${w>1?'s':''} et les cartes du jour`,'quiz'];
+  return m<80?['Une nouvelle série de quiz','quiz']:['Mode examen chronométré','quiz']};
+ const items=[];up.forEach((z,i)=>{const mine=cs.filter(c=>c.matiere===z.m).map(c=>({c,pr:progs[c.id],ms:masteryOf(progs[c.id])})).sort((a,b)=>a.ms-b.ms);if(!mine.length)return;
+  const per=Math.max(1,Math.ceil(mine.filter(x=>x.ms<80).length/Math.max(1,z.n)));const take=i===0?Math.min(3,Math.max(per,1)):(z.n<=7?1:0);
+  mine.slice(0,take).forEach(x=>{const [a,tab]=act(x.c,x.pr,z.n);items.push({z,x,a,tab})})});
+ const todo=items.slice(0,4);
+ return `<div class="card"><h3>Ton planning d’aujourd’hui</h3>${todo.map(t=>`<a class="row" href="#c/${esc(t.x.c.id)}/${t.tab}" style="--c:${mcol(t.x.c.matiere)};text-decoration:none;color:inherit;border-left:5px solid var(--c);padding-left:10px"><span style="font-weight:600">${esc(t.x.c.titre)} <span class="meta">· ${esc(mat(t.z.m).nom)}</span></span><span>${esc(t.a)}</span><span class="badge">${t.z.n===0?'éval auj.':t.z.n===1?'éval demain':'J-'+t.z.n} · ${t.x.ms} %</span></a>`).join('')||'<p class="meta">Pas encore de cours dans les matières de tes prochaines évals.</p>'}
+ <p class="meta" style="margin-top:8px">${up.slice(0,4).map(z=>`${esc(mat(z.m).nom)} : ${z.n===0?'aujourd’hui':z.n===1?'demain':'dans '+z.n+' jours'}`).join(' · ')}</p></div>`}
+
 /* ---------- séance du jour ---------- */
 async function vJour(){
  app.innerHTML='<h1>Séance du jour</h1><p class="lead">Je prépare ta séance…</p>';
@@ -431,6 +449,7 @@ async function vJour(){
  const soon=Object.entries(ev).filter(([m,d])=>joursAvant(d)>=0).sort((a,b)=>a[1]<b[1]?-1:1).slice(0,3);
  app.innerHTML=`<h1>Séance du jour</h1><p class="lead">${out.length} questions de ${new Set(out.map(q=>q.cid)).size} cours : ${nE?nE+' de tes erreurs, ':''}tes « à revoir », puis les cours les moins maîtrisés et ceux dont l’éval approche.</p>
  <div class="kpis"><div class="kpi"><span class="meta">Série en cours</span><b>${streak()} j</b></div><div class="kpi"><span class="meta">Séances aujourd’hui</span><b>${today_}</b></div>${soon.map(([m,d])=>`<div class="kpi"><span class="meta">${esc(mat(m).nom)}</span><b>${joursAvant(d)===0?'auj.':'J-'+joursAvant(d)}</b></div>`).join('')}</div>
+ ${planHtml(cs,progs,ev)}
  <div id="tb"><div class="chips"><button class="btn pri" id="go">Commencer la séance</button>${dueAll.length?`<button class="btn" id="gc">Cartes du jour (${dueAll.length})</button>`:''}<a class="btn ghost" href="#suivi">Mes dates d’éval</a></div></div>`;
  if($('#gc'))$('#gc').onclick=()=>reviewCards(dueAll.slice(0,40),'Cartes du jour','#jour');
  $('#go').onclick=()=>startQuiz({id:'_jour',titre:'Séance du jour'},'Séance du jour',sh(out),null,true);
@@ -440,13 +459,20 @@ async function vJour(){
 const allRedac=c=>(c.redaction||[]).map((r,i)=>({key:'s'+i,...r}));
 function renderRedac(tb,c,p){
  const rs=allRedac(c);const m=mat(c.matiere);
- tb.innerHTML=`<p class="lead">Rédige comme à l’examen, puis compare au corrigé ou fais corriger ta copie par Claude : il ouvre une conversation avec le sujet, le corrigé et ta copie déjà remplis.</p>
+ tb.innerHTML=`<p class="lead">Rédige comme à l’examen, puis fais corriger ta copie par l’agent : il la note sur 20 comme la prof, d’après ton cours, et la correction reste privée (visible seulement avec ta clé).</p>
  ${rs.map(r=>{const h=p.redac[r.key]||[];return `<details class="ch"><summary>${esc(r.titre)}${h.length?' · dernière note '+h[h.length-1].n+'/20':''}</summary><div class="in"><div class="meta">${md(r.enonce)}</div>
   <label class="f" for="t_${r.key}">Ta réponse</label><textarea id="t_${r.key}" placeholder="${isDroit(c,m)?'Faits, problème juridique, règle, application, conclusion…':'Ta réponse rédigée…'}"></textarea>
-  <div class="acts"><button class="btn pri" data-cor="${r.key}">Faire corriger par Claude</button><button class="btn" data-sol="${r.key}">Voir le corrigé</button><button class="btn ghost" data-clr="${r.key}">Recommencer</button></div>
-  <div class="acts"><label class="meta" for="n_${r.key}">Ma note obtenue :</label><input type="text" inputmode="decimal" id="n_${r.key}" style="max-width:90px" placeholder="/20"><button class="btn" data-note="${r.key}">Enregistrer</button></div><div id="o_${r.key}"></div></div></details>`}).join('')||'<p class="empty">Pas encore de sujet.</p>'}
+  <div class="acts"><button class="btn pri" data-ag="${r.key}">Faire corriger par l'agent (note /20)</button><button class="btn" data-cor="${r.key}">Corriger dans Claude</button><button class="btn" data-sol="${r.key}">Voir le corrigé</button><button class="btn ghost" data-clr="${r.key}">Recommencer</button></div>
+  <div class="acts"><label class="meta" for="n_${r.key}">Ma note obtenue :</label><input type="text" inputmode="decimal" id="n_${r.key}" style="max-width:90px" placeholder="/20"><button class="btn" data-note="${r.key}">Enregistrer</button></div><div id="o_${r.key}"></div><div id="cr_${r.key}">${((p.corr||{})[r.key]||[]).length?'<p class="meta">Corrections de l’agent : chargement…</p>':''}</div></div></details>`}).join('')||'<p class="empty">Pas encore de sujet.</p>'}
  <div class="card"><h3>Nouveau sujet d’entraînement</h3><p class="meta">Appuie sur « Créer » : le sujet arrive en 2 à 5 minutes et la page se met à jour toute seule.</p><button class="btn pri" id="ds">Créer un sujet</button><div id="attente"></div></div>`;
  $('#ds').onclick=()=>demande(c,'sujet','');
+ tb.querySelectorAll('[data-ag]').forEach(b=>b.onclick=async()=>{const r=rs.find(z=>z.key===b.dataset.ag);const txt=$('#t_'+r.key).value.trim();
+  if(txt.length<80)return toast('Écris ta copie avant de la faire corriger.');if(!getKey())return toast('Enregistre ta clé GitHub dans Suivi : la correction reste privée et s’affiche ici.');
+  b.disabled=true;const body='cours: '+c.id+'\nquoi: correction\nsujet: '+r.key.slice(1)+'\n\n--- copie ---\n'+txt.slice(0,15000)+'\n--- fin ---';
+  const num=await postIssue('Copie à corriger · '+c.titre+' · '+r.titre.slice(0,60),body);b.disabled=false;if(!num||num===true)return;
+  const pp=getProg(c.id);pp.corr=pp.corr||{};(pp.corr[r.key]=pp.corr[r.key]||[]).push({num,d:today()});saveProg(c.id,pp);p.corr=pp.corr;
+  toast('Copie envoyée : la correction arrive en 2 à 5 minutes, ici même.');loadCorr(c,r,p,true)});
+ rs.forEach(r=>{if(((p.corr||{})[r.key]||[]).length)loadCorr(c,r,p,false)});
  rs.forEach(r=>{const t=$('#t_'+r.key);t.value=LS.get('rev_d_'+c.id+'_'+r.key)||'';t.oninput=()=>LS.set('rev_d_'+c.id+'_'+r.key,t.value)});
  const sol=r=>r.corrigeHtml?r.corrigeHtml:md(r.corrige);
  tb.querySelectorAll('[data-sol]').forEach(b=>b.onclick=()=>{const r=rs.find(z=>z.key===b.dataset.sol);$('#o_'+r.key).innerHTML='<div class="okbox"><b>Corrigé</b>'+sol(r)+'</div>'});
@@ -459,6 +485,25 @@ function renderRedac(tb,c,p){
   if(encodeURIComponent(q).length>7000){navigator.clipboard&&navigator.clipboard.writeText(q).then(()=>toast('Copie trop longue pour le lien : texte copié, colle-le dans Claude.'),()=>{});window.open('https://claude.ai/new','_blank');return}
   window.open('https://claude.ai/new?q='+encodeURIComponent(q),'_blank')});
 }
+
+const corrT={};
+async function loadCorr(c,r,p,wait){const box=$('#cr_'+r.key);if(!box)return;const list=((p.corr||{})[r.key]||[]).slice(-5).reverse();if(!list.length)return;
+ if(!getKey()){box.innerHTML='<p class="meta">Enregistre ta clé dans Suivi pour voir les corrections de l’agent.</p>';return}
+ const get=async z=>{try{const cm=await gh('/repos/Cnononoe/revisions-depot/issues/'+z.num+'/comments');const f=cm.find(x=>/^\s*## Correction/.test(x.body||''));return f?f.body:null}catch(e){return undefined}};
+ const res=await Promise.all(list.map(get));let pending=false;
+ box.innerHTML=list.map((z,i)=>{const b=res[i];if(b===undefined)return `<p class="meta">Correction du ${esc(z.d)} : impossible de la charger.</p>`;if(b===null){pending=true;return `<div class="note">⏳ Copie du ${esc(z.d)} en cours de correction (2 à 5 min)…</div>`}
+  return `<details class="ch"${i===0?' open':''}><summary>Correction de l’agent · ${esc(z.d)}${(b.match(/Note\s*:\s*\**\s*([\d.,]+)\s*\/\s*20/i)||[])[1]?' · '+esc(b.match(/Note\s*:\s*\**\s*([\d.,]+)\s*\/\s*20/i)[1])+'/20':''}</summary><div class="in">${md(b.replace(/^\s*## Correction\s*/,''))}</div></details>`}).join('');
+ // note reprise automatiquement dans le suivi
+ const pp=getProg(c.id);let ch=false;list.forEach((z,i)=>{const b=res[i];const m=b&&b.match(/Note\s*:\s*\**\s*([\d.,]+)\s*\/\s*20/i);if(m&&!z.n){const n=parseFloat(m[1].replace(',','.'));if(n>=0&&n<=20){const e=(pp.corr[r.key]||[]).find(x=>x.num===z.num);if(e){e.n=n;(pp.redac[r.key]=pp.redac[r.key]||[]).push({d:z.d,n});ch=true}}}});if(ch)saveProg(c.id,pp);
+ clearTimeout(corrT[r.key]);if(pending)corrT[r.key]=setTimeout(()=>{if(document.body.contains(box))loadCorr(c,r,getProg(c.id),true)},30000)}
+
+/* ---------- écoute à voix haute ---------- */
+function speak(parts,btn){const sy=window.speechSynthesis;if(!sy)return toast('La lecture à voix haute n’est pas disponible sur ce navigateur.');
+ if(sy.speaking){sy.cancel();if(btn)btn.textContent=btn.dataset.l;return}
+ const v=sy.getVoices().find(x=>/^fr/i.test(x.lang));const chunks=parts.flatMap(t=>String(t).split(/(?<=[.!?;:])\s+/)).map(t=>t.trim()).filter(Boolean);
+ chunks.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t.replace(/\*\*/g,''));u.lang='fr-FR';if(v)u.voice=v;u.rate=1.02;if(i===chunks.length-1)u.onend=()=>{if(btn)btn.textContent=btn.dataset.l};sy.speak(u)});
+ if(btn){btn.dataset.l=btn.dataset.l||btn.textContent;btn.textContent='■ Arrêter'}}
+window.addEventListener('hashchange',()=>{try{speechSynthesis.cancel()}catch(e){}});
 
 /* ---------- cartes ---------- */
 /* répétition espacée : boîte 0 → revue le jour même, puis 1, 3, 7, 15 jours */
@@ -479,10 +524,11 @@ function reviewCards(list,titre,back){if(!list.length)return toast('Aucune carte
 function renderCartes(tb,c,p){
  const cs=c.cartes||[];let hide=false;
  const due=dueCards(c,p).length;
- const draw=()=>{tb.innerHTML=`<div class="card crow"><div><h3>Cartes du jour</h3><span class="meta">${due?due+' carte'+(due>1?'s':'')+' à revoir aujourd’hui. ':'Rien à revoir aujourd’hui. '}Celles que tu sais reviennent de plus en plus tard (1, 3, 7, 15 jours), celles que tu rates reviennent demain.</span></div><button class="btn pri" id="cdj" ${due?'':'disabled'}>Réviser</button></div><p class="lead">Ou parcours toutes les cartes : touche une carte pour la retourner. « Je sais » la grise.</p><div class="chips"><button class="chip${hide?' on':''}" id="hk">Cacher celles que je sais (${p.known.length}/${cs.length})</button><button class="chip" id="rk">Tout remettre à zéro</button></div>
+ const draw=()=>{tb.innerHTML=`<div class="card crow"><div><h3>Cartes du jour</h3><span class="meta">${due?due+' carte'+(due>1?'s':'')+' à revoir aujourd’hui. ':'Rien à revoir aujourd’hui. '}Celles que tu sais reviennent de plus en plus tard (1, 3, 7, 15 jours), celles que tu rates reviennent demain.</span></div><div class="chips" style="margin:0"><button class="btn pri" id="cdj" ${due?'':'disabled'}>Réviser</button><button class="btn" id="ecc">🔊 Écouter</button></div></div><p class="lead">Ou parcours toutes les cartes : touche une carte pour la retourner. « Je sais » la grise.</p><div class="chips"><button class="chip${hide?' on':''}" id="hk">Cacher celles que je sais (${p.known.length}/${cs.length})</button><button class="chip" id="rk">Tout remettre à zéro</button></div>
  <div class="flash">${cs.map((x,i)=>hide&&p.known.includes(i)?'':`<div class="fc${p.known.includes(i)?' known':''}" data-i="${i}" role="button" tabindex="0"><span>${esc(x.q)}</span><span class="a">${esc(x.r)}</span><span class="hint">Touche pour voir</span><button class="btn" data-kn="${i}" style="align-self:flex-start">${p.known.includes(i)?'Je ne sais plus':'Je sais'}</button></div>`).join('')}</div>`;
   tb.querySelectorAll('.fc').forEach(f=>f.onclick=e=>{if(e.target.closest('[data-kn]'))return;f.classList.toggle('flip')});
   tb.querySelectorAll('[data-kn]').forEach(b=>b.onclick=()=>{const i=+b.dataset.kn;p.known=p.known.includes(i)?p.known.filter(z=>z!==i):[...p.known,i];saveProg(c.id,p);draw()});
+  $('#ecc').onclick=e=>speak(cs.flatMap(x=>[x.q+' ?','… '+x.r+'.']),e.currentTarget);
   $('#cdj').onclick=()=>reviewCards(dueCards(c,p),'Cartes du jour','#c/'+c.id+'/cartes');
   $('#hk').onclick=()=>{hide=!hide;draw()};$('#rk').onclick=()=>{p.known=[];saveProg(c.id,p);draw()}};
  cs.length?draw():tb.innerHTML='<p class="empty">Pas de cartes pour ce cours.</p>';
@@ -504,7 +550,7 @@ function vSuivi(){
  const prio=S.catalogue.filter(c=>P[c.id]).map(c=>({c,m:masteryOf(P[c.id]),w:Object.keys(P[c.id].wrong).length})).sort((a,b)=>(a.m-b.m)||(b.w-a.w));
  app.innerHTML=`<h1>Suivi de mes révisions</h1><p class="lead">${ghKey()?'Ta progression est partagée entre tes appareils grâce à ta clé GitHub.':'Ta progression est enregistrée sur cet appareil. Enregistre ta clé GitHub plus bas pour la partager entre ton téléphone et ton PC.'}</p>
  ${etatNote(true)}<div class="kpis"><div class="kpi"><span class="meta">Questions cette semaine</span><b>${week.reduce((a,s)=>a+s.n,0)}</b></div><div class="kpi"><span class="meta">Sessions</span><b>${ses.length}</b></div><div class="kpi"><span class="meta">Score moyen</span><b>${avg} %</b></div><div class="kpi"><span class="meta">Cours commencés</span><b>${prio.length} / ${S.catalogue.length}</b></div></div>
- <h3>À revoir en priorité</h3>${prio.length?prio.map(z=>`<div class="row" style="--c:${mcol(z.c.matiere)}"><a href="#c/${esc(z.c.id)}/quiz" style="color:inherit;font-weight:600">${esc(z.c.titre)} <span class="meta">· ${esc(mat(z.c.matiere).nom)}</span></a><div class="gauge" style="margin:0"><i style="width:${z.m}%"></i></div><span class="meta">${z.m} % · ${z.w} erreur${z.w>1?'s':''}</span></div>`).join(''):'<p class="empty">Fais un premier quiz pour voir ta progression ici.</p>'}
+ ${bilanHtml(P,ses)}<h3>À revoir en priorité</h3>${prio.length?prio.map(z=>`<div class="row" style="--c:${mcol(z.c.matiere)}"><a href="#c/${esc(z.c.id)}/quiz" style="color:inherit;font-weight:600">${esc(z.c.titre)} <span class="meta">· ${esc(mat(z.c.matiere).nom)}</span></a><div class="gauge" style="margin:0"><i style="width:${z.m}%"></i></div><span class="meta">${z.m} % · ${z.w} erreur${z.w>1?'s':''}</span></div>`).join(''):'<p class="empty">Fais un premier quiz pour voir ta progression ici.</p>'}
  <h3 style="margin-top:20px">Jamais révisés</h3><div class="chips">${S.catalogue.filter(c=>!P[c.id]).map(c=>`<a class="chip" href="#c/${esc(c.id)}/fiche">${esc(c.titre)}</a>`).join('')||'<span class="meta">Tout a été révisé au moins une fois.</span>'}</div>
  <h3 style="margin-top:20px">Journal de l’agent École</h3>${S.journal.slice().reverse().slice(0,15).map(j=>`<div class="row"><span class="meta">${esc(j.date)}</span><span>${esc(j.detail)}</span><span class="badge">${esc(j.action)}</span></div>`).join('')||'<p class="meta">Rien pour l’instant.</p>'}
  <div class="card" id="evs"><h3>Mes dates d’éval</h3><p class="meta">Le compte à rebours s’affiche sur les matières, la séance du jour insiste sur les éval qui approchent, et l’agent rédige d’abord les cours des matières concernées.</p>
@@ -530,12 +576,22 @@ function vSuivi(){
  $('#imb').onclick=()=>{try{const o=JSON.parse($('#im').value);let n=0;for(const [k,v] of Object.entries(o)){if(/^[\w-]+$/.test(k)&&v&&typeof v==='object'){LS.set('rev_p_'+k,v);n++}}toast(n+' cours importés.');vSuivi()}catch(e){toast('Texte invalide.')}};
 }
 
+function bilanHtml(P,ses){
+ const dd=s=>(Date.now()-new Date(s.d+'T12:00:00'))/864e5;const w1=ses.filter(s=>dd(s)<7),w0=ses.filter(s=>dd(s)>=7&&dd(s)<14);const q1=w1.reduce((a,s)=>a+s.n,0),q0=w0.reduce((a,s)=>a+s.n,0);
+ const days=new Set(w1.map(s=>s.d)).size;const sc=w1.length?Math.round(w1.reduce((a,s)=>a+s.s,0)/w1.length):0;
+ const mats={};S.catalogue.forEach(c=>{const p=P[c.id];if(p&&(p.sessions||[]).some(s=>dd(s)<7))mats[c.matiere]=1});
+ const weak=S.catalogue.filter(c=>P[c.id]).map(c=>({c,m:masteryOf(P[c.id])})).sort((a,b)=>a.m-b.m).slice(0,3);
+ const ev=Object.entries(getEvals()).map(([m,d])=>({m,n:joursAvant(d)})).filter(z=>z.n>=0&&z.n<=7).sort((a,b)=>a.n-b.n);
+ return `<div class="card"><h3>Bilan de la semaine</h3><p>${q1?`<b>${q1} questions</b> sur <b>${days} jour${days>1?'s':''}</b>, score moyen <b>${sc} %</b>${q0?` (${q1>=q0?'+':''}${q1-q0} questions par rapport à la semaine dernière)`:''}. Matières travaillées : ${Object.keys(mats).map(m=>esc(mat(m).nom)).join(', ')||'aucune'}.`:'Pas encore de révision cette semaine : lance une séance du jour.'}</p>
+ ${weak.length?`<p class="meta">Points faibles : ${weak.map(z=>`<a href="#c/${esc(z.c.id)}/quiz">${esc(z.c.titre)}</a> (${z.m} %)`).join(' · ')}</p>`:''}${ev.length?`<p class="meta">Évals dans les 7 jours : ${ev.map(z=>esc(mat(z.m).nom)+' '+(z.n===0?'aujourd’hui':z.n===1?'demain':'J-'+z.n)).join(' · ')}</p>`:''}</div>`}
+
 /* ---------- ajouter un cours ---------- */
 function vAdd(){
  app.innerHTML=`<h1>Ajouter un cours</h1><p class="lead">Tout se passe sur GitHub. Dès que tu déposes des photos, l’agent École se déclenche, lit ton cours, le compare au cours de référence du programme national, et publie ici la fiche, le cours, les quiz, les cartes et les sujets de rédaction. Compte environ 5 à 10 minutes.</p>
  <ol><li><b>Choisis la matière</b> ci-dessous : ça ouvre la page d’envoi de photos du bon dossier.</li><li><b>Ajoute les photos</b> (une page par photo, bien cadrée, sans papiers personnels visibles).</li><li>Dans <b>« Commit changes »</b>, écris le <b>titre du cours</b>. Tu peux ajouter une consigne : « photos seules » (sans cours de référence) ou une remarque de la prof, par ex. « l’éval est un cas pratique ».</li><li>Clique sur <b>Commit changes</b>. C’est tout.</li></ol>
  <div class="okbox">Tes photos vont dans un dépôt <b>privé</b> : personne ne les voit. Seuls le cours, la fiche et les quiz sont publiés ici.</div>
  <div class="grid">${S.matieres.map(m=>`<a class="mcard" style="--c:${COL[m.c]||'#16171b'};min-height:0" href="${DEPOT}/upload/main/depot/${encodeURIComponent(m.id)}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">Déposer des photos →</span></a>`).join('')}</div>
+ <div class="card"><h3>Un ancien sujet ou un QCM de la prof ?</h3><p class="meta">Dépose les photos dans le dossier de la matière et écris <b>« sujet de la prof »</b> dans « Commit changes ». L’agent ne crée pas de cours : il ajoute au cours correspondant une série « À la manière de la prof » et un cas pratique construit sur le même modèle.</p></div>
  <div class="card"><h3>Sans photo : cours de référence</h3><p class="meta">Crée un fichier <code>nom-du-cours.consignes.txt</code> dans le dossier de la matière avec le mot « référence » et le titre du cours : l’agent rédige le cours d’après le programme national.</p><a class="btn" href="${DEPOT}/new/main/depot">Créer le fichier</a></div>
  <div class="card"><h3>Suivre l’agent</h3><p class="meta">Pour voir s’il travaille, ou le lancer à la main (« Run workflow »).</p><a class="btn" href="${DEPOT}/actions/workflows/ecole.yml">Ouvrir l’agent sur GitHub</a></div>`;
 }
