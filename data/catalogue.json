@@ -46,5 +46,21 @@
   "resume": "Activités, processus, inducteurs de coûts, étapes de la méthode ABC et comparaison avec les centres d'analyse.",
   "source": "reference",
   "date": "2026-11-29"
+ },
+ {
+  "id": "compta-s3-amortissements-20261130",
+  "matiere": "compta-s3",
+  "titre": "Les amortissements",
+  "resume": "Base amortissable, plan linéaire et dégressif, prorata temporis, composants, écritures annuelles et cession.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "compta-s3-depreciations-provisions-20261130",
+  "matiere": "compta-s3",
+  "titre": "Dépréciations et provisions",
+  "resume": "Dépréciations des immobilisations, stocks et créances clients, provisions pour risques et charges, dotations et reprises.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
