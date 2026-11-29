@@ -106,6 +106,7 @@ code{background:var(--wash);padding:1px 6px;border-radius:6px;font-size:.92em}
 <header class="top"><div class="wrap">
 <a class="brand" href="#home">Révisions GEA</a>
 <a class="nv" href="#home" data-n="home">Matières</a>
+<a class="nv" href="#jour" data-n="jour">Séance du jour</a>
 <a class="nv" href="#suivi" data-n="suivi">Suivi</a>
 <a class="nv add" href="#add" data-n="add">+ Ajouter un cours</a>
 </div></header>
@@ -175,20 +176,24 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 const syncLabel=()=>!ghKey()?'désactivée (enregistre ta clé ci-dessous)':SY.state==='ok'?'activée · dernière synchro à '+SY.at.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):SY.state==='err'?'erreur : '+SY.err:'en cours…';
 const masteryOf=p=>{const v=Object.values((p&&p.quiz)||{});if(!v.length)return 0;return Math.round(v.reduce((a,x)=>a+(x.best||0),0)/v.length)};
 
+/* ---------- état de l'agent ---------- */
+function etatNote(full){const e=S.etat;if(!e)return '';if(e.ok===false)return `<div class="note" style="border-left-color:#c0392b"><b>L’agent École a eu un problème</b> (${esc(e.date||'')}, tâche « ${esc(e.tache||'')} »). Il réessaiera au prochain passage. ${e.run&&/^https:\/\/github\.com\//.test(e.run)?`<a href="${esc(e.run)}">Voir le détail</a>`:''}</div>`;
+ return full?`<p class="meta">Agent École : dernier passage réussi le ${esc(e.date||'?')} (${esc(e.tache||'')}).</p>`:''}
+
 /* ---------- accueil ---------- */
 let semF=null;
 function vHome(){
  const sems=[...new Set(S.matieres.map(m=>m.sem))];if(!sems.includes(semF))semF=sems[0];
  const ms=S.matieres.filter(m=>m.sem===semF);
- app.innerHTML=`<h1>Mes matières</h1><p class="lead">BUT GEA, parcours GC2F, 2e année en alternance. Dépose les photos d’un cours dans ton dépôt privé : l’agent École crée la fiche, le cours, les quiz et les sujets, et ils apparaissent ici.</p>
+ app.innerHTML=`<h1>Mes matières</h1>${etatNote()}<a class="card crow" href="#jour" style="text-decoration:none;color:inherit"><div><h3>Séance du jour${streak()?` · 🔥 ${streak()} jour${streak()>1?'s':''} d’affilée`:''}</h3><span class="meta">20 questions mélangées : tes erreurs, tes « à revoir », puis les cours les moins maîtrisés et ceux dont l’éval approche.</span></div><span class="btn pri">Lancer →</span></a><p class="lead">BUT GEA, parcours GC2F, 2e année en alternance. Dépose les photos d’un cours dans ton dépôt privé : l’agent École crée la fiche, le cours, les quiz et les sujets, et ils apparaissent ici.</p>
  <div class="chips">${sems.map(s=>`<button class="chip${s===semF?' on':''}" data-sem="${esc(s)}">${esc(s)}</button>`).join('')}</div>
  <div class="grid">${ms.map(m=>{const cs=S.catalogue.filter(c=>c.matiere===m.id);const mm=cs.length?Math.round(cs.reduce((a,c)=>a+masteryOf(getProg(c.id)),0)/cs.length):0;
-  return `<a class="mcard" href="#m/${esc(m.id)}" style="--c:${COL[m.c]||'#16171b'}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">${cs.length?cs.length+' cours · maîtrise '+mm+' %':'Aucun cours pour l’instant'}</span><div class="gauge"><i style="width:${mm}%"></i></div></a>`}).join('')}</div>`;
+  return `<a class="mcard" href="#m/${esc(m.id)}" style="--c:${COL[m.c]||'#16171b'}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">${cs.length?cs.length+' cours · maîtrise '+mm+' %':'Aucun cours pour l’instant'}</span>${evalBadge(m.id)?'<div style="margin-top:6px">'+evalBadge(m.id)+'</div>':''}<div class="gauge"><i style="width:${mm}%"></i></div></a>`}).join('')}</div>`;
  app.querySelectorAll('[data-sem]').forEach(b=>b.onclick=()=>{semF=b.dataset.sem;vHome()});
 }
 function vMatiere(id){
  const m=mat(id);const cs=S.catalogue.filter(c=>c.matiere===id);
- app.innerHTML=`<a class="crumb meta" href="#home">← Matières</a><h1 style="margin-top:6px">${esc(m.nom)}</h1><p class="lead">${esc(m.sem)} · ${cs.length} cours</p>
+ app.innerHTML=`<a class="crumb meta" href="#home">← Matières</a><h1 style="margin-top:6px">${esc(m.nom)}</h1><p class="lead">${esc(m.sem)} · ${cs.length} cours ${evalBadge(id)}</p>
  <div class="chips"><a class="btn pri" href="${DEPOT}/upload/main/depot/${encodeURIComponent(id)}">+ Déposer des photos de cours</a><a class="btn" href="#add">Comment ça marche</a></div>
  ${cs.length?cs.map(c=>{const mm=masteryOf(getProg(c.id));return `<a class="card crow" href="#c/${esc(c.id)}/fiche" style="text-decoration:none;color:inherit;--c:${mcol(id)};border-left:6px solid var(--c)"><div><h3>${esc(c.titre)}</h3><span class="meta">${esc(c.resume||'')}</span><div style="margin-top:6px"><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${mm} %</span></div></div><span class="btn">Réviser →</span></a>`}).join(''):'<p class="empty">Pas encore de cours ici. Dépose les photos de ton cours : l’agent s’occupe du reste.</p>'}`;
 }
@@ -222,16 +227,22 @@ function renderCours(tb,c){
 const TYPES={essentiels:'Questions de cours',pieges:'Chiffres, délais et pièges',cas:'Mini cas pratiques',vraifaux:'Vrai ou faux justifié',difficile:'Niveau difficile'};
 const KEY='rev_ghkey';
 const getKey=()=>{try{return localStorage.getItem(KEY)||''}catch(e){return ''}};
+/* envoie une demande à l'agent (issue du dépôt privé) ; renvoie true si c'est parti */
+async function postIssue(titre,body){
+ const k=getKey();
+ if(!k){window.open(DEPOT+'/issues/new?title='+encodeURIComponent(titre)+'&body='+encodeURIComponent(body),'_blank');toast('Valide avec « Create ». Astuce : enregistre ta clé dans Suivi pour envoyer en un clic.');return false}
+ try{const r=await fetch('https://api.github.com/repos/Cnononoe/revisions-depot/issues',{method:'POST',headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({title:titre,body})});
+  if(r.status===401||r.status===403||r.status===404){toast('Clé refusée : vérifie-la dans Suivi.');return false}
+  if(!r.ok)throw new Error(r.status);return true
+ }catch(e){toast('Envoi impossible pour le moment. Réessaie.');return false}}
+/* dates d'éval (synchronisées comme la progression) */
+const getEvals=()=>{const p=LS.get('rev_p__evals');return (p&&p.dates)||{'droit-s3':'2026-11-30'}};
+const joursAvant=d=>Math.round((new Date(d+'T00:00:00')-new Date(today()+'T00:00:00'))/864e5);
+const evalBadge=mid=>{const d=getEvals()[mid];if(!d)return '';const n=joursAvant(d);if(n<0)return '';return `<span class="badge" style="background:${n<=3?'var(--warnbg)':'var(--wash)'};color:${n<=3?'var(--warn)':'var(--soft)'}">${n===0?'Éval aujourd’hui':n===1?'Éval demain':'Éval dans '+n+' j'}</span>`};
 async function demande(c,quoi,type){
  const titre=(quoi==='serie'?'Nouvelle série « '+(TYPES[type]||type)+' »':'Nouveau sujet de rédaction')+' · '+c.titre;
  const body='cours: '+c.id+'\nquoi: '+quoi+'\ntype: '+(type||'-')+'\n\nDemande envoyée depuis le site de révision.';
- const k=getKey();
- if(!k){window.open(DEPOT+'/issues/new?title='+encodeURIComponent(titre)+'&body='+encodeURIComponent(body),'_blank');toast('Valide avec « Create ». Astuce : enregistre ta clé dans Suivi pour créer en un clic.');return}
- try{const r=await fetch('https://api.github.com/repos/Cnononoe/revisions-depot/issues',{method:'POST',headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({title:titre,body})});
-  if(r.status===401||r.status===403||r.status===404){toast('Clé refusée : vérifie-la dans Suivi.');return}
-  if(!r.ok)throw new Error(r.status);
- }catch(e){toast('Envoi impossible pour le moment. Réessaie.');return}
- attendre(c,quoi);
+ if(await postIssue(titre,body))attendre(c,quoi);
 }
 let attenteT=null;
 function attendre(c,quoi){
@@ -260,34 +271,69 @@ function renderQuizList(tb,c,p){
  if($('#wlat'))$('#wlat').onclick=()=>startQuiz(c,'À revoir',pick(p.later),null);
  $('#wmix').onclick=()=>{const allq=se.flatMap(s=>s.questions.map((q,i)=>({...q,k:s.key+'-'+i})));for(let i=allq.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[allq[i],allq[j]]=[allq[j],allq[i]]}startQuiz(c,'Série mélangée',allq.slice(0,15),null)};
 }
-function startQuiz(c,titre,qs,serieKey){if(!qs.length)return toast('Rien à réviser ici.');S.play={c,titre,qs,serieKey,i:0,res:[],picked:null};drawQ()}
+function startQuiz(c,titre,qs,serieKey,multi){if(!qs.length)return toast('Rien à réviser ici.');qs=qs.map(q=>({...q,cid:q.cid||c.id}));S.play={c,titre,qs,serieKey,multi:!!multi,i:0,res:[],picked:null};drawQ()}
 function drawQ(){
  const P=S.play,tb=$('#tb');const q=P.qs[P.i];const done=P.picked!==null;
  tb.innerHTML=`<div class="qbox"><div class="qtop"><span>${esc(P.titre)}</span><span>Question ${P.i+1} / ${P.qs.length}</span></div><div class="bar"><i style="width:${P.i/P.qs.length*100}%"></i></div>
- <div class="qtext">${esc(q.q)}</div><div class="opts">${q.options.map((o,j)=>`<button data-j="${j}" class="${done?(j===q.bonne?'good':(j===P.picked?'bad':'')):''}">${esc(o)}</button>`).join('')}</div>
+ ${P.multi?`<span class="meta">${esc(q.ctitre||'')}</span>`:''}<div class="qtext">${esc(q.q)}</div><div class="opts">${q.options.map((o,j)=>`<button data-j="${j}" class="${done?(j===q.bonne?'good':(j===P.picked?'bad':'')):''}">${esc(o)}</button>`).join('')}</div>
  ${done?`<div class="expl"><b>${P.picked===q.bonne?'Bonne réponse.':'Pas tout à fait.'}</b> ${esc(q.explication)}</div>`:''}
- <div class="acts">${done?`<button class="btn pri" id="nx">${P.i+1<P.qs.length?'Question suivante':'Voir mon score'}</button><button class="btn" id="rq">Recommencer la question</button>`:`<button class="btn" id="sk">Passer</button>`}<button class="btn" id="lt">Revoir plus tard</button><button class="btn ghost" id="rs">Recommencer la série</button><button class="btn ghost" id="qq">Quitter</button></div></div>`;
+ <div class="acts">${done?`<button class="btn pri" id="nx">${P.i+1<P.qs.length?'Question suivante':'Voir mon score'}</button><button class="btn" id="rq">Recommencer la question</button>`:`<button class="btn" id="sk">Passer</button>`}<button class="btn" id="lt">Revoir plus tard</button><button class="btn ghost" id="rs">Recommencer la série</button><button class="btn ghost" id="qq">Quitter</button>${done&&q.k?`<button class="btn ghost" id="sg">${sigDone(q)?'Erreur signalée ✓':'Signaler une erreur'}</button>`:''}</div><div id="sgbox"></div></div>`;
  tb.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(P.picked!==null)return;P.picked=+b.dataset.j;P.res[P.i]={k:q.k,ok:P.picked===q.bonne};drawQ()});
  const nxt=()=>{P.picked=null;P.i++;if(P.i>=P.qs.length)endQuiz();else drawQ()};
  if($('#nx'))$('#nx').onclick=nxt;
  if($('#rq'))$('#rq').onclick=()=>{P.picked=null;P.res[P.i]=undefined;drawQ()};
  if($('#sk'))$('#sk').onclick=()=>{P.res[P.i]={k:q.k,ok:false,skip:true};nxt()};
- $('#lt').onclick=()=>{const p=getProg(P.c.id);if(q.k&&!p.later.includes(q.k)){p.later.push(q.k);saveProg(P.c.id,p)}toast('Ajoutée à « à revoir ».')};
+ $('#lt').onclick=()=>{const p=getProg(q.cid);if(q.k&&!p.later.includes(q.k)){p.later.push(q.k);saveProg(q.cid,p)}toast('Ajoutée à « à revoir ».')};
+ if($('#sg'))$('#sg').onclick=()=>{if(sigDone(q))return toast('Déjà signalée : l’agent la vérifie.');$('#sgbox').innerHTML=`<label class="f" for="sgt">Qu’est-ce qui ne va pas ? (facultatif)</label><textarea id="sgt" style="min-height:70px" placeholder="Ex. : la prof a dit 2 ans, pas 3 ; deux réponses sont justes…"></textarea><div class="acts"><button class="btn pri" id="sgo">Envoyer à l’agent</button></div>`;
+  $('#sgo').onclick=async()=>{const [sk,qi]=q.k.split('-');const rem=$('#sgt').value.trim().replace(/\s+/g,' ').slice(0,600);
+   const body='cours: '+q.cid+'\nquoi: signalement\nserie: '+sk.slice(1)+'\nquestion: '+qi+'\ntexte: '+String(q.q).replace(/\s+/g,' ')+'\nremarque: '+(rem||'-')+'\n\nSignalement envoyé depuis le site de révision.';
+   if(await postIssue('Question à vérifier · '+(q.ctitre||P.c.titre||q.cid),body)){const l=LS.get('rev_sig')||[];l.push(q.cid+':'+q.k);LS.set('rev_sig',l.slice(-300));$('#sgbox').innerHTML='<div class="okbox">Merci : l’agent revérifie la question avec le cours et la corrige si besoin (quelques minutes).</div>';$('#sg').textContent='Erreur signalée ✓'}}};
  $('#rs').onclick=()=>{P.i=0;P.res=[];P.picked=null;drawQ()};
  $('#qq').onclick=()=>{S.play=null;route()};
 }
+const sigDone=q=>(LS.get('rev_sig')||[]).includes(q.cid+':'+q.k);
 function endQuiz(){
  const P=S.play,tb=$('#tb');const ans=P.res.filter(Boolean);const ok=ans.filter(r=>r.ok).length;const pct=Math.round(ok/P.qs.length*100);
- const p=getProg(P.c.id);
- ans.forEach(r=>{if(!r.k)return;if(r.ok){if(p.wrong[r.k]){p.wrong[r.k]--;if(!p.wrong[r.k])delete p.wrong[r.k]}p.later=p.later.filter(k=>k!==r.k)}else if(!r.skip)p.wrong[r.k]=(p.wrong[r.k]||0)+1});
- if(P.serieKey){const st=p.quiz[P.serieKey]||{best:0,n:0,hist:[]};st.best=Math.max(st.best,pct);st.last=pct;st.n++;st.hist=[...(st.hist||[]),{d:today(),s:pct}].slice(-20);p.quiz[P.serieKey]=st}
- p.sessions=[...p.sessions,{d:today(),s:pct,n:P.qs.length}].slice(-80);saveProg(P.c.id,p);
+ const by={};P.qs.forEach((q,i)=>{const r=P.res[i];if(r)(by[q.cid]=by[q.cid]||[]).push(r)});
+ for(const [cid,rs] of Object.entries(by)){const p=getProg(cid);
+  rs.forEach(r=>{if(!r.k)return;if(r.ok){if(p.wrong[r.k]){p.wrong[r.k]--;if(!p.wrong[r.k])delete p.wrong[r.k]}p.later=p.later.filter(k=>k!==r.k)}else if(!r.skip)p.wrong[r.k]=(p.wrong[r.k]||0)+1});
+  if(P.serieKey&&cid===P.c.id){const st=p.quiz[P.serieKey]||{best:0,n:0,hist:[]};st.best=Math.max(st.best,pct);st.last=pct;st.n++;st.hist=[...(st.hist||[]),{d:today(),s:pct}].slice(-20);p.quiz[P.serieKey]=st}
+  if(!P.multi)p.sessions=[...p.sessions,{d:today(),s:pct,n:P.qs.length}].slice(-80);saveProg(cid,p)}
+ if(P.multi){const j=getProg('_jour');j.sessions=[...j.sessions,{d:today(),s:pct,n:P.qs.length}].slice(-120);saveProg('_jour',j)}
+ const back=P.multi?'#jour':'#c/'+P.c.id+'/quiz';
  const wrong=P.qs.map((q,i)=>({q,r:P.res[i]})).filter(z=>!z.r||!z.r.ok);
- tb.innerHTML=`<div class="qbox"><span class="meta">${esc(P.titre)}</span><div class="big">${ok} / ${P.qs.length}</div><p class="meta">${pct} % de bonnes réponses${ans.some(r=>r.skip)?' · questions passées comptées fausses':''}</p>
- <div class="acts">${wrong.length?'<button class="btn pri" id="re">Refaire les erreurs</button>':''}<button class="btn" id="ag">Recommencer la série</button><a class="btn ghost" href="#c/${esc(P.c.id)}/quiz">Retour aux séries</a></div></div>
- ${wrong.length?'<h3 style="margin-top:20px">À retenir</h3>'+wrong.map(z=>`<div class="card"><b>${esc(z.q.q)}</b><p style="margin:6px 0 0">Réponse : <b>${esc(z.q.options[z.q.bonne])}</b>. ${esc(z.q.explication)}</p></div>`).join(''):'<div class="okbox">Sans faute. Passe à une autre série.</div>'}`;
- if($('#re'))$('#re').onclick=()=>startQuiz(P.c,'Erreurs : '+P.titre,wrong.map(z=>z.q),null);
- $('#ag').onclick=()=>startQuiz(P.c,P.titre,P.qs,P.serieKey);
+ tb.innerHTML=`<div class="qbox"><span class="meta">${esc(P.titre)}</span><div class="big">${ok} / ${P.qs.length}</div><p class="meta">${pct} % de bonnes réponses${ans.some(r=>r.skip)?' · questions passées comptées fausses':''}${P.multi&&streak()?` · 🔥 ${streak()} jour${streak()>1?'s':''} d’affilée`:''}</p>
+ <div class="acts">${wrong.length?'<button class="btn pri" id="re">Refaire les erreurs</button>':''}<button class="btn" id="ag">Recommencer la série</button><a class="btn ghost" href="${esc(back)}">${P.multi?'Retour':'Retour aux séries'}</a></div></div>
+ ${wrong.length?'<h3 style="margin-top:20px">À retenir</h3>'+wrong.map(z=>`<div class="card">${P.multi?`<span class="meta">${esc(z.q.ctitre||'')}</span><br>`:''}<b>${esc(z.q.q)}</b><p style="margin:6px 0 0">Réponse : <b>${esc(z.q.options[z.q.bonne])}</b>. ${esc(z.q.explication)}</p></div>`).join(''):'<div class="okbox">Sans faute. Passe à une autre série.</div>'}`;
+ if($('#re'))$('#re').onclick=()=>startQuiz(P.c,'Erreurs : '+P.titre,wrong.map(z=>z.q),null,P.multi);
+ $('#ag').onclick=()=>startQuiz(P.c,P.titre,P.qs,P.serieKey,P.multi);
+}
+function streak(){const ds=new Set(getProg('_jour').sessions.map(z=>z.d));let n=0;const d=new Date(today()+'T12:00:00');if(!ds.has(today()))d.setDate(d.getDate()-1);
+ while(ds.has(d.toISOString().slice(0,10))){n++;d.setDate(d.getDate()-1)}return n}
+
+/* ---------- séance du jour ---------- */
+async function vJour(){
+ app.innerHTML='<h1>Séance du jour</h1><p class="lead">Je prépare ta séance…</p>';
+ const cs=(await Promise.all(S.catalogue.map(e=>getCourse(e.id)))).filter(Boolean);
+ const ev=getEvals();const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+ const N=20,out=[],seen=new Set();
+ const add=(c,k)=>{const id=c.id+':'+k;if(seen.has(id)||out.length>=N)return;const [sk,qi]=k.split('-');const s=(c.quiz||[])[+String(sk).slice(1)];const q=s&&s.questions[+qi];if(!q)return;seen.add(id);out.push({...q,k,cid:c.id,ctitre:c.titre})};
+ const progs=Object.fromEntries(cs.map(c=>[c.id,getProg(c.id)]));
+ // 1. erreurs (les plus répétées d'abord), 2. à revoir
+ const errs=cs.flatMap(c=>Object.entries(progs[c.id].wrong).map(([k,n])=>({c,k,n}))).sort((a,b)=>b.n-a.n||Math.random()-.5);
+ errs.slice(0,10).forEach(z=>add(z.c,z.k));
+ sh(cs.flatMap(c=>progs[c.id].later.map(k=>({c,k})))).slice(0,5).forEach(z=>add(z.c,z.k));
+ // 3. cours prioritaires : éval proche, puis maîtrise faible
+ const prio=c=>{const d=ev[c.matiere];const n=d?joursAvant(d):999;return (n>=0&&n<=14?(15-n)*10:0)+(100-masteryOf(progs[c.id]))};
+ const ranked=cs.filter(c=>(c.quiz||[]).length).sort((a,b)=>prio(b)-prio(a));
+ let guard=0;while(out.length<N&&ranked.length&&guard++<400){const c=ranked[Math.min(ranked.length-1,Math.floor(Math.pow(Math.random(),2)*Math.min(ranked.length,4)))];
+  const se=c.quiz.map((s,i)=>({i,s}));const z=se[Math.random()*se.length|0];if(!z.s.questions.length)continue;add(c,'s'+z.i+'-'+(Math.random()*z.s.questions.length|0))}
+ const nE=Math.min(errs.length,10),today_=getProg('_jour').sessions.filter(z=>z.d===today()).length;
+ const soon=Object.entries(ev).filter(([m,d])=>joursAvant(d)>=0).sort((a,b)=>a[1]<b[1]?-1:1).slice(0,3);
+ app.innerHTML=`<h1>Séance du jour</h1><p class="lead">${out.length} questions de ${new Set(out.map(q=>q.cid)).size} cours : ${nE?nE+' de tes erreurs, ':''}tes « à revoir », puis les cours les moins maîtrisés et ceux dont l’éval approche.</p>
+ <div class="kpis"><div class="kpi"><span class="meta">Série en cours</span><b>${streak()} j</b></div><div class="kpi"><span class="meta">Séances aujourd’hui</span><b>${today_}</b></div>${soon.map(([m,d])=>`<div class="kpi"><span class="meta">${esc(mat(m).nom)}</span><b>${joursAvant(d)===0?'auj.':'J-'+joursAvant(d)}</b></div>`).join('')}</div>
+ <div id="tb"><div class="chips"><button class="btn pri" id="go">Commencer la séance</button><a class="btn ghost" href="#suivi">Mes dates d’éval</a></div></div>`;
+ $('#go').onclick=()=>startQuiz({id:'_jour',titre:'Séance du jour'},'Séance du jour',sh(out),null,true);
 }
 
 /* ---------- rédaction ---------- */
@@ -337,13 +383,16 @@ function renderProgres(tb,c,p){
 /* ---------- suivi global ---------- */
 function vSuivi(){
  const P={};S.catalogue.forEach(c=>{const p=LS.get('rev_p_'+c.id);if(p)P[c.id]=getProg(c.id)});
- const ses=Object.values(P).flatMap(p=>p.sessions||[]);const week=ses.filter(s=>(Date.now()-new Date(s.d))/864e5<7);const avg=ses.length?Math.round(ses.reduce((a,s)=>a+s.s,0)/ses.length):0;
+ const ses=[...Object.values(P).flatMap(p=>p.sessions||[]),...getProg('_jour').sessions];const week=ses.filter(s=>(Date.now()-new Date(s.d))/864e5<7);const avg=ses.length?Math.round(ses.reduce((a,s)=>a+s.s,0)/ses.length):0;
  const prio=S.catalogue.filter(c=>P[c.id]).map(c=>({c,m:masteryOf(P[c.id]),w:Object.keys(P[c.id].wrong).length})).sort((a,b)=>(a.m-b.m)||(b.w-a.w));
  app.innerHTML=`<h1>Suivi de mes révisions</h1><p class="lead">${ghKey()?'Ta progression est partagée entre tes appareils grâce à ta clé GitHub.':'Ta progression est enregistrée sur cet appareil. Enregistre ta clé GitHub plus bas pour la partager entre ton téléphone et ton PC.'}</p>
- <div class="kpis"><div class="kpi"><span class="meta">Questions cette semaine</span><b>${week.reduce((a,s)=>a+s.n,0)}</b></div><div class="kpi"><span class="meta">Sessions</span><b>${ses.length}</b></div><div class="kpi"><span class="meta">Score moyen</span><b>${avg} %</b></div><div class="kpi"><span class="meta">Cours commencés</span><b>${prio.length} / ${S.catalogue.length}</b></div></div>
+ ${etatNote(true)}<div class="kpis"><div class="kpi"><span class="meta">Questions cette semaine</span><b>${week.reduce((a,s)=>a+s.n,0)}</b></div><div class="kpi"><span class="meta">Sessions</span><b>${ses.length}</b></div><div class="kpi"><span class="meta">Score moyen</span><b>${avg} %</b></div><div class="kpi"><span class="meta">Cours commencés</span><b>${prio.length} / ${S.catalogue.length}</b></div></div>
  <h3>À revoir en priorité</h3>${prio.length?prio.map(z=>`<div class="row" style="--c:${mcol(z.c.matiere)}"><a href="#c/${esc(z.c.id)}/quiz" style="color:inherit;font-weight:600">${esc(z.c.titre)} <span class="meta">· ${esc(mat(z.c.matiere).nom)}</span></a><div class="gauge" style="margin:0"><i style="width:${z.m}%"></i></div><span class="meta">${z.m} % · ${z.w} erreur${z.w>1?'s':''}</span></div>`).join(''):'<p class="empty">Fais un premier quiz pour voir ta progression ici.</p>'}
  <h3 style="margin-top:20px">Jamais révisés</h3><div class="chips">${S.catalogue.filter(c=>!P[c.id]).map(c=>`<a class="chip" href="#c/${esc(c.id)}/fiche">${esc(c.titre)}</a>`).join('')||'<span class="meta">Tout a été révisé au moins une fois.</span>'}</div>
  <h3 style="margin-top:20px">Journal de l’agent École</h3>${S.journal.slice().reverse().slice(0,15).map(j=>`<div class="row"><span class="meta">${esc(j.date)}</span><span>${esc(j.detail)}</span><span class="badge">${esc(j.action)}</span></div>`).join('')||'<p class="meta">Rien pour l’instant.</p>'}
+ <div class="card" id="evs"><h3>Mes dates d’éval</h3><p class="meta">Le compte à rebours s’affiche sur les matières, la séance du jour insiste sur les éval qui approchent, et l’agent rédige d’abord les cours des matières concernées.</p>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">${S.matieres.map(m=>`<label class="f" style="margin:0">${esc(m.nom)} <span class="meta">${esc(m.sem)}</span><input type="date" data-ev="${esc(m.id)}" value="${esc(getEvals()[m.id]||'')}"></label>`).join('')}</div>
+ <div class="acts"><button class="btn pri" id="evsave">Enregistrer les dates</button></div></div>
  <div class="card" id="cle"><h3>Clé GitHub : créer en un clic et progression partagée</h3><p class="meta">Enregistre la même clé sur ton téléphone et ton PC : les boutons « Créer » marchent sans ouvrir GitHub, et ta progression est partagée entre tes appareils (dans un fichier secret de ton compte GitHub). La clé reste sur l’appareil.</p>
  <p class="meta">Clé : <b id="kst">${getKey()?'enregistrée sur cet appareil':'aucune'}</b> · Progression partagée : <b id="sst">${syncLabel()}</b></p>
  <label class="f" for="kin">Colle ta clé (commence par github_pat_)</label><input type="password" id="kin" autocomplete="off" placeholder="github_pat_…">
@@ -355,6 +404,10 @@ function vSuivi(){
    try{localStorage.setItem(KEY,k)}catch(e){return toast('Ce navigateur ne peut pas garder la clé.')}$('#kin').value='';$('#kst').textContent='enregistrée sur cet appareil';
    if(!g.ok){$('#sst').textContent='erreur : la clé n’a pas la permission « Gists »';return toast('Clé enregistrée pour « Créer », mais il manque la permission Gists pour partager la progression.')}
    toast('Clé enregistrée : synchronisation de ta progression…');await syncPull();schedulePush(300);vSuivi()}catch(e){toast('Test impossible : vérifie ta connexion.')}};
+ $('#evsave').onclick=async()=>{const d={};app.querySelectorAll('[data-ev]').forEach(i=>{if(/^\d{4}-\d{2}-\d{2}$/.test(i.value))d[i.dataset.ev]=i.value});
+  const p=getProg('_evals');p.dates=d;saveProg('_evals',p);
+  const sent=await postIssue('Dates d’éval',"quoi: dates\ndates: "+JSON.stringify(d)+"\n\nDates envoyées depuis le site de révision.");
+  toast(sent?'Dates enregistrées et envoyées à l’agent.':'Dates enregistrées sur ce site.');vSuivi()};
  $('#kdel').onclick=()=>{try{localStorage.removeItem(KEY);localStorage.removeItem('rev_gist')}catch(e){}SY.state='off';vSuivi();toast('Clé supprimée de cet appareil.')};
  $('#ex').onclick=()=>{const o={};S.catalogue.forEach(c=>{const v=LS.get('rev_p_'+c.id);if(v)o[c.id]=v});const t=JSON.stringify(o);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Progression copiée : colle-la sur l’autre appareil.'),()=>{$('#im').value=t;toast('Copie impossible : sélectionne le texte ci-dessous.')})};
  $('#imb').onclick=()=>{try{const o=JSON.parse($('#im').value);let n=0;for(const [k,v] of Object.entries(o)){if(/^[\w-]+$/.test(k)&&v&&typeof v==='object'){LS.set('rev_p_'+k,v);n++}}toast(n+' cours importés.');vSuivi()}catch(e){toast('Texte invalide.')}};
@@ -376,13 +429,14 @@ function route(){
  document.querySelectorAll('header .nv').forEach(n=>n.classList.toggle('on',n.dataset.n===a||((a==='m'||a==='c')&&n.dataset.n==='home')));
  app.style.removeProperty('--c');if(a!=='c'||(S.play&&S.play.c.id!==b))S.play=null;
  const done=r=>Promise.resolve(r).catch(()=>{app.innerHTML='<p class="empty">Un problème est survenu.</p><a class="btn" href="#home">Retour</a>'});
- if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='add')vAdd();else vHome();
+ if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='jour')done(vJour());else if(a==='add')vAdd();else vHome();
  window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',route);window.addEventListener('beforeprint',fit);
 (async()=>{
  try{[S.matieres,S.catalogue]=await Promise.all([getJSON('data/matieres.json'),getJSON('data/catalogue.json')])}catch(e){app.innerHTML='<p class="empty">Impossible de charger les cours. Recharge la page.</p>';return}
  try{S.journal=await getJSON('data/journal.json')}catch(e){S.journal=[]}
+ try{S.etat=await getJSON('data/etat.json')}catch(e){S.etat=null}
  route();
  if(ghKey())syncPull().then(c=>{if((c||location.hash==='#suivi')&&!S.play)route()});
 })();
