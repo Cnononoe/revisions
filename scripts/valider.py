@@ -1,6 +1,9 @@
 """Vérifie les données du site avant publication. Répond OK ou liste les erreurs (code de sortie 1)."""
 import json, os, re, sys
 
+if len(sys.argv) > 1:
+    os.chdir(sys.argv[1])
+
 err = []
 def load(p):
     try:

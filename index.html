@@ -114,6 +114,7 @@ code{background:var(--wash);padding:1px 6px;border-radius:6px;font-size:.92em}
 {
 const REPO='Cnononoe/revisions';
 const GH='https://github.com/'+REPO;
+const DEPOT='https://github.com/Cnononoe/revisions-depot';
 /* ---------- utilitaires ---------- */
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const strip=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
@@ -155,7 +156,7 @@ let semF=null;
 function vHome(){
  const sems=[...new Set(S.matieres.map(m=>m.sem))];if(!sems.includes(semF))semF=sems[0];
  const ms=S.matieres.filter(m=>m.sem===semF);
- app.innerHTML=`<h1>Mes matières</h1><p class="lead">BUT GEA, parcours GC2F, 2e année en alternance. Dépose les photos d’un cours sur GitHub : l’agent École crée la fiche, le cours, les quiz et les sujets, et ils apparaissent ici.</p>
+ app.innerHTML=`<h1>Mes matières</h1><p class="lead">BUT GEA, parcours GC2F, 2e année en alternance. Dépose les photos d’un cours dans ton dépôt privé : l’agent École crée la fiche, le cours, les quiz et les sujets, et ils apparaissent ici.</p>
  <div class="chips">${sems.map(s=>`<button class="chip${s===semF?' on':''}" data-sem="${esc(s)}">${esc(s)}</button>`).join('')}</div>
  <div class="grid">${ms.map(m=>{const cs=S.catalogue.filter(c=>c.matiere===m.id);const mm=cs.length?Math.round(cs.reduce((a,c)=>a+masteryOf(getProg(c.id)),0)/cs.length):0;
   return `<a class="mcard" href="#m/${esc(m.id)}" style="--c:${COL[m.c]||'#16171b'}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">${cs.length?cs.length+' cours · maîtrise '+mm+' %':'Aucun cours pour l’instant'}</span><div class="gauge"><i style="width:${mm}%"></i></div></a>`}).join('')}</div>`;
@@ -164,7 +165,7 @@ function vHome(){
 function vMatiere(id){
  const m=mat(id);const cs=S.catalogue.filter(c=>c.matiere===id);
  app.innerHTML=`<a class="crumb meta" href="#home">← Matières</a><h1 style="margin-top:6px">${esc(m.nom)}</h1><p class="lead">${esc(m.sem)} · ${cs.length} cours</p>
- <div class="chips"><a class="btn pri" href="${GH}/upload/main/depot/${encodeURIComponent(id)}">+ Déposer des photos de cours</a><a class="btn" href="#add">Comment ça marche</a></div>
+ <div class="chips"><a class="btn pri" href="${DEPOT}/upload/main/depot/${encodeURIComponent(id)}">+ Déposer des photos de cours</a><a class="btn" href="#add">Comment ça marche</a></div>
  ${cs.length?cs.map(c=>{const mm=masteryOf(getProg(c.id));return `<a class="card crow" href="#c/${esc(c.id)}/fiche" style="text-decoration:none;color:inherit;--c:${mcol(id)};border-left:6px solid var(--c)"><div><h3>${esc(c.titre)}</h3><span class="meta">${esc(c.resume||'')}</span><div style="margin-top:6px"><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${mm} %</span></div></div><span class="btn">Réviser →</span></a>`}).join(''):'<p class="empty">Pas encore de cours ici. Dépose les photos de ton cours : l’agent s’occupe du reste.</p>'}`;
 }
 
@@ -199,7 +200,7 @@ function renderQuizList(tb,c,p){
  const se=allSeries(c);const wrongKeys=Object.keys(p.wrong).filter(k=>p.wrong[k]>0);
  tb.innerHTML=`<div class="chips">${wrongKeys.length?`<button class="btn pri" id="werr">Refaire mes erreurs (${wrongKeys.length})</button>`:''}${p.later.length?`<button class="btn" id="wlat">À revoir (${p.later.length})</button>`:''}<button class="btn" id="wmix">Série mélangée (15 questions)</button></div>
  ${se.map(s=>{const st=p.quiz[s.key];return `<div class="card crow"><div><h3>${esc(s.titre)}</h3><span class="meta">${s.questions.length} questions${st?` · meilleur ${st.best} % · dernier ${st.last} % · ${st.n} essai${st.n>1?'s':''}`:' · jamais faite'}</span></div><button class="btn pri" data-s="${s.key}">${st?'Recommencer':'Commencer'}</button></div>`}).join('')}
- <div class="card"><h3>De nouvelles séries chaque nuit</h3><p class="meta">L’agent École ajoute régulièrement de nouvelles questions à tes cours. Pour en avoir tout de suite, lance-le sur GitHub (« Run workflow », tâche « enrichir »).</p><a class="btn" href="${GH}/actions/workflows/ecole.yml">Lancer l’agent sur GitHub</a></div>`;
+ <div class="card"><h3>De nouvelles séries chaque nuit</h3><p class="meta">L’agent École ajoute régulièrement de nouvelles questions à tes cours. Pour en avoir tout de suite, lance-le sur GitHub (« Run workflow », tâche « enrichir »).</p><a class="btn" href="${DEPOT}/actions/workflows/ecole.yml">Lancer l’agent sur GitHub</a></div>`;
  const pick=keys=>{const out=[];for(const k of keys){const [sk,qi]=k.split('-');const s=se.find(z=>z.key===sk);if(s&&s.questions[+qi])out.push({...s.questions[+qi],k})}return out};
  tb.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const s=se.find(z=>z.key===b.dataset.s);startQuiz(c,s.titre,s.questions.map((q,i)=>({...q,k:s.key+'-'+i})),s.key)});
  if($('#werr'))$('#werr').onclick=()=>startQuiz(c,'Mes erreurs',pick(wrongKeys),null);
@@ -297,10 +298,10 @@ function vSuivi(){
 function vAdd(){
  app.innerHTML=`<h1>Ajouter un cours</h1><p class="lead">Tout se passe sur GitHub. Dès que tu déposes des photos, l’agent École se déclenche, lit ton cours, le compare au cours de référence du programme national, et publie ici la fiche, le cours, les quiz, les cartes et les sujets de rédaction. Compte environ 5 à 10 minutes.</p>
  <ol><li><b>Choisis la matière</b> ci-dessous : ça ouvre la page d’envoi de photos du bon dossier.</li><li><b>Ajoute les photos</b> (une page par photo, bien cadrée, sans papiers personnels visibles).</li><li>Dans <b>« Commit changes »</b>, écris le <b>titre du cours</b>. Tu peux ajouter une consigne : « photos seules » (sans cours de référence) ou une remarque de la prof, par ex. « l’éval est un cas pratique ».</li><li>Clique sur <b>Commit changes</b>. C’est tout.</li></ol>
- <div class="note">Le dépôt est public : tes photos de cours sont visibles. Ne photographie jamais tes papiers personnels.</div>
- <div class="grid">${S.matieres.map(m=>`<a class="mcard" style="--c:${COL[m.c]||'#16171b'};min-height:0" href="${GH}/upload/main/depot/${encodeURIComponent(m.id)}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">Déposer des photos →</span></a>`).join('')}</div>
- <div class="card"><h3>Sans photo : cours de référence</h3><p class="meta">Crée un fichier <code>consignes.txt</code> dans le dossier de la matière avec le titre du cours et le mot « référence » : l’agent rédige le cours d’après le programme national.</p><a class="btn" href="${GH}/new/main/depot">Créer le fichier</a></div>
- <div class="card"><h3>Suivre l’agent</h3><p class="meta">Pour voir s’il travaille, ou le lancer à la main (« Run workflow »).</p><a class="btn" href="${GH}/actions/workflows/ecole.yml">Ouvrir l’agent sur GitHub</a></div>`;
+ <div class="okbox">Tes photos vont dans un dépôt <b>privé</b> : personne ne les voit. Seuls le cours, la fiche et les quiz sont publiés ici.</div>
+ <div class="grid">${S.matieres.map(m=>`<a class="mcard" style="--c:${COL[m.c]||'#16171b'};min-height:0" href="${DEPOT}/upload/main/depot/${encodeURIComponent(m.id)}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">Déposer des photos →</span></a>`).join('')}</div>
+ <div class="card"><h3>Sans photo : cours de référence</h3><p class="meta">Crée un fichier <code>nom-du-cours.consignes.txt</code> dans le dossier de la matière avec le mot « référence » et le titre du cours : l’agent rédige le cours d’après le programme national.</p><a class="btn" href="${DEPOT}/new/main/depot">Créer le fichier</a></div>
+ <div class="card"><h3>Suivre l’agent</h3><p class="meta">Pour voir s’il travaille, ou le lancer à la main (« Run workflow »).</p><a class="btn" href="${DEPOT}/actions/workflows/ecole.yml">Ouvrir l’agent sur GitHub</a></div>`;
 }
 
 /* ---------- routeur ---------- */
