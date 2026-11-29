@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mes révisions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171b,#ececef);--soft:light-dark(#5b5d66,#a6a8b2);--line:light-dark(#e6e6ea,#2b2d33);--card:light-dark(#ffffff,#1a1c20)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2{font-family:Literata,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:#16171b;color:#fff;padding:40px 0 36px}
+header h1{font-size:clamp(32px,5vw,48px)}
+header p{opacity:.8;margin:10px 0 0;max-width:60ch}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 6px}
+.chip{font:600 15px Inter;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:16px 0 50px}
+a.m{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;border-top:8px solid var(--c);transition:transform .15s}
+a.m:hover{transform:translateY(-3px)}
+a.m h2{font-size:24px}
+a.m .meta{font-size:14px;color:var(--soft)}
+a.m .ev{font-weight:700;color:var(--c);font-size:15px}
+a.m .go{margin-top:auto;font-weight:600}
+.empty{color:var(--soft);padding:30px 0}
+a:focus-visible,button:focus-visible{outline:3px solid #0b4f8a;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){a.m{transition:none}}
+footer{color:var(--soft);font-size:13px;padding:0 0 40px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Mes révisions</h1>
+<p>BUT GEA · une fiche par matière, avec le cours en clair, les exercices corrigés, des cartes à retourner et un quiz.</p>
+</div></header>
+<main class="wrap">
+<div class="filters" id="f"></div>
+<div class="grid" id="g"></div>
+</main>
+<footer class="wrap">Pour ajouter une matière : déposer sa page .html dans le dépôt et ajouter une ligne dans la liste MATIERES de ce fichier.</footer>
+<script>
+{
+/* ===== Ajouter une matière = ajouter une ligne ici ===== */
+const MATIERES=[
+ {titre:"Environnement juridique",fichier:"droit-s3.html",semestre:"S3",eval:"Lundi 30 novembre 2026, 8 h 30",resume:"Droit des sociétés (cas pratique) + droit du travail (QCM)",couleur:"#b3121f"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sems=['Tout',...new Set(MATIERES.map(m=>m.semestre))];let cur='Tout';
+const f=document.getElementById('f'),g=document.getElementById('g');
+const draw=()=>{f.innerHTML=sems.map(s=>`<button class="chip${s===cur?' on':''}" data-s="${esc(s)}">${esc(s)}</button>`).join('');
+const L=MATIERES.filter(m=>cur==='Tout'||m.semestre===cur);
+g.innerHTML=L.length?L.map(m=>`<a class="m" href="${esc(m.fichier)}" style="--c:${esc(m.couleur||'#16171b')}"><span class="meta">${esc(m.semestre)}</span><h2>${esc(m.titre)}</h2>${m.eval?`<span class="ev">Éval : ${esc(m.eval)}</span>`:''}<span class="meta">${esc(m.resume||'')}</span><span class="go">Réviser →</span></a>`).join(''):'<p class="empty">Aucune matière pour ce semestre.</p>'};
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.s;draw()});
+draw();
+}
+</script>
+</body>
+</html>

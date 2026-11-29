@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Révision droit S3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un coach calme et précis, la veille d'un partiel : direct, rassurant, zéro blabla.
+   IDEA: le Code rouge du juriste croisé avec des fiches bristol : onglets, encadrés, cartes à retourner.
+   PICTURE: la méthode du cas pratique en 5 marches + la carte « risque limité / illimité », en tête.
+   COLOUR and TYPE: blanc, encre, rouge Code pour les sociétés, bleu prusse pour le travail ; Literata + Inter.
+   LAYOUT: onglets collants, une colonne lisible, encadrés « à retenir », corrections à déplier, quiz et cartes en grille. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171b,#ececef);--soft:light-dark(#5b5d66,#a6a8b2);
+--line:light-dark(#e6e6ea,#2b2d33);--card:light-dark(#ffffff,#1a1c20);
+--red:light-dark(#b3121f,#ff6f74);--redbg:light-dark(#fdf1f1,#2a1618);
+--blue:light-dark(#0b4f8a,#79b4ff);--bluebg:light-dark(#eef4fb,#141e2b);
+--ok:light-dark(#11734b,#5fd39c);--okbg:light-dark(#e9f7f0,#13261d);
+--warn:light-dark(#9a5a00,#ffbf5c);--warnbg:light-dark(#fff6e5,#2a2112)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,5vw,46px)}h2{font-size:clamp(24px,3.4vw,32px);margin:8px 0 14px}h3{font-size:19px;margin:0 0 8px}
+p{margin:0 0 10px}ul{margin:0;padding-left:20px}li{margin:4px 0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+.hero{background:var(--red);color:#fff;padding:28px 0 30px}
+.hero p.sub{opacity:.9;margin-top:8px;max-width:60ch}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:22px;align-items:end}
+.step{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:12px}
+.step b{display:block;font-family:Literata,serif;font-size:26px;line-height:1}
+.step span{font-size:14px;display:block;margin-top:6px}
+.step:nth-child(1){min-height:90px}.step:nth-child(2){min-height:110px}.step:nth-child(3){min-height:130px}.step:nth-child(4){min-height:150px}.step:nth-child(5){min-height:170px;background:#fff;color:var(--red)}
+.step:nth-child(5) b,.step:nth-child(5) span{color:#b3121f}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+nav a{flex:none;text-decoration:none;color:var(--soft);font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav a.on{background:var(--ink);color:var(--bg)}
+section{display:none;padding:26px 0 60px}section.on{display:block}
+.lead{color:var(--soft);margin-bottom:20px;max-width:65ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.s .tag{background:var(--redbg);color:var(--red)}.t .tag{background:var(--bluebg);color:var(--blue)}
+.key{border-radius:12px;padding:12px 14px;margin:12px 0;font-weight:500}
+.s .key{background:var(--redbg);border-left:4px solid var(--red)}.t .key{background:var(--bluebg);border-left:4px solid var(--blue)}
+.key b{color:inherit}.warn{background:var(--warnbg);border-left:4px solid var(--warn);border-radius:12px;padding:12px 14px;margin:12px 0}
+.n{font-weight:700;white-space:nowrap;padding:0 6px;border-radius:6px}
+.s .n{background:var(--redbg);color:var(--red)}.t .n{background:var(--bluebg);color:var(--blue)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;border-bottom:2px solid var(--line);padding:8px 6px}
+td{border-bottom:1px solid var(--line);padding:9px 6px;vertical-align:top}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid2 .card{margin:0}
+.risk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px}
+.risk div{border-radius:12px;padding:12px}
+.risk .l{background:var(--okbg)}.risk .i{background:var(--warnbg)}
+.risk b{display:block;margin-bottom:4px}
+details{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:var(--card)}
+summary{cursor:pointer;padding:14px 16px;font-weight:600;list-style:none;display:flex;gap:10px;align-items:center;min-height:44px}
+summary::before{content:"+";font:700 20px Inter;color:var(--red);width:18px;flex:none}
+.t summary::before{color:var(--blue)}
+details[open] summary::before{content:"–"}
+details .in{padding:0 16px 16px}
+.q{font-style:italic;color:var(--soft);margin-bottom:8px}
+.ans{font-weight:700}
+.flash{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.fc{border:1px solid var(--line);border-radius:14px;padding:16px;min-height:120px;cursor:pointer;background:var(--card);text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.fc small{font-size:13px;font-weight:700}.fc.s small{color:var(--red)}.fc.t small{color:var(--blue)}
+.fc .a{display:none;font-family:Literata,serif;font-size:22px;font-weight:700;line-height:1.15}
+.fc.flip .a{display:block}.fc.flip .hint{display:none}.fc .hint{font-size:13px;color:var(--soft)}
+.fc.s.flip{background:var(--redbg)}.fc.t.flip{background:var(--bluebg)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+button.chip{font:600 15px Inter;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+button.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.qz{border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0;background:var(--card)}
+.qz .p{font-weight:600;margin-bottom:10px}
+.opts{display:grid;gap:8px}
+.opts button{font:500 15px Inter;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:12px 14px;min-height:44px;cursor:pointer}
+.opts button.good{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}
+.opts button.bad{background:var(--warnbg);border-color:var(--warn)}
+.ex{display:none;margin-top:10px;font-size:15px;color:var(--soft)}.qz.done .ex{display:block}
+.score{position:sticky;top:66px;z-index:4;background:var(--bg);padding:10px 0;font-weight:700;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bar{flex:1;min-width:120px;height:10px;border-radius:99px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+footer{color:var(--soft);font-size:13px;padding:20px 0 40px}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr);}.step{min-height:0!important;display:flex;gap:12px;align-items:center}.step span{margin:0}.grid2,.risk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<a href="./" style="color:#fff;opacity:.85;font-weight:600;text-decoration:none;display:inline-block;margin-bottom:10px">← Toutes les matières</a>
+<h1>Droit S3, révision express</h1>
+<p class="sub">Éval demain à 8 h 30 : droit des sociétés en cas pratique, droit du travail en QCM. Tout vient uniquement de ton cours.</p>
+<div class="steps" aria-label="Méthode du cas pratique">
+<div class="step"><b>1</b><span>Les faits, en 2 lignes</span></div>
+<div class="step"><b>2</b><span>Le problème : « X peut-il… ? »</span></div>
+<div class="step"><b>3</b><span>La règle du cours, avec ses chiffres</span></div>
+<div class="step"><b>4</b><span>L'application, condition par condition</span></div>
+<div class="step"><b>5</b><span>La conclusion : oui ou non, et la conséquence</span></div>
+</div>
+</div></header>
+
+<nav><div class="wrap">
+<a href="#societes" data-v="societes">Sociétés · cas pratique</a>
+<a href="#exercices" data-v="exercices">Exercices corrigés</a>
+<a href="#travail" data-v="travail">Travail · QCM</a>
+<a href="#chiffres" data-v="chiffres">Cartes chiffres</a>
+<a href="#quiz" data-v="quiz">Quiz</a>
+</div></nav>
+
+<main class="wrap">
+
+<!-- ============ SOCIÉTÉS ============ -->
+<section id="v-societes" class="s">
+<h2>Droit des sociétés</h2>
+<p class="lead">Avant tout, repère si la société est à risque limité ou illimité : la moitié des réponses en dépend.</p>
+
+<div class="card"><span class="tag">Le réflexe n°1</span>
+<div class="risk">
+<div class="l"><b>Risque limité : SARL, EURL, SAS, SA</b>Associés responsables seulement à hauteur de leurs apports. Abus de biens sociaux possible. Dépassement de l'objet social <b>inopposable aux tiers de bonne foi</b>.</div>
+<div class="i"><b>Risque illimité : SNC (et société de fait)</b>Associés indéfiniment et solidairement responsables. Acte qui dépasse l'objet social : <b>nul</b>.</div>
+</div>
+<div class="key">Pour chaque acte d'un dirigeant, réponds à 3 questions : <b>le contrat est-il valable ?</b> <b>La société est-elle engagée ?</b> <b>Le dirigeant est-il responsable</b> (civil, pénal, fiscal) ?</div>
+</div>
+
+<div class="card"><span class="tag">1 · Créer une société</span>
+<p>La société est un <b>contrat</b> (art. 1832) qui devient une <b>personne morale</b> à l'immatriculation au RCS.</p>
+<ul>
+<li><b>Conditions de tous les contrats</b> : consentement non vicié, capacité, objet social certain et licite.</li>
+<li><b>Conditions propres aux sociétés</b> : des apports, l'<b>affectio societatis</b> (volonté de collaborer sur un pied d'égalité), le partage des bénéfices et la contribution aux pertes.</li>
+</ul>
+<h3 style="margin-top:16px">Les 3 types d'apports</h3>
+<table class="stack"><thead><tr><th>Apport</th><th>Où ?</th><th>À retenir</th></tr></thead><tbody>
+<tr><td><b>Numéraire</b> (argent)</td><td>Partout</td><td>Libéré au minimum à <span class="n">1/5</span> en SARL, <span class="n">1/2</span> en SA et SAS, le reste <span class="n">sous 5 ans</span></td></tr>
+<tr><td><b>Nature</b> (un bien)</td><td>Partout</td><td>En pleine propriété, en usufruit ou en jouissance. Évalué par un <b>commissaire aux apports</b> ; sans lui, associés responsables <span class="n">5 ans</span></td></tr>
+<tr><td><b>Industrie</b> (travail, savoir-faire)</td><td>Partout <b>sauf SA et SE</b></td><td>Pas dans le capital, mais donne droit de vote et dividendes. Sans évaluation, il vaut l'apport de <b>celui qui a le moins apporté</b></td></tr>
+</tbody></table>
+<div class="key">Pas de commissaire aux apports en SARL ou SAS seulement si : <b>unanimité</b> + chaque bien ≤ <span class="n">30 000 €</span> + total des apports en nature ≤ <span class="n">1/2 du capital</span>. En SA, l'évaluation est toujours obligatoire.</div>
+</div>
+
+<div class="card"><span class="tag">2 · Société en formation</span>
+<p>L'acte doit être signé <b>au nom de la société en formation</b>, et le cocontractant doit le savoir.</p>
+<table class="stack"><thead><tr><th>Acte passé…</th><th>La société le reprend par…</th></tr></thead><tbody>
+<tr><td>Avant les statuts</td><td>La <b>liste annexée aux statuts</b></td></tr>
+<tr><td>Après les statuts, avant l'immatriculation</td><td>Un <b>mandat spécial</b></td></tr>
+<tr><td>Après l'immatriculation</td><td>Un <b>vote des associés</b></td></tr>
+</tbody></table>
+<div class="key">Avec reprise, la société est engagée depuis l'origine (substitution rétroactive). Sans reprise, <b>celui qui a signé reste tenu personnellement</b>.</div>
+<p><b>Société créée de fait</b> : des personnes se comportent comme des associés sans en avoir conscience, et rien n'est immatriculé. Elles sont indéfiniment et solidairement responsables ; un tiers n'a qu'à prouver un comportement apparent d'associés. <b>Société en participation</b> : les associés ont volontairement choisi de ne pas l'immatriculer.</p>
+</div>
+
+<div class="card"><span class="tag">3 · Le dirigeant</span>
+<table class="stack"><thead><tr><th>Forme</th><th>Dirigeant</th><th>Qui ?</th><th>Révocation</th></tr></thead><tbody>
+<tr><td>SARL / EURL</td><td><b>Gérant</b></td><td>Toujours une <b>personne physique</b>, associée ou non</td><td><b>Juste motif</b>, AGO à la majorité</td></tr>
+<tr><td>SA</td><td>Administrateurs, DG</td><td>DG : personne physique de moins de 65 ans</td><td>Administrateurs : <b>ad nutum</b> ; DG : juste motif</td></tr>
+<tr><td>SAS</td><td>Président</td><td>Personne physique ou morale</td><td>Selon les statuts</td></tr>
+<tr><td>SNC</td><td>Gérant</td><td>Personne physique ou morale</td><td>—</td></tr>
+</tbody></table>
+<ul>
+<li><b>Sans juste motif</b>, la révocation reste valable mais la société doit des dommages-intérêts.</li>
+<li><b>Ad nutum</b> : pas besoin de motif, mais la révocation ne doit être <b>ni brutale ni injurieuse</b>, sinon dommages-intérêts.</li>
+</ul>
+<div class="key">Cumul mandat + contrat de travail : il faut <b>des fonctions techniques distinctes</b>, <b>une rémunération distincte</b> et <b>un lien de subordination</b> (donc un gérant <b>minoritaire</b>). Le cumul est libre pour le président de SAS ; pour un administrateur de SA, seulement dans les PME.</div>
+</div>
+
+<div class="card"><span class="tag">4 · Les pouvoirs du dirigeant et leurs limites</span>
+<p>Il a les pouvoirs les plus étendus. Avec plusieurs gérants, <b>chacun a tous les pouvoirs</b> et peut s'opposer à un acte <b>avant</b> sa conclusion, en prévenant le tiers.</p>
+<table class="stack"><thead><tr><th>Il dépasse…</th><th>Conséquence</th></tr></thead><tbody>
+<tr><td><b>L'objet social</b></td><td>Risque limité : la société est engagée envers un tiers de bonne foi, le dirigeant est responsable civilement. Risque illimité : l'acte est nul</td></tr>
+<tr><td><b>L'intérêt social</b> (l'intérêt propre de la société)</td><td>Acte annulable, responsabilité civile, poursuites pénales possibles (abus de biens sociaux)</td></tr>
+<tr><td><b>Une limite des statuts</b> (exemple : « au-delà de 11 000 €, autorisation des associés »)</td><td>Limite <b>inopposable aux tiers</b> : la société est engagée, le dirigeant est responsable civilement</td></tr>
+</tbody></table>
+</div>
+
+<div class="card"><span class="tag">5 · La responsabilité du dirigeant (de droit ou de fait)</span>
+<div class="grid2">
+<div><h3>Civile</h3><p>Une faute (violation des statuts, violation de la loi, faute de gestion), un préjudice et un lien de causalité donnent lieu à des <b>dommages-intérêts</b>. Prescription : <span class="n">3 ans</span>. L'action peut être exercée par la société, par un associé (<i>ut singuli</i>) ou par un tiers.</p></div>
+<div><h3>Pénale : abus de biens sociaux</h3><p>Seulement en société à risque limité. Il faut 4 conditions : la <b>mauvaise foi</b>, l'usage des <b>biens de la société</b>, un acte <b>contraire à l'intérêt social</b>, des <b>fins personnelles</b>. Sanction : <span class="n">5 ans</span> + <span class="n">375 000 €</span>.</p></div>
+</div>
+<div class="key"><b>Dirigeant de fait</b> : il dirige sans avoir été nommé, et il est responsable <b>exactement comme</b> un dirigeant nommé.</div>
+<p><b>Fiscale</b> (rare) : en cas de manœuvres frauduleuses, il paie solidairement les impôts de la société.</p>
+</div>
+
+<div class="card"><span class="tag">6 · Les associés et les AG</span>
+<ul>
+<li><b>Convocation</b> : par le dirigeant, <b>par écrit</b>, au moins <span class="n">15 jours</span> avant (<span class="n">6 jours</span> pour la 2e), avec la date, l'heure, le lieu et l'ordre du jour.</li>
+<li>Si elle est irrégulière, les délibérations sont <b>nulles</b>, sauf si <b>tous les associés ont participé</b>.</li>
+<li><b>Consultation écrite</b> ou visioconférence possibles <b>si les statuts le prévoient</b>.</li>
+</ul>
+<div class="key"><b>Modifier les statuts = AGE</b> (capital, nom, objet social, dissolution). <b>Le reste = AGO</b> (comptes, dividendes, nomination et révocation des dirigeants, commissaire aux comptes).</div>
+<table class="stack"><thead><tr><th>Assemblée</th><th>Majorité</th></tr></thead><tbody>
+<tr><td>AGO de SARL</td><td><span class="n">plus de 50 %</span> des parts en 1re consultation</td></tr>
+<tr><td>AGE de SARL créée avant le 04/08/2005</td><td><span class="n">3/4</span> des parts</td></tr>
+<tr><td>AGE de SARL créée après le 04/08/2005</td><td><span class="n">2/3</span> des parts des présents ou représentés</td></tr>
+<tr><td>AGE de SA</td><td><span class="n">2/3</span> des voix des présents ou représentés</td></tr>
+<tr><td>SAS</td><td>Selon les statuts</td></tr>
+</tbody></table>
+<ul>
+<li><b>Parts de SARL</b> : librement cessibles entre associés, ascendants, descendants et conjoints. Pour toute autre personne, il faut l'<b>agrément</b> à la double majorité (associés + parts).</li>
+<li><b>Abus de majorité</b> : décision contraire à l'intérêt social, prise uniquement pour favoriser les majoritaires. Sanction : annulation + dommages-intérêts.</li>
+<li><b>Abus de minorité</b> : bloquer une décision utile à la société pour nuire aux majoritaires. Sanction : dommages-intérêts ou mandataire désigné pour voter.</li>
+</ul>
+</div>
+
+<div class="card"><span class="tag">7 · La dissolution</span>
+<p><b>Causes volontaires</b> : fin du terme (99 ans maximum), réalisation de l'objet social, clause des statuts, <b>décision en AGE</b>, fusion, toutes les parts dans une seule main.</p>
+<p><b>Causes accidentelles</b> : nullité de la société, liquidation judiciaire, <b>dissolution judiciaire pour justes motifs</b> (mésentente qui paralyse la société) demandée par un associé. C'est le juge qui décide.</p>
+<p><b>Liquidation</b> : un liquidateur est nommé, l'activité s'arrête, l'actif est vendu, les créanciers sont payés, le boni éventuel est partagé, puis la société est radiée du RCS.</p>
+</div>
+</section>
+
+<!-- ============ EXERCICES ============ -->
+<section id="v-exercices" class="s">
+<h2>Exercices corrigés</h2>
+<p class="lead">Lis la question, essaie de répondre de tête, puis ouvre la correction. Commence par Pouss Pouss : c'est le modèle le plus proche de demain.</p>
+<div id="exList"></div>
+</section>
+
+<!-- ============ TRAVAIL ============ -->
+<section id="v-travail" class="t">
+<h2>Droit du travail</h2>
+<p class="lead">Au QCM, tout se joue sur les chiffres et les mots exacts. Les chiffres sont en bleu.</p>
+
+<div class="card"><span class="tag">1 · Les bases</span>
+<p>Le contrat de travail repose sur : <b>une prestation de travail</b>, <b>une rémunération</b> et <b>un lien de subordination</b>. La subordination est le critère principal.</p>
+<div class="key"><b>Principe de faveur</b> : en cas de conflit, c'est la règle la plus favorable au salarié qui s'applique. Pour un <b>licenciement</b>, le préavis le plus <b>long</b> ; pour une <b>démission</b>, le préavis le plus <b>court</b>.</div>
+<p><b>Hiérarchie</b> : Constitution > traités > lois > règlements > conventions collectives > usages et règlement intérieur > jurisprudence > contrat de travail.</p>
+<p><b>Règlement intérieur</b> : obligatoire dès <span class="n">50 salariés</span> pendant <span class="n">12 mois</span>. Il passe par le CSE, puis est transmis à l'inspecteur du travail et au greffe du CPH. Il entre en vigueur au plus tôt <span class="n">1 mois</span> après son dépôt. Il ne parle que de discipline, de droits de la défense, de santé et sécurité, et de harcèlement.</p>
+</div>
+
+<div class="card"><span class="tag">2 · Quel juge ?</span>
+<div class="grid2">
+<div><h3>Conseil de prud'hommes</h3><p>Les litiges <b>individuels</b> : salaire, clause de non-concurrence, certificat de travail, sanction, licenciement.</p></div>
+<div><h3>Tribunal judiciaire</h3><p>Le <b>collectif</b> : élections du CSE, délégué syndical, interprétation d'une convention collective, PSE.</p></div>
+</div>
+<p style="margin-top:10px">Contraventions et délits : tribunal de police ou correctionnel. Décisions de l'administration : tribunal administratif.</p>
+<p><b>Preuve</b> : par tous moyens, mais obtenue de façon <b>loyale</b> et en respectant la vie privée, sauf si l'atteinte est indispensable et proportionnée.</p>
+</div>
+
+<div class="card"><span class="tag">3 · L'embauche</span>
+<ul>
+<li>Aucune discrimination. Sanction : nullité + <span class="n">3 ans</span> et <span class="n">45 000 €</span>.</li>
+<li>Formalités : <b>DPAE</b> (déclaration à l'URSSAF) et registre du personnel. Sinon, c'est du <b>travail dissimulé</b>.</li>
+<li>Le CDI à temps plein peut être <b>oral</b>. CDD, intérim et temps partiel : <b>écrit obligatoire</b>.</li>
+<li>Période d'essai en CDI : <span class="n">2 mois</span> pour un employé, <span class="n">3 mois</span> pour un agent de maîtrise, <span class="n">4 mois</span> pour un cadre. Rupture libre, sans motif.</li>
+</ul>
+</div>
+
+<div class="card"><span class="tag">4 · CDD et intérim</span>
+<div class="key">Un CDD ne peut jamais pourvoir durablement un emploi permanent. <b>Sans écrit ni motif, il est réputé CDI.</b></div>
+<ul>
+<li>Motifs : remplacement, accroissement temporaire d'activité, travail saisonnier, CDD d'usage.</li>
+<li>Durée : <span class="n">18 mois</span> maximum, <span class="n">2 renouvellements</span>. Contrat remis dans les <span class="n">2 jours</span> ouvrables.</li>
+<li>S'il continue après son terme, il devient un <b>CDI</b>.</li>
+<li>À la fin : <span class="n">10 %</span> de congés payés + <span class="n">10 %</span> de précarité.</li>
+<li>Délai de carence : <span class="n">1/3</span> de la durée du contrat (<span class="n">1/2</span> si moins de 14 jours).</li>
+<li>Si l'employeur le rompt avant le terme sans raison valable, il doit les salaires jusqu'au terme.</li>
+</ul>
+</div>
+
+<div class="card"><span class="tag">5 · Temps de travail</span>
+<table class="stack"><thead><tr><th>Par semaine</th><th>Par mois</th><th>Par an</th><th>Maximum</th></tr></thead><tbody>
+<tr><td><span class="n">35 h</span></td><td><span class="n">151,67 h</span></td><td><span class="n">1 607 h</span></td><td><span class="n">48 h</span> (44 h en moyenne)</td></tr></tbody></table>
+<ul>
+<li>Repos : <span class="n">20 min</span> de pause pour 6 h, <span class="n">11 h</span> entre deux journées, <span class="n">35 h</span> d'affilée par semaine.</li>
+<li><b>Pas du temps de travail</b> : pause, repas, douche, trajet domicile-travail. <b>Du temps de travail</b> : trajet entre deux lieux de travail, formation.</li>
+<li><b>Heures supplémentaires</b> : <span class="n">+25 %</span> pour les 8 premières, puis <span class="n">+50 %</span>. Contingent : <span class="n">220 h/an</span>. Le salarié ne peut pas refuser.</li>
+<li><b>Temps partiel</b> : <span class="n">24 h</span> par semaine minimum, contrat écrit obligatoire.</li>
+</ul>
+<div class="warn"><b>Calcul type</b> : 47 h avec un salaire de 1 516,70 €. Taux horaire = 10 €. 8 h × 12,50 + 4 h × 15 = 160 €. <b>Total : 1 676,70 €.</b></div>
+</div>
+
+<div class="card"><span class="tag">6 · Congés et salaire</span>
+<ul>
+<li><span class="n">2,5 jours</span> ouvrables par mois, <span class="n">30 jours</span> maximum, du <b>1er juin au 31 mai</b>. En arrêt maladie ordinaire : 2 jours par mois.</li>
+<li>Congés pris entre le <b>1er mai et le 31 octobre</b>, dont au moins <span class="n">12 jours</span> d'affilée.</li>
+<li>Indemnité de congés : <b>1/10e</b> du salaire annuel ou maintien du salaire, <b>le plus favorable</b> des deux.</li>
+<li>Seul le <b>1er mai</b> est obligatoirement chômé.</li>
+<li><b>SMIC</b> : <span class="n">12,31 €/h</span> au 1er janvier 2026 (selon ton cours), environ 1 867 € brut par mois.</li>
+<li>Dans le calcul du SMIC, <b>ne comptent pas</b> : les primes liées aux conditions de travail (nuit, froid, salissure), les heures supplémentaires, la prime d'ancienneté. Le 13e mois ne compte que le mois où il est versé.</li>
+<li>Bulletin de paie conservé <span class="n">5 ans</span>. Salaire au-delà de <span class="n">1 500 €</span> : chèque ou virement. Prescription : <span class="n">3 ans</span>.</li>
+</ul>
+</div>
+
+<div class="card"><span class="tag">7 · Pouvoirs de l'employeur</span>
+<div class="grid2">
+<div><h3>Changement de conditions</h3><p>Horaires, lieu dans le même secteur : il <b>s'impose</b> au salarié. Un refus est une faute.</p></div>
+<div><h3>Modification du contrat</h3><p>Salaire, fonctions, durée du travail : il faut l'<b>accord écrit</b> du salarié.</p></div>
+</div>
+<ul style="margin-top:10px">
+<li>Sanctions légères : blâme, avertissement. Lourdes : mise à pied, rétrogradation, mutation, licenciement. <b>Pas d'amende sur le salaire.</b></li>
+<li>On ne sanctionne pas deux fois la même faute, et jamais à titre préventif.</li>
+<li>La faute doit être sanctionnée dans les <span class="n">2 mois</span> suivant sa connaissance par l'employeur.</li>
+<li><b>Harcèlement moral</b> : agissements répétés. <b>Harcèlement sexuel</b> : répétés, ou une seule pression grave. Sanction : <span class="n">2 ans</span> + <span class="n">30 000 €</span>.</li>
+<li><b>Droit de retrait</b> : en cas de danger grave et imminent. Le salarié prévient l'employeur, sans avoir besoin de son accord.</li>
+</ul>
+</div>
+
+<div class="card"><span class="tag">8 · Rupture du contrat</span>
+<p>Un licenciement exige une <b>cause réelle et sérieuse</b>.</p>
+<table class="stack"><thead><tr><th>Faute</th><th>Définition</th><th>Exemple</th></tr></thead><tbody>
+<tr><td><b>Sérieuse</b></td><td>Justifie le licenciement</td><td>Absences répétées les veilles de jours fériés</td></tr>
+<tr><td><b>Grave</b></td><td>Rend impossible le maintien dans l'entreprise</td><td>Maître-nageur qui quitte son poste</td></tr>
+<tr><td><b>Lourde</b></td><td><b>Intention de nuire</b></td><td>Détourner les clients vers un concurrent</td></tr>
+</tbody></table>
+<div class="key">Procédure : convocation (LRAR ou en main propre) → <span class="n">5 jours</span> ouvrables minimum → entretien → <span class="n">2 jours</span> ouvrables minimum → lettre en <b>LRAR</b> avec les motifs. Préavis : <span class="n">1 mois</span> entre 6 mois et 2 ans d'ancienneté, <span class="n">2 mois</span> au-delà.</div>
+<table class="stack"><thead><tr><th>Licenciement</th><th>Indemnité</th></tr></thead><tbody>
+<tr><td>Normal</td><td>Dès <span class="n">8 mois</span> d'ancienneté : <span class="n">1/4</span> de mois par année, puis <span class="n">1/3</span> à partir de 10 ans</td></tr>
+<tr><td>Nul</td><td>Au moins <span class="n">6 mois</span> de salaire</td></tr>
+<tr><td>Injustifié</td><td><span class="n">0,5 à 20 mois</span> de salaire</td></tr>
+<tr><td>Irrégulier (procédure)</td><td><span class="n">1 mois</span> maximum</td></tr>
+</tbody></table>
+<ul>
+<li>Faute grave ou lourde : ni préavis ni indemnité de licenciement, mais les congés payés restent dus.</li>
+<li><b>Démission</b> : volonté claire et non équivoque ; elle ne se déduit pas d'un comportement.</li>
+<li><b>Rupture conventionnelle</b> : indemnité au moins égale à celle d'un licenciement, <span class="n">15 jours</span> de rétractation, homologation par la DREETS. Elle ouvre droit au chômage.</li>
+<li>Le salarié a <span class="n">12 mois</span> pour contester son licenciement. Le solde de tout compte devient définitif après <span class="n">6 mois</span>.</li>
+</ul>
+</div>
+</section>
+
+<!-- ============ CHIFFRES ============ -->
+<section id="v-chiffres">
+<h2>Cartes chiffres</h2>
+<p class="lead">Touche une carte pour voir la réponse. Rouge : sociétés. Bleu : travail.</p>
+<div class="filters" id="fFilters">
+<button class="chip on" data-f="all">Tout</button><button class="chip" data-f="s">Sociétés</button><button class="chip" data-f="t">Travail</button><button class="chip" id="hideAll">Tout recacher</button>
+</div>
+<div class="flash" id="flash"></div>
+</section>
+
+<!-- ============ QUIZ ============ -->
+<section id="v-quiz">
+<h2>Quiz</h2>
+<div class="filters" id="qFilters">
+<button class="chip on" data-f="t">Travail (ton QCM)</button><button class="chip" data-f="s">Sociétés (le QCM de l'autre classe)</button><button class="chip" id="qReset">Recommencer</button>
+</div>
+<div class="score"><span id="sc">0 / 0</span><div class="bar"><i id="scBar"></i></div></div>
+<div id="qList"></div>
+</section>
+
+<footer>Fait à partir de ton poly d'environnement juridique S3 (IUT Paris Rives de Seine). À vérifier avec tes notes : le calcul des congés du salarié X et le juge compétent pour les échantillons à restituer.</footer>
+</main>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- Exercices ---------- */
+const EX=[
+["Pouss Pouss (SARL) · Chen peut-il être gérant et salarié ?","Il veut devenir directeur technique du service de réparation.",
+"<p class='ans'>Oui.</p><p>Le cumul est possible avec <b>3 conditions</b> : des fonctions techniques distinctes, une rémunération distincte et un lien de subordination. La réparation est bien distincte de la gestion. Chen a <b>30 %</b> des parts, il est donc <b>minoritaire</b> et peut être subordonné. Il faut seulement lui prévoir un salaire propre à ce poste.</p>"],
+["Pouss Pouss · Ses 4 actes sont-ils valables ?","Embauche d'une vendeuse, publicité à 12 000 €, voyage aux Pays-Bas, contrat motos Auto'Boucle.",
+"<table class='stack'><thead><tr><th>Acte</th><th>Contrat</th><th>Société engagée ?</th><th>Responsabilité de Chen</th></tr></thead><tbody><tr><td>Vendeuse</td><td>Valable</td><td>Oui</td><td>Aucune : gestion courante</td></tr><tr><td>Pub à 12 000 € (statuts : autorisation au-delà de 11 000 €)</td><td>Valable</td><td>Oui : une limite des statuts est inopposable aux tiers</td><td>Civile, pour violation des statuts</td></tr><tr><td>Voyage personnel</td><td>Annulable</td><td>—</td><td><b>Abus de biens sociaux</b> (5 ans + 375 000 €), plus civile</td></tr><tr><td>Motos (objet social = vélos)</td><td>Valable</td><td>Oui, si le tiers est de bonne foi</td><td>Civile</td></tr></tbody></table>"],
+["Pouss Pouss · Quel rôle joue Vespo ?","Il dirige la société et signe les contrats importants pendant l'absence de Chen.",
+"<p class='ans'>C'est un dirigeant de fait.</p><p>Il dirige sans avoir été nommé gérant. Il encourt donc <b>la même responsabilité</b> qu'un gérant de droit : civile, pénale et fiscale.</p>"],
+["Pouss Pouss · Comment évincer Chen ?","Vespo veut le voir quitter la société comme gérant, directeur technique et associé.",
+"<ul><li><b>Comme gérant</b> : révocation pour <b>juste motif</b> en AGO, à plus de 50 % des parts. Vespo n'a que 45 % : il a besoin de Muda (25 %), ce qui fait 70 %. Les justes motifs sont là (abus de biens sociaux, dépassements, absences). <b>Bonnes chances.</b></li><li><b>Comme salarié</b> : la révocation ne touche pas le contrat de travail. Il faut un licenciement séparé, avec une cause réelle et sérieuse.</li><li><b>Comme associé</b> : impossible de le forcer. Il ne part que s'il vend ses parts.</li></ul>"],
+["Trottinette (SARL de 2004, 5 associés à 20 %) · Raphaël peut-il signer seul le bail ?","Yannick, co-gérant, est contre.",
+"<p class='ans'>Oui.</p><p>Chaque gérant a <b>tous les pouvoirs</b>. Yannick peut s'opposer, mais <b>avant</b> la signature et en prévenant le bailleur. Si le bail nuit à la société, c'est Raphaël, auteur de la faute de gestion, qui est responsable, pas Yannick.</p>"],
+["Trottinette · Raphaël a-t-il commis une infraction ?","Il a payé 35 000 € d'achats personnels et 10 000 € de frais familiaux avec le chéquier de la société, et s'est accordé une prime.",
+"<p class='ans'>Oui : abus de biens sociaux.</p><p>Les 4 conditions sont réunies : mauvaise foi, biens de la société, acte contraire à l'intérêt social, fins personnelles. Sanction : 5 ans + 375 000 €. Sa rémunération n'est pas à lui de la fixer : elle relève des <b>statuts ou de l'AGO</b>.</p>"],
+["Trottinette · Consultation écrite ? Entrée de Marianne ?","Yannick veut approuver les comptes par écrit et faire entrer sa belle-sœur au capital.",
+"<ul><li><b>Consultation écrite</b> : possible <b>si les statuts le prévoient</b>.</li><li><b>Marianne</b> : l'augmentation de capital relève de l'AGE, à <b>3/4 des parts</b> (SARL d'avant 2005). Une belle-sœur n'est ni ascendante, ni descendante, ni conjointe : il faut aussi l'<b>agrément</b>. Raphaël n'a que 20 %, moins que les 25 % nécessaires pour bloquer : <b>il ne peut pas l'empêcher seul</b>. S'il bloquait sans motif, ce serait un abus de minorité.</li></ul>"],
+["Trottinette · Raphaël peut-il dissoudre la société ?","Il menace de la liquider.",
+"<p class='ans'>Pas seul.</p><p>La dissolution volontaire se vote en AGE (3/4), et il n'a que 20 %. Il peut demander au <b>juge</b> une dissolution pour <b>justes motifs</b> (mésentente qui paralyse la société), mais c'est le juge qui décide. Succès incertain, car il a lui-même causé une partie des problèmes.</p>"],
+["Mélanie · La SARL est-elle engagée par le bail ?","Bail signé par Dimitri le 20 septembre, statuts signés le 4 octobre sans le bail en annexe, immatriculation le 10 octobre.",
+"<p class='ans'>Non, pas pour l'instant.</p><p>Un acte signé <b>avant les statuts</b> doit figurer dans la <b>liste annexée aux statuts</b>. Ce n'est pas le cas : Dimitri reste <b>personnellement tenu</b>. Seule solution : depuis l'immatriculation, un <b>vote des associés</b> pour reprendre le bail.</p>"],
+["Apports A, B, C, D · Types, capital et pourcentages","A : 20 000 € en argent ; B : une clientèle à 10 000 € ; C : l'usage d'un immeuble pendant 10 ans, 15 000 € ; D : ses compétences.",
+"<ul><li>A : <b>numéraire</b>. B : <b>nature en pleine propriété</b>. C : <b>nature en jouissance</b>. D : <b>industrie</b>.</li><li><b>Capital = 45 000 €</b> (l'industrie n'y entre pas).</li><li>D vaut l'apport le plus petit (10 000 €), d'où une base de 55 000 : <b>A 36,4 %, B 18,2 %, C 27,3 %, D 18,2 %</b> des votes et des bénéfices.</li><li>Forme : <b>SARL</b> ou SAS (pas de SA à cause de l'apport en industrie).</li><li>Les apports en nature (25 000 €) dépassent la moitié du capital (22 500 €) : <b>commissaire aux apports obligatoire</b>.</li><li>Créanciers : ils ne peuvent saisir que le patrimoine de la société ; les associés ne paient qu'à hauteur de leurs apports.</li></ul>"],
+["Renov'Tout (SA) · Les 3 questions","Juste Net achète des actions pour avoir un siège ; Propret veut devenir salarié ; Brosse est révoqué brutalement.",
+"<ul><li><b>Juste Net</b> devient actionnaire (vote, dividendes, information) et doit libérer au moins la moitié tout de suite, le reste sous 5 ans. La promesse de siège ne vaut rien : <b>seule l'AGO</b> nomme les administrateurs.</li><li><b>Propret</b> : un administrateur ne peut devenir salarié que <b>dans une PME</b>, avec un vrai travail distinct.</li><li><b>Brosse</b> : la révocation <b>ad nutum</b> est valable, mais elle a été <b>brutale et vexatoire</b> (le lendemain de l'altercation, devant tout le monde). Il peut obtenir des <b>dommages-intérêts</b>, pas sa réintégration.</li></ul>"],
+["Lhermitte (SA) · L'AG est-elle régulière ? Que peut faire Lupo ?","Convocation orale lors d'un dîner, ordre du jour discuté à table, bénéfices mis en réserve tous les ans.",
+"<ul><li><b>Convocation irrégulière</b> : elle doit être écrite, 15 jours avant, avec l'ordre du jour, et adressée à tous. La sanction est la nullité, <b>sauf si tous ont participé</b> : c'est le cas ici (Bernard a voté par correspondance), donc l'AG est probablement sauvée.</li><li><b>Lupo</b> invoque l'<b>abus de majorité</b> : la société est prospère, aucun investissement n'est prévu, la mise en réserve est contraire à l'intérêt social et favorise les majoritaires. Il demande l'<b>annulation</b> + des dommages-intérêts.</li></ul>"],
+["Travail · Mme Martin : quel licenciement, quelle procédure ?","Retards depuis 3 mois, 3 gros clients perdus, travail non facturé. Le directeur veut aller vite.",
+"<ol><li><b>Faute grave</b> : son maintien est impossible, et elle part sans préavis ni indemnité. Pas de faute lourde, car aucune intention de nuire n'est prouvée.</li><li>Agir dans les <b>2 mois</b> ; mise à pied conservatoire possible. Convocation en LRAR, puis <b>5 jours ouvrables</b> minimum avant l'entretien.</li><li>Lettre en <b>LRAR</b> envoyée entre <b>2 jours ouvrables et 1 mois</b> après l'entretien, avec des motifs précis.</li><li>Si les délais ne sont pas respectés : licenciement irrégulier, <b>1 mois</b> de salaire maximum. Si la faute est prescrite : licenciement injustifié, <b>0,5 à 20 mois</b> de salaire.</li></ol>"]
+];
+document.getElementById('exList').innerHTML=EX.map(([t,q,a],i)=>`<details${i===0?' open':''}><summary>${t}</summary><div class="in"><p class="q">${q}</p>${a}</div></details>`).join('');
+
+/* ---------- Flashcards ---------- */
+const FC=[
+["s","Libération du numéraire en SARL","1/5, le reste sous 5 ans"],["s","Libération du numéraire en SA et SAS","1/2"],
+["s","Capital minimum d'une SA","37 000 €"],["s","Dispense de commissaire aux apports","Unanimité + bien ≤ 30 000 € + total ≤ 1/2 du capital"],
+["s","Apport en industrie interdit dans…","SA et SE"],["s","Valeur d'une part d'industrie sans évaluation","Celle de l'associé qui a le moins apporté"],
+["s","Gérant de SARL","Toujours une personne physique"],["s","Révocation d'un administrateur de SA","Ad nutum"],
+["s","Révocation d'un gérant de SARL","Pour juste motif, en AGO"],["s","Abus de biens sociaux","5 ans + 375 000 €"],
+["s","Prescription de l'action en responsabilité civile","3 ans"],["s","Délai de convocation d'une AG","15 jours (6 pour la 2e)"],
+["s","AGE de SARL d'avant le 04/08/2005","3/4 des parts"],["s","AGE de SARL d'après le 04/08/2005","2/3 des parts"],
+["s","Acte signé avant les statuts","Repris s'il est annexé aux statuts"],["s","Modifier les statuts","AGE"],
+["t","Durée légale du travail","35 h, 151,67 h par mois, 1 607 h par an"],["t","Durée maximale par semaine","48 h (44 h en moyenne)"],
+["t","Majoration des heures supplémentaires","+25 % (8 premières), puis +50 %"],["t","Contingent d'heures supplémentaires","220 h par an"],
+["t","Repos entre deux journées","11 h"],["t","Temps partiel minimum","24 h par semaine"],
+["t","Congés payés","2,5 jours par mois, 30 jours maximum"],["t","Durée maximale d'un CDD","18 mois, 2 renouvellements"],
+["t","Fin de CDD","10 % de congés + 10 % de précarité"],["t","Délai pour sanctionner une faute","2 mois"],
+["t","Convocation puis entretien de licenciement","5 jours ouvrables minimum"],["t","Indemnité de licenciement","1/4 de mois par année, puis 1/3 (dès 8 mois d'ancienneté)"],
+["t","Licenciement injustifié","0,5 à 20 mois de salaire"],["t","Rétractation d'une rupture conventionnelle","15 jours calendaires"],
+["t","Règlement intérieur obligatoire","Dès 50 salariés pendant 12 mois"],["t","Harcèlement","2 ans + 30 000 €"]
+];
+const flash=document.getElementById('flash');let ff='all';
+const drawFC=()=>{flash.innerHTML=FC.filter(c=>ff==='all'||c[0]===ff).map(c=>`<button class="fc ${c[0]}"><small>${c[0]==='s'?'Sociétés':'Travail'}</small><span>${esc(c[1])}</span><span class="a">${esc(c[2])}</span><span class="hint">Touche pour voir</span></button>`).join('')};
+drawFC();
+flash.addEventListener('click',e=>{const b=e.target.closest('.fc');if(b)b.classList.toggle('flip')});
+document.getElementById('fFilters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='hideAll'){flash.querySelectorAll('.fc').forEach(x=>x.classList.remove('flip'));return}ff=b.dataset.f;document.querySelectorAll('#fFilters [data-f]').forEach(x=>x.classList.toggle('on',x===b));drawFC()});
+
+/* ---------- Quiz ---------- */
+const QZ={t:[
+["Quel est le critère principal du contrat de travail ?",["La rémunération","Le lien de subordination","L'écrit","La DPAE"],1,"La subordination juridique, c'est-à-dire le pouvoir de diriger, contrôler et sanctionner."],
+["Démission : le contrat prévoit 1 mois de préavis, la convention collective 2 mois. Lequel s'applique ?",["2 mois","1 mois","1 mois et demi","Aucun"],1,"Principe de faveur : un préavis court est plus favorable au salarié qui démissionne."],
+["Un CDD sans écrit…",["Est nul","Est réputé CDI","Reste valable","Devient de l'intérim"],1,"Sans écrit ni motif, le CDD est réputé CDI."],
+["À défaut d'accord, les 8 premières heures supplémentaires sont majorées de…",["10 %","25 %","50 %","100 %"],1,"+25 %, puis +50 % au-delà."],
+["Quel temps est du travail effectif ?",["Le trajet domicile-travail","La douche","Le trajet entre deux lieux de travail","La pause déjeuner"],2,"Le trajet entre deux lieux de travail et la formation comptent comme du travail effectif."],
+["Le règlement intérieur est obligatoire dès…",["11 salariés","20 salariés","50 salariés pendant 12 mois","250 salariés"],2,"C'est la règle de la loi PACTE."],
+["Qui juge un litige sur l'élection du CSE ?",["Le conseil de prud'hommes","Le tribunal judiciaire","Le tribunal administratif","Le tribunal correctionnel"],1,"Le collectif relève du tribunal judiciaire, l'individuel des prud'hommes."],
+["Qu'est-ce qui compte dans le calcul du SMIC ?",["La prime de nuit","Les heures supplémentaires","Les avantages en nature","La prime d'ancienneté"],2,"Les primes liées aux conditions de travail, les heures supplémentaires et l'ancienneté sont exclues."],
+["La faute lourde suppose…",["Une faute répétée","L'intention de nuire","Une perte financière","Une condamnation"],1,"La faute grave empêche le maintien du salarié ; la faute lourde suppose l'intention de nuire."],
+["Délai pour sanctionner une faute ?",["15 jours","1 mois","2 mois","3 ans"],2,"2 mois à compter du jour où l'employeur en a connaissance."],
+["Entre la convocation et l'entretien de licenciement, il faut au minimum…",["2 jours ouvrables","5 jours ouvrables","15 jours","1 mois"],1,"5 jours ouvrables, puis 2 jours minimum avant la lettre."],
+["Combien de jours de congés payés par mois de travail ?",["2","2,08","2,5","3"],2,"2,5 jours ouvrables, 30 maximum par an."],
+["La durée maximale d'un CDD est en principe de…",["9 mois","12 mois","18 mois","24 mois"],2,"18 mois, avec 2 renouvellements maximum."],
+["Combien de temps dure la rétractation d'une rupture conventionnelle ?",["7 jours","15 jours calendaires","15 jours ouvrables","1 mois"],1,"Puis la DREETS homologue en 15 jours."],
+["Un licenciement sans cause réelle et sérieuse donne droit à…",["1 mois maximum","0,5 à 20 mois","6 mois minimum","Rien"],1,"1 mois maximum concerne la procédure irrégulière ; 6 mois minimum, le licenciement nul."],
+["Une sanction pécuniaire (retenue sur salaire)…",["Est autorisée si le RI la prévoit","Est interdite","Est limitée à 10 %","Exige l'accord du CSE"],1,"Elle est interdite, sous peine de 3 750 € d'amende."]
+],s:[
+["Où les apports en industrie sont-ils interdits ?",["SARL","SAS","SA","EURL"],2,"Ils sont interdits en SA et SE, autorisés ailleurs."],
+["Qu'est-ce qu'une société créée de fait ?",["Une société radiée","Des personnes agissant en associés sans en avoir conscience","Une société volontairement non immatriculée","Une société en formation"],1,"La société volontairement non immatriculée, c'est la société en participation."],
+["Qui peut exercer la gérance d'une SARL ?",["Une personne morale","Uniquement un associé","Une ou plusieurs personnes physiques","Le commissaire aux comptes"],2,"Toujours une personne physique, associée ou non."],
+["L'intérêt social, c'est l'intérêt…",["Du dirigeant","Des associés","De la société en tant que personne morale","Des salariés"],2,"L'intérêt propre de la société."],
+["Une décision collective extraordinaire…",["Modifie les statuts","Approuve les comptes","Nomme le gérant","Distribue les dividendes"],0,"C'est le domaine de l'AGE."],
+["Libération du capital d'une SARL à la constitution",["1/2 du capital","1/4 du capital","1/5 des apports en numéraire","La totalité"],2,"Le reste dans les 5 ans."],
+["Les actes accomplis avant la signature des statuts…",["Sont repris automatiquement","Sont repris s'ils sont annexés aux statuts","Restent toujours à la charge de celui qui a signé","Sont nuls"],1,"Après les statuts : mandat spécial ; après l'immatriculation : vote des associés."],
+["Un tiers qui invoque une société créée de fait doit prouver…",["Tous les éléments du contrat","Un comportement apparent d'associés","Une immatriculation","Un écrit"],1,"L'apparence suffit pour un tiers."],
+["Qu'est-ce qui peut causer la dissolution d'une SARL ?",["La fin du mandat du gérant","Un chiffre d'affaires faible","Une mésentente qui paralyse la société","Un nouvel associé"],2,"Dissolution judiciaire pour justes motifs (ou décision en AGE)."],
+["Un dirigeant de SARL qui utilise la carte de la société pour ses vacances commet…",["Un abus de majorité","Un abus de biens sociaux","Un abus de minorité","Rien si c'est remboursé un jour"],1,"Sanction : 5 ans + 375 000 €."]
+]};
+let qset='t',answered={};
+const qList=document.getElementById('qList'),sc=document.getElementById('sc'),bar=document.getElementById('scBar');
+const upd=()=>{const L=QZ[qset].length,a=Object.values(answered),ok=a.filter(Boolean).length;sc.textContent=`${ok} bonne${ok>1?'s':''} sur ${a.length} répondue${a.length>1?'s':''} · ${L} questions`;bar.style.width=(a.length?ok/L*100:0)+'%'};
+const drawQ=()=>{answered={};qList.innerHTML=QZ[qset].map((q,i)=>`<div class="qz" data-i="${i}"><div class="p">${i+1}. ${esc(q[0])}</div><div class="opts">${q[1].map((o,j)=>`<button data-j="${j}">${esc(o)}</button>`).join('')}</div><div class="ex">${esc(q[3])}</div></div>`).join('');upd()};
+drawQ();
+qList.addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;const box=b.closest('.qz'),i=+box.dataset.i;if(box.classList.contains('done'))return;const q=QZ[qset][i],j=+b.dataset.j;box.classList.add('done');box.querySelectorAll('.opts button')[q[2]].classList.add('good');if(j!==q[2])b.classList.add('bad');answered[i]=j===q[2];upd()});
+document.getElementById('qFilters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id!=='qReset'){qset=b.dataset.f;document.querySelectorAll('#qFilters [data-f]').forEach(x=>x.classList.toggle('on',x===b))}drawQ()});
+
+/* ---------- Routing ---------- */
+const views=['societes','exercices','travail','chiffres','quiz'];
+const show=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:'societes';views.forEach(x=>document.getElementById('v-'+x).classList.toggle('on',x===v));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v))};
+window.addEventListener('hashchange',()=>{show();window.scrollTo({top:document.querySelector('nav').offsetTop})});
+show();
+}
+</script>
+</body>
+</html>
