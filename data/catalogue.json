@@ -14,5 +14,21 @@
   "resume": "Sources, contrat, exécution, rupture. Tombe en QCM.",
   "source": "prof",
   "date": "2026-11-29"
+ },
+ {
+  "id": "cdg-s3-couts-complets-20261129",
+  "matiere": "cdg-s3",
+  "titre": "Les coûts complets",
+  "resume": "Charges incorporables, centres d'analyse, unités d'œuvre, coût d'achat, de production, de revient et résultat analytique.",
+  "source": "reference",
+  "date": "2026-11-29"
+ },
+ {
+  "id": "ang-s3-business-english-accounting-20261129",
+  "matiere": "ang-s3",
+  "titre": "Business English : accounting and finance",
+  "resume": "Vocabulaire comptable et financier, états financiers en anglais et e-mails professionnels.",
+  "source": "reference",
+  "date": "2026-11-29"
  }
 ]

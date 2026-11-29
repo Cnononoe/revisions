@@ -1,0 +1,135 @@
+{
+ "id": "ang-s3-business-english-accounting-20261129",
+ "matiere": "ang-s3",
+ "titre": "Business English : accounting and finance",
+ "source": "reference",
+ "createdAt": "2026-11-29",
+ "enrichi": null,
+ "resume": "Vocabulaire comptable et financier, états financiers en anglais et e-mails professionnels.",
+ "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+ "chapitres": [
+  {
+   "titre": "1. Accounting vocabulary: the basics",
+   "contenu": "### Key terms\n| Français | English |\n|---|---|\n| comptabilité | **accounting** / bookkeeping |\n| expert-comptable | **chartered accountant** (UK) / **CPA** (US) |\n| commissaire aux comptes | **statutory auditor** |\n| charges | **expenses** |\n| produits | **income** / **revenue** |\n| chiffre d'affaires | **turnover** (UK) / **sales revenue** (US) |\n| bénéfice | **profit** |\n| perte | **loss** |\n| exercice comptable | **financial year** / fiscal year |\n| écriture | **entry** / journal entry |\n| grand livre | **ledger** |\n| journal | **journal** / daybook |\n| balance | **trial balance** |\n| facture | **invoice** |\n| avoir | **credit note** |\n\n### Debit and credit\n**Debit** (left side), **credit** (right side). **Double-entry bookkeeping** : each transaction is recorded twice, total debits = total credits.\n\n### Accounting principles\n- **Going concern** : continuité d'exploitation.\n- **Accruals** (accrual basis) : indépendance des exercices.\n- **Prudence** (conservatism) : prudence.\n- **Consistency** : permanence des méthodes."
+  },
+  {
+   "titre": "2. The financial statements",
+   "contenu": "### The balance sheet\nThe **balance sheet** shows the company's financial position at a given date.\n- **Assets** (actif) : **non-current assets** (fixed assets: property, plant and equipment, intangible assets) and **current assets** (inventories, trade receivables, cash).\n- **Liabilities** (dettes) : **current liabilities** (trade payables, short-term loans) and **non-current liabilities** (long-term debt).\n- **Equity** (capitaux propres) : share capital, reserves, retained earnings.\n\n**Assets = Liabilities + Equity.**\n\n### The income statement (profit and loss account)\nShows performance over a period: **revenue − cost of sales = gross profit**; gross profit − operating expenses = **operating profit** (EBIT); − interest − tax = **net profit**.\n\n### The cash flow statement\nThree sections: **operating**, **investing** and **financing** activities.\n\n### Useful terms\n| Français | English |\n|---|---|\n| amortissement | **depreciation** (tangible) / **amortisation** (intangible) |\n| dépréciation | **impairment** |\n| provision | **provision** |\n| stocks | **inventories** / stock |\n| créances clients | **trade receivables** |\n| dettes fournisseurs | **trade payables** |\n| trésorerie | **cash** |\n| résultat net | **net income** |\n| EBE | **EBITDA** (approx.) |"
+  },
+  {
+   "titre": "3. Financial analysis and ratios in English",
+   "contenu": "### Key ratios\n| Ratio | English | Formula |\n|---|---|---|\n| Marge brute | **gross margin** | gross profit / revenue |\n| Marge nette | **net margin** | net profit / revenue |\n| Liquidité | **current ratio** | current assets / current liabilities |\n| Endettement | **gearing** / debt-to-equity | net debt / equity |\n| Rentabilité | **return on equity (ROE)** | net profit / equity |\n\n### Describing figures\n- To go up: **increase, rise, grow, climb, jump** (sharply).\n- To go down: **decrease, fall, drop, decline, slump**.\n- To stay stable: **remain stable, level off, stay flat**.\n- Prepositions: *Sales rose **by** 5 % **to** €2 million **from** €1.9 million; an increase **of** 5 %; **between** 2025 **and** 2026.*\n\n### Adverbs and adjectives\n**sharp/sharply**, **slight/slightly**, **steady/steadily**, **gradual/gradually**, **significant/significantly**.\n\n### Example\n*Net profit **fell sharply by 12 %** to €340,000 because of higher raw material costs.*"
+  },
+  {
+   "titre": "4. Business e-mails and professional writing",
+   "contenu": "### Structure of a formal e-mail\n1. **Subject line**: short and precise (*Invoice no. 2045 – payment reminder*).\n2. **Greeting**: *Dear Mr Smith,* / *Dear Sir or Madam,* (unknown recipient) / *Hello Anna,* (informal).\n3. **Opening**: *I am writing to…* / *Further to our phone call…* / *Thank you for your e-mail of 12 November.*\n4. **Body**: one idea per paragraph.\n5. **Closing**: *I look forward to hearing from you.* / *Please do not hesitate to contact me.*\n6. **Sign-off**: *Kind regards,* / *Best regards,* / *Yours faithfully* (Dear Sir or Madam) / *Yours sincerely* (Dear Mr Smith).\n\n### Useful phrases\n| Function | Phrase |\n|---|---|\n| Request | *Could you please send me…?* / *I would be grateful if you could…* |\n| Attach | *Please find attached…* |\n| Apologise | *We apologise for the inconvenience.* |\n| Remind | *This is a friendly reminder that invoice no. … is overdue.* |\n| Refuse | *Unfortunately, we are unable to…* |\n| Confirm | *I am pleased to confirm…* |\n\n### Style\nBe **concise**, polite and clear; avoid contractions in formal messages; use the **modal verbs** (could, would) for politeness."
+  },
+  {
+   "titre": "5. Banking, payment and financing vocabulary",
+   "contenu": "### Payment\n| Français | English |\n|---|---|\n| virement | **bank transfer** |\n| chèque | **cheque** (UK) / check (US) |\n| prélèvement | **direct debit** |\n| échéance | **due date** |\n| retard de paiement | **late payment** / overdue |\n| acompte | **deposit** / down payment |\n| remise | **discount** |\n| délai de paiement | **payment terms** |\n\n### Financing\n- **Loan**, **mortgage**, **overdraft** (découvert), **interest rate**, **to borrow / to lend**, **to repay**.\n- **Share** (action), **shareholder**, **dividend**, **bond** (obligation), **stock market**.\n- **Equity financing** vs **debt financing**.\n- **Venture capital**, **crowdfunding**.\n\n### Tax and audit\n- **VAT** (value added tax), **corporation tax**, **tax return**, **tax evasion** (illegal) vs **tax avoidance** (legal).\n- **Audit**, **auditor**, **internal control**, **compliance**, **fraud**."
+  },
+  {
+   "titre": "6. Grammar points for business English",
+   "contenu": "### Tenses commonly used\n- **Present simple**: routine facts (*We close the books on 31 December.*).\n- **Present perfect**: link with the present (*Sales have increased since January.*).\n- **Past simple**: finished past with date (*Profit fell in 2025.*).\n- **Future** (*will* / *going to*): *We will publish the results next week.*\n\n### Passive voice\nVery frequent in reports: *The accounts **were approved** by the board.* / *The invoice **has been paid**.*\n\n### Conditionals\n- **Type 1**: *If the customer pays on time, we will offer a discount.*\n- **Type 2**: *If we had more cash, we would invest.*\n\n### Comparatives and superlatives\n*higher than*, *the most profitable*, *less expensive*.\n\n### False friends\n| Mot anglais | Faux sens | Vrai sens |\n|---|---|---|\n| **actually** | actuellement | en fait |\n| **eventually** | éventuellement | finalement |\n| **to attend** | attendre | assister à |\n| **library** | librairie | bibliothèque |\n| **currently** | couramment | actuellement |"
+  },
+  {
+   "titre": "7. Method for the exam",
+   "contenu": "### Typical exercises\n1. **Vocabulary** : translate or match terms (*assets, liabilities, turnover*).\n2. **Reading comprehension** : annual report extract, press article on results.\n3. **Writing** : formal e-mail (80 to 150 words) or short summary of figures.\n4. **Listening / oral** : present a company's results in 2 minutes.\n\n### Oral presentation of figures\n*Good morning. I'd like to present our results. First, turnover rose by 8 % to €4.2 million. Second, operating profit remained stable. Finally, net debt fell significantly.*\n\n### Tips\n- Learn the **vocabulary in families** (assets / liabilities / equity).\n- Check the **prepositions** with figures (*by*, *to*, *from*, *of*).\n- In an e-mail, always include: **subject, greeting, purpose, request / information, closing, sign-off**.\n- Do not translate word for word: avoid *false friends*."
+  }
+ ],
+ "fiche": [
+  {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["E-mail : **objet, formule, but, corps, clôture**", "Chiffres : verbe + **by / to / from**", "Apprends le vocabulaire **par familles**", "Attention aux **faux amis**", "Relis : temps, accord, ponctuation"]},
+  {"titre": "Accounting basics", "couleur": "b", "points": ["**Expenses** = charges, **income** = produits", "**Profit** / **loss**", "**Financial year** = exercice", "**Ledger** = grand livre"]},
+  {"titre": "Principles", "couleur": "b", "points": ["**Going concern** : continuité", "**Accruals** : indépendance des exercices", "**Prudence** : prudence", "**Consistency** : permanence"]},
+  {"titre": "Balance sheet", "couleur": "g", "points": ["**Assets** = **Liabilities** + **Equity**", "**Non-current** vs **current**", "**Receivables** / **payables**", "**Inventories** = stocks"]},
+  {"titre": "Income statement", "couleur": "g", "points": ["Revenue − cost of sales = **gross profit**", "− expenses = **operating profit**", "− interest − tax = **net profit**"]},
+  {"titre": "Depreciation", "couleur": "o", "points": ["**Depreciation** : tangible", "**Amortisation** : intangible", "**Impairment** = dépréciation"]},
+  {"titre": "Ratios", "couleur": "o", "points": ["**Gross margin**, **net margin**", "**Current ratio**", "**Gearing**", "**ROE**"]},
+  {"titre": "Describing trends", "couleur": "v", "points": ["Up : **rise, grow, climb**", "Down : **fall, drop, decline**", "Stable : **level off**", "**sharply**, **slightly**, **steadily**"]},
+  {"titre": "Prepositions", "couleur": "v", "points": ["Rise **by** 5 % (écart)", "**to** €2 m (résultat)", "**from** €1.9 m (départ)", "increase **of** 5 %"]},
+  {"titre": "E-mail formulas", "couleur": "p", "points": ["**Dear Mr Smith** → **Yours sincerely**", "**Dear Sir or Madam** → **Yours faithfully**", "**Please find attached**", "**I look forward to hearing from you**"]},
+  {"titre": "Payment", "couleur": "p", "points": ["**Bank transfer**, **direct debit**", "**Due date**, **overdue**", "**Deposit**, **discount**", "**Credit note** = avoir"]},
+  {"titre": "Finance", "couleur": "t", "points": ["**Loan**, **overdraft**", "**Share**, **bond**, **dividend**", "**Equity** vs **debt financing**"]},
+  {"titre": "Faux amis", "couleur": "r", "points": ["**actually** = en fait", "**eventually** = finalement", "**to attend** = assister à", "**currently** = actuellement"]}
+ ],
+ "quiz": [
+  {"titre": "Les essentiels", "questions": [
+   {"q": "Que signifie « expenses » ?", "options": ["Produits", "Charges", "Stocks", "Dettes"], "bonne": 1, "explication": "Expenses = charges ; income / revenue = produits."},
+   {"q": "Que signifie « turnover » en anglais britannique ?", "options": ["Chiffre d'affaires", "Bénéfice", "Rotation du personnel uniquement", "Trésorerie"], "bonne": 0, "explication": "Turnover (UK) = chiffre d'affaires ; il a aussi le sens de rotation du personnel."},
+   {"q": "Quelle est l'équation du bilan ?", "options": ["Assets = Liabilities + Equity", "Assets = Liabilities − Equity", "Equity = Assets + Liabilities", "Profit = Assets − Equity"], "bonne": 0, "explication": "L'actif est financé par les dettes (liabilities) et les capitaux propres (equity)."},
+   {"q": "« Trade receivables » désigne :", "options": ["Les dettes fournisseurs", "Les créances clients", "Les stocks", "Le capital"], "bonne": 1, "explication": "Receivables = créances ; payables = dettes."},
+   {"q": "Que signifie « statutory auditor » ?", "options": ["Expert-comptable", "Commissaire aux comptes", "Directeur financier", "Comptable"], "bonne": 1, "explication": "Statutory auditor = commissaire aux comptes."},
+   {"q": "« Depreciation » concerne :", "options": ["Les immobilisations corporelles", "Les créances", "Les stocks seulement", "Le capital"], "bonne": 0, "explication": "Depreciation : tangible assets ; amortisation : intangible assets."},
+   {"q": "Que signifie « credit note » ?", "options": ["Note de crédit bancaire", "Avoir", "Facture", "Devis"], "bonne": 1, "explication": "Une credit note est un avoir émis au client."},
+   {"q": "« Net profit » correspond à :", "options": ["Résultat net", "Marge brute", "Chiffre d'affaires", "Résultat d'exploitation"], "bonne": 0, "explication": "Net profit = résultat net ; operating profit = résultat d'exploitation."},
+   {"q": "« Going concern » signifie :", "options": ["Prudence", "Continuité d'exploitation", "Permanence des méthodes", "Indépendance des exercices"], "bonne": 1, "explication": "Going concern = continuité d'exploitation."},
+   {"q": "« Overdraft » signifie :", "options": ["Découvert bancaire", "Prêt immobilier", "Dividende", "Virement"], "bonne": 0, "explication": "Overdraft = découvert."}
+  ]},
+  {"titre": "Chiffres, délais et pièges", "questions": [
+   {"q": "Quelle phrase est correcte ?", "options": ["Sales rose of 5 %.", "Sales rose by 5 %.", "Sales rose with 5 %.", "Sales rose at 5 %."], "bonne": 1, "explication": "Rise **by** un pourcentage ; an increase **of** 5 %."},
+   {"q": "Que signifie « actually » ?", "options": ["Actuellement", "En fait", "Finalement", "Récemment"], "bonne": 1, "explication": "Actually = en fait ; actuellement se dit currently."},
+   {"q": "« Eventually » signifie :", "options": ["Éventuellement", "Finalement", "Rapidement", "Probablement"], "bonne": 1, "explication": "Eventually = finalement ; éventuellement = possibly."},
+   {"q": "Quelle formule de fin convient pour « Dear Sir or Madam » ?", "options": ["Yours sincerely", "Yours faithfully", "Best wishes", "Cheers"], "bonne": 1, "explication": "Dear Sir or Madam → Yours faithfully ; Dear Mr Smith → Yours sincerely."},
+   {"q": "Which verb means « chuter brutalement » ?", "options": ["to slump", "to level off", "to remain", "to grow"], "bonne": 0, "explication": "To slump / plummet = chuter."},
+   {"q": "« To attend a meeting » signifie :", "options": ["Attendre une réunion", "Assister à une réunion", "Annuler une réunion", "Organiser une réunion"], "bonne": 1, "explication": "To attend = assister à ; attendre = to wait for."},
+   {"q": "Quelle est la différence entre tax evasion et tax avoidance ?", "options": ["Evasion est légale", "Avoidance est légale, evasion est illégale", "Les deux sont illégales", "Les deux sont légales"], "bonne": 1, "explication": "Tax avoidance = optimisation légale ; tax evasion = fraude fiscale."},
+   {"q": "Current ratio = ?", "options": ["Current assets / current liabilities", "Net profit / equity", "Debt / equity", "Gross profit / revenue"], "bonne": 0, "explication": "Le current ratio mesure la liquidité à court terme."},
+   {"q": "« Direct debit » signifie :", "options": ["Virement", "Prélèvement", "Chèque", "Découvert"], "bonne": 1, "explication": "Direct debit = prélèvement ; bank transfer = virement."},
+   {"q": "Le passif non courant en anglais est :", "options": ["Current liabilities", "Non-current liabilities", "Current assets", "Equity"], "bonne": 1, "explication": "Non-current liabilities = dettes à long terme."}
+  ]},
+  {"titre": "Mises en situation", "questions": [
+   {"q": "Vous ne connaissez pas le nom du destinataire. Quelle formule d'ouverture ?", "options": ["Dear Sir or Madam,", "Hi mate,", "Dear John,", "To whom,"], "bonne": 0, "explication": "Dear Sir or Madam est la formule formelle pour un destinataire inconnu."},
+   {"q": "Vous joignez une facture à un e-mail. Quelle phrase ?", "options": ["I join the invoice.", "Please find attached the invoice.", "The invoice is in attachment of me.", "Attach invoice."], "bonne": 1, "explication": "Please find attached… est la formule standard."},
+   {"q": "Un client a une facture impayée. Quel objet d'e-mail convient ?", "options": ["Hello!", "Invoice no. 2045 – payment reminder", "URGENT!!!", "Money"], "bonne": 1, "explication": "L'objet doit être précis et professionnel."},
+   {"q": "« Turnover rose to €4 m from €3.8 m » : de combien a augmenté le CA ?", "options": ["€4 m", "€0.2 m", "€3.8 m", "€7.8 m"], "bonne": 1, "explication": "4 − 3,8 = 0,2 million ; 'to' = résultat, 'from' = départ."},
+   {"q": "Choisissez la phrase passive correcte.", "options": ["The accounts approved by the board.", "The accounts were approved by the board.", "The accounts was approve by the board.", "The accounts are approving by the board."], "bonne": 1, "explication": "Passif : be + participe passé."},
+   {"q": "Un associé demande ce qu'est un « dividend ». Quelle réponse ?", "options": ["A loan from the bank", "A share of profit paid to shareholders", "A tax", "A type of invoice"], "bonne": 1, "explication": "Un dividend est la part du bénéfice versée aux actionnaires."},
+   {"q": "Quel est l'équivalent de « EBE » ?", "options": ["EBITDA (approximativement)", "ROE", "VAT", "Gearing"], "bonne": 0, "explication": "EBITDA est proche de l'excédent brut d'exploitation."},
+   {"q": "Vous refusez poliment une demande de délai. Quelle phrase ?", "options": ["No way.", "Unfortunately, we are unable to extend the payment terms.", "We refuse.", "Never."], "bonne": 1, "explication": "Unfortunately, we are unable to… : refus poli."},
+   {"q": "Phrase correcte avec present perfect :", "options": ["Sales increased since January.", "Sales have increased since January.", "Sales are increasing since January.", "Sales has increased since January."], "bonne": 1, "explication": "Since + present perfect : lien entre passé et présent."},
+   {"q": "Une société finance son projet par émission d'actions. Il s'agit de :", "options": ["Debt financing", "Equity financing", "Overdraft", "Leasing"], "bonne": 1, "explication": "L'émission d'actions = equity financing."}
+  ]}
+ ],
+ "cartes": [
+  {"q": "Charges ?", "r": "Expenses"},
+  {"q": "Produits ?", "r": "Income / revenue"},
+  {"q": "Chiffre d'affaires ?", "r": "Turnover (UK) / sales revenue (US)"},
+  {"q": "Bénéfice ?", "r": "Profit"},
+  {"q": "Commissaire aux comptes ?", "r": "Statutory auditor"},
+  {"q": "Équation du bilan ?", "r": "Assets = Liabilities + Equity"},
+  {"q": "Créances clients ?", "r": "Trade receivables"},
+  {"q": "Dettes fournisseurs ?", "r": "Trade payables"},
+  {"q": "Stocks ?", "r": "Inventories"},
+  {"q": "Amortissement corporel / incorporel ?", "r": "Depreciation / amortisation"},
+  {"q": "Dépréciation ?", "r": "Impairment"},
+  {"q": "Avoir ?", "r": "Credit note"},
+  {"q": "Prélèvement ?", "r": "Direct debit"},
+  {"q": "Découvert ?", "r": "Overdraft"},
+  {"q": "Continuité d'exploitation ?", "r": "Going concern"},
+  {"q": "Formule de fin après « Dear Sir or Madam » ?", "r": "Yours faithfully"},
+  {"q": "Formule de fin après « Dear Mr Smith » ?", "r": "Yours sincerely"},
+  {"q": "Augmenter de 5 % jusqu'à 2 M€ ?", "r": "Rise by 5 % to €2 million"},
+  {"q": "Faux ami : actually ?", "r": "En fait (pas « actuellement »)"},
+  {"q": "Faux ami : to attend ?", "r": "Assister à (pas « attendre »)"}
+ ],
+ "redaction": [
+  {
+   "titre": "Writing a payment reminder e-mail",
+   "enonce": "You work in the accounts department of **Dubois & Fils**, a French wholesaler. Invoice no. **2045** for **€3,600**, issued on **15 October 2026** with payment terms of 30 days, remains unpaid by your customer **Brightline Ltd** (contact: **Ms Sarah Clark**).\n\nWrite a formal e-mail (about 100 words): include a subject line, remind her of the invoice, ask for payment within 7 days and offer to help.",
+   "attendus": ["Objet précis", "Formule d'appel avec Ms Clark", "Référence de la facture, montant, échéance", "Demande de paiement sous 7 jours", "Clôture polie, Yours sincerely"],
+   "corrige": "**Subject:** Invoice no. 2045 – payment reminder\n\nDear Ms Clark,\n\nI am writing to remind you that invoice no. 2045 for €3,600, issued on 15 October 2026, was due for payment on 14 November 2026. According to our records, we have not yet received your payment.\n\nCould you please arrange the transfer within the next seven days? If you have already paid, please disregard this message. Should there be any problem with the invoice, do not hesitate to contact me.\n\nThank you for your cooperation. I look forward to hearing from you.\n\nYours sincerely,\n\nAccounts Department, Dubois & Fils"
+  },
+  {
+   "titre": "Describing the results of a company",
+   "enonce": "Using the figures below, write a short paragraph (80 to 100 words) for the annual report of **Novatech SA**.\n\n| | 2025 | 2026 |\n|---|---|---|\n| Turnover | €8.0 m | €8.8 m |\n| Net profit | €0.50 m | €0.44 m |\n| Net debt | €2.0 m | €1.5 m |",
+   "attendus": ["Turnover rose by 10 % to €8.8 m", "Net profit fell by 12 % to €0.44 m", "Net debt decreased by 25 % to €1.5 m", "Prépositions correctes et connecteurs"],
+   "corrige": "In 2026, Novatech SA's **turnover rose by 10 % to €8.8 million**, up from €8.0 million in 2025. However, **net profit fell by 12 % to €0.44 million**, mainly because of higher costs. On a positive note, **net debt decreased significantly by 25 % to €1.5 million**, which strengthens the company's financial position. Overall, the group has grown, but it must control its expenses to improve profitability next year."
+  },
+  {
+   "titre": "Explaining the financial statements",
+   "enonce": "A foreign investor asks you, in English, to explain the three main financial statements of a company.\n\n1. Name and define each statement.\n2. Give the main headings of the balance sheet.\n3. Explain the difference between **depreciation** and **impairment**.",
+   "attendus": ["Balance sheet, income statement, cash flow statement", "Assets, liabilities, equity", "Depreciation = usure régulière ; impairment = perte de valeur exceptionnelle"],
+   "corrige": "**1.** The **balance sheet** shows assets, liabilities and equity at a given date. The **income statement** shows revenue, expenses and profit over a period. The **cash flow statement** shows cash movements from operating, investing and financing activities.\n\n**2.** Assets (non-current and current), liabilities (non-current and current) and equity (share capital, reserves, retained earnings); assets = liabilities + equity.\n\n**3.** **Depreciation** spreads the cost of a tangible asset over its useful life. **Impairment** is an exceptional reduction in an asset's value when its recoverable amount falls below its carrying amount."
+  }
+ ]
+}

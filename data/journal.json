@@ -3,5 +3,15 @@
   "date": "2026-11-29",
   "action": "création",
   "detail": "Site créé avec le cours de droit (sociétés et travail)."
+ },
+ {
+  "date": "2026-11-29",
+  "action": "nouveau cours",
+  "detail": "Les coûts complets (Contrôle de gestion) : 7 chapitres, 30 questions"
+ },
+ {
+  "date": "2026-11-29",
+  "action": "nouveau cours",
+  "detail": "Business English : accounting and finance (Anglais) : 7 chapitres, 30 questions"
  }
 ]
