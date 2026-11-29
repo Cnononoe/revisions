@@ -194,13 +194,24 @@ function renderCours(tb,c){
  tb.innerHTML=dv+(c.chapitres||[]).map((ch,i)=>`<details class="ch"${i===0?' open':''}><summary>${esc(ch.titre)}</summary><div class="in">${ch.html?ch.html:md(ch.contenu)}</div></details>`).join('')+(c.source==='reference'?'<div class="note">Cours rédigé d’après le programme national, sans tes photos : vérifie-le avec ton cours.</div>':'');
 }
 
+/* ---------- demandes à l'agent (issue GitHub pré-remplie) ---------- */
+const TYPES={essentiels:'Questions de cours',pieges:'Chiffres, délais et pièges',cas:'Mini cas pratiques',vraifaux:'Vrai ou faux justifié',difficile:'Niveau difficile'};
+function demande(c,quoi,type){
+ const titre=(quoi==='serie'?'Nouvelle série « '+(TYPES[type]||type)+' »':'Nouveau sujet de rédaction')+' · '+c.titre;
+ const body='cours: '+c.id+'\nquoi: '+quoi+'\ntype: '+(type||'-')+'\n\nDemande envoyée depuis le site de révision. Appuie sur « Create » : l’agent École s’en occupe.';
+ window.open(DEPOT+'/issues/new?title='+encodeURIComponent(titre)+'&body='+encodeURIComponent(body),'_blank');
+ toast('Valide sur GitHub avec « Create », puis recharge cette page dans quelques minutes.');
+}
+
 /* ---------- quiz ---------- */
 const allSeries=c=>(c.quiz||[]).map((s,i)=>({key:'s'+i,...s}));
 function renderQuizList(tb,c,p){
  const se=allSeries(c);const wrongKeys=Object.keys(p.wrong).filter(k=>p.wrong[k]>0);
  tb.innerHTML=`<div class="chips">${wrongKeys.length?`<button class="btn pri" id="werr">Refaire mes erreurs (${wrongKeys.length})</button>`:''}${p.later.length?`<button class="btn" id="wlat">À revoir (${p.later.length})</button>`:''}<button class="btn" id="wmix">Série mélangée (15 questions)</button></div>
  ${se.map(s=>{const st=p.quiz[s.key];return `<div class="card crow"><div><h3>${esc(s.titre)}</h3><span class="meta">${s.questions.length} questions${st?` · meilleur ${st.best} % · dernier ${st.last} % · ${st.n} essai${st.n>1?'s':''}`:' · jamais faite'}</span></div><button class="btn pri" data-s="${s.key}">${st?'Recommencer':'Commencer'}</button></div>`}).join('')}
- <div class="card"><h3>De nouvelles séries automatiquement</h3><p class="meta">L’agent École ajoute tout seul une nouvelle série de 10 questions et un nouveau sujet de rédaction à tes cours, jusqu’à 8 séries par cours. Rien à faire : reviens ici, elles apparaîtront.${c.enrichi?` Dernier ajout le ${esc(c.enrichi)}.`:''}</p></div>`;
+ <div class="card"><h3>Créer une nouvelle série maintenant</h3><p class="meta">Choisis le type, appuie sur « Créer », puis valide sur GitHub avec le bouton vert <b>Create</b>. La série arrive en 2 à 5 minutes : recharge alors cette page. L’agent en ajoute aussi tout seul au fil des jours.${c.enrichi?` Dernier ajout le ${esc(c.enrichi)}.`:''}</p>
+ <div class="chips"><select id="qt" aria-label="Type de série" style="max-width:320px"><option value="essentiels">Questions de cours</option><option value="pieges">Chiffres, délais et pièges</option><option value="cas">Mini cas pratiques</option><option value="vraifaux">Vrai ou faux justifié</option><option value="difficile">Niveau difficile</option></select><button class="btn pri" id="dq">Créer</button></div></div>`;
+ $('#dq').onclick=()=>demande(c,'serie',$('#qt').value);
  const pick=keys=>{const out=[];for(const k of keys){const [sk,qi]=k.split('-');const s=se.find(z=>z.key===sk);if(s&&s.questions[+qi])out.push({...s.questions[+qi],k})}return out};
  tb.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const s=se.find(z=>z.key===b.dataset.s);startQuiz(c,s.titre,s.questions.map((q,i)=>({...q,k:s.key+'-'+i})),s.key)});
  if($('#werr'))$('#werr').onclick=()=>startQuiz(c,'Mes erreurs',pick(wrongKeys),null);
@@ -245,7 +256,9 @@ function renderRedac(tb,c,p){
  ${rs.map(r=>{const h=p.redac[r.key]||[];return `<details class="ch"><summary>${esc(r.titre)}${h.length?' · dernière note '+h[h.length-1].n+'/20':''}</summary><div class="in"><div class="meta">${md(r.enonce)}</div>
   <label class="f" for="t_${r.key}">Ta réponse</label><textarea id="t_${r.key}" placeholder="${isDroit(c,m)?'Faits, problème juridique, règle, application, conclusion…':'Ta réponse rédigée…'}"></textarea>
   <div class="acts"><button class="btn pri" data-cor="${r.key}">Faire corriger par Claude</button><button class="btn" data-sol="${r.key}">Voir le corrigé</button><button class="btn ghost" data-clr="${r.key}">Recommencer</button></div>
-  <div class="acts"><label class="meta" for="n_${r.key}">Ma note obtenue :</label><input type="text" inputmode="decimal" id="n_${r.key}" style="max-width:90px" placeholder="/20"><button class="btn" data-note="${r.key}">Enregistrer</button></div><div id="o_${r.key}"></div></div></details>`}).join('')||'<p class="empty">Pas encore de sujet : l’agent en ajoute chaque nuit.</p>'}`;
+  <div class="acts"><label class="meta" for="n_${r.key}">Ma note obtenue :</label><input type="text" inputmode="decimal" id="n_${r.key}" style="max-width:90px" placeholder="/20"><button class="btn" data-note="${r.key}">Enregistrer</button></div><div id="o_${r.key}"></div></div></details>`}).join('')||'<p class="empty">Pas encore de sujet.</p>'}
+ <div class="card"><h3>Nouveau sujet d’entraînement</h3><p class="meta">Appuie sur « Créer », puis valide sur GitHub (bouton vert <b>Create</b>). Le sujet arrive en 2 à 5 minutes : recharge alors cette page.</p><button class="btn pri" id="ds">Créer un sujet</button></div>`;
+ $('#ds').onclick=()=>demande(c,'sujet','');
  rs.forEach(r=>{const t=$('#t_'+r.key);t.value=LS.get('rev_d_'+c.id+'_'+r.key)||'';t.oninput=()=>LS.set('rev_d_'+c.id+'_'+r.key,t.value)});
  const sol=r=>r.corrigeHtml?r.corrigeHtml:md(r.corrige);
  tb.querySelectorAll('[data-sol]').forEach(b=>b.onclick=()=>{const r=rs.find(z=>z.key===b.dataset.sol);$('#o_'+r.key).innerHTML='<div class="okbox"><b>Corrigé</b>'+sol(r)+'</div>'});
