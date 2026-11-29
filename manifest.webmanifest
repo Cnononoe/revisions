@@ -1,0 +1,12 @@
+{
+ "name": "Révisions GEA",
+ "short_name": "Révisions",
+ "description": "Fiches, cours, quiz et cartes du BUT GEA GC2F.",
+ "start_url": "./#home",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6f4ef",
+ "theme_color": "#16171b",
+ "lang": "fr",
+ "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

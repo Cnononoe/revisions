@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Révisions GEA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<meta name="theme-color" content="#16171b">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -26,6 +31,8 @@ header.top .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding
 header.top .brand{font:700 20px Literata,serif;color:#fff;text-decoration:none;margin-right:auto}
 header.top a.nv{color:#fff;opacity:.8;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
 header.top a.nv.on{opacity:1;background:rgba(255,255,255,.14)}
+mark{background:#ffe27a;padding:0 2px;border-radius:3px}
+@media(max-width:600px){#srch{order:9;width:100%}#sq{width:100%!important}}
 header.top a.add{background:#fff;color:#16171b;opacity:1}
 main{padding:22px 0 70px}
 .lead{color:var(--soft);max-width:68ch;margin-bottom:16px}
@@ -108,6 +115,7 @@ code{background:var(--wash);padding:1px 6px;border-radius:6px;font-size:.92em}
 <a class="nv" href="#home" data-n="home">Matières</a>
 <a class="nv" href="#jour" data-n="jour">Séance du jour</a>
 <a class="nv" href="#suivi" data-n="suivi">Suivi</a>
+<form id="srch" role="search" style="display:flex"><input id="sq" type="search" placeholder="Rechercher…" aria-label="Rechercher dans les cours" style="width:150px;min-height:40px;border-radius:999px;border:0;padding:0 14px"></form>
 <a class="nv add" href="#add" data-n="add">+ Ajouter un cours</a>
 </div></header>
 <main class="wrap" id="app"><p class="empty">Chargement…</p></main>
@@ -262,9 +270,11 @@ function renderQuizList(tb,c,p){
  const se=allSeries(c);const wrongKeys=Object.keys(p.wrong).filter(k=>p.wrong[k]>0);
  tb.innerHTML=`<div class="chips">${wrongKeys.length?`<button class="btn pri" id="werr">Refaire mes erreurs (${wrongKeys.length})</button>`:''}${p.later.length?`<button class="btn" id="wlat">À revoir (${p.later.length})</button>`:''}<button class="btn" id="wmix">Série mélangée (15 questions)</button></div>
  ${se.map(s=>{const st=p.quiz[s.key];return `<div class="card crow"><div><h3>${esc(s.titre)}</h3><span class="meta">${s.questions.length} questions${st?` · meilleur ${st.best} % · dernier ${st.last} % · ${st.n} essai${st.n>1?'s':''}`:' · jamais faite'}</span></div><button class="btn pri" data-s="${s.key}">${st?'Recommencer':'Commencer'}</button></div>`}).join('')}
+ <div class="card crow" style="border-left:6px solid var(--c)"><div><h3>Mode examen</h3><span class="meta">Comme le jour J : 20 questions tirées de toutes les séries, chronométrées, sans correction avant la fin. Tu peux changer tes réponses. Note sur 20.</span></div><div class="chips" style="margin:0"><select id="exm" aria-label="Durée"><option value="20">20 min</option><option value="15">15 min</option><option value="10">10 min</option><option value="0">Sans chrono</option></select><button class="btn pri" id="exg">Démarrer</button></div></div>
  <div class="card"><h3>Créer une nouvelle série maintenant</h3><p class="meta">Choisis le type et appuie sur « Créer » : la série arrive en 2 à 5 minutes et la page se met à jour toute seule. L’agent en ajoute aussi tout seul au fil des jours.${c.enrichi?` Dernier ajout le ${esc(c.enrichi)}.`:''}</p>
  <div class="chips"><select id="qt" aria-label="Type de série" style="max-width:320px"><option value="essentiels">Questions de cours</option><option value="pieges">Chiffres, délais et pièges</option><option value="cas">Mini cas pratiques</option><option value="vraifaux">Vrai ou faux justifié</option><option value="difficile">Niveau difficile</option></select><button class="btn pri" id="dq">Créer</button></div><div id="attente"></div></div>`;
  $('#dq').onclick=()=>demande(c,'serie',$('#qt').value);
+ $('#exg').onclick=()=>{const allq=se.flatMap(s=>s.questions.map((q,i)=>({...q,k:s.key+'-'+i,cid:c.id})));for(let i=allq.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[allq[i],allq[j]]=[allq[j],allq[i]]}startExam(c,allq.slice(0,20),+$('#exm').value)};
  const pick=keys=>{const out=[];for(const k of keys){const [sk,qi]=k.split('-');const s=se.find(z=>z.key===sk);if(s&&s.questions[+qi])out.push({...s.questions[+qi],k})}return out};
  tb.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const s=se.find(z=>z.key===b.dataset.s);startQuiz(c,s.titre,s.questions.map((q,i)=>({...q,k:s.key+'-'+i})),s.key)});
  if($('#werr'))$('#werr').onclick=()=>startQuiz(c,'Mes erreurs',pick(wrongKeys),null);
@@ -310,6 +320,47 @@ function endQuiz(){
 }
 function streak(){const ds=new Set(getProg('_jour').sessions.map(z=>z.d));let n=0;const d=new Date(today()+'T12:00:00');if(!ds.has(today()))d.setDate(d.getDate()-1);
  while(ds.has(d.toISOString().slice(0,10))){n++;d.setDate(d.getDate()-1)}return n}
+
+/* ---------- mode examen ---------- */
+let examT=null;
+function startExam(c,qs,min){if(!qs.length)return toast('Pas encore de questions.');S.play={exam:true,c,qs,ans:qs.map(()=>null),i:0,end:min?Date.now()+min*60e3:0,t0:Date.now()};
+ clearInterval(examT);if(min)examT=setInterval(()=>{const P=S.play;if(!P||!P.exam){clearInterval(examT);return}const el=$('#chr');const r=P.end-Date.now();if(r<=0){clearInterval(examT);toast('Temps écoulé : copie rendue.');endExam();return}if(el){el.textContent=fmtT(r);el.style.color=r<60e3?'var(--warn)':''}},1000);drawExam()}
+const fmtT=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+function drawExam(){const P=S.play,tb=$('#tb'),q=P.qs[P.i];const nA=P.ans.filter(a=>a!==null).length;
+ tb.innerHTML=`<div class="qbox"><div class="qtop"><span>Mode examen · ${nA}/${P.qs.length} répondues</span><span>${P.end?'⏱ <b id="chr">'+fmtT(P.end-Date.now())+'</b>':'Sans chrono'}</span></div>
+ <div class="chips" style="margin:8px 0">${P.qs.map((z,j)=>`<button class="chip${j===P.i?' on':''}" data-g="${j}" style="min-width:38px;${P.ans[j]!==null&&j!==P.i?'background:var(--okbg)':''}">${j+1}</button>`).join('')}</div>
+ <div class="qtext">${esc(q.q)}</div><div class="opts">${q.options.map((o,j)=>`<button data-j="${j}" style="${P.ans[P.i]===j?'outline:3px solid var(--ink);font-weight:700':''}">${esc(o)}</button>`).join('')}</div>
+ <div class="acts"><button class="btn" id="pv" ${P.i?'':'disabled'}>← Précédente</button><button class="btn" id="nv2">${P.i+1<P.qs.length?'Suivante →':'Dernière question'}</button><button class="btn pri" id="rd">Rendre ma copie</button><button class="btn ghost" id="qq">Abandonner</button></div></div>`;
+ tb.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{P.ans[P.i]=+b.dataset.j;if(P.i+1<P.qs.length)P.i++;drawExam()});
+ tb.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{P.i=+b.dataset.g;drawExam()});
+ $('#pv').onclick=()=>{if(P.i){P.i--;drawExam()}};$('#nv2').onclick=()=>{if(P.i+1<P.qs.length){P.i++;drawExam()}};
+ $('#rd').onclick=()=>{const v=P.qs.length-P.ans.filter(a=>a!==null).length;if(v&&!confirmBox(v))return;endExam()};
+ $('#qq').onclick=()=>{clearInterval(examT);S.play=null;route()};}
+function confirmBox(v){const b=$('#rd');if(b.dataset.ok)return true;b.dataset.ok=1;b.textContent='Rendre quand même ('+v+' sans réponse)';toast(v+' question'+(v>1?'s':'')+' sans réponse : appuie encore pour rendre.');return false}
+function endExam(){const P=S.play;if(!P||!P.exam)return;clearInterval(examT);const tb=$('#tb');
+ const res=P.qs.map((q,i)=>({q,a:P.ans[i],ok:P.ans[i]===q.bonne}));const ok=res.filter(r=>r.ok).length;const pct=Math.round(ok/P.qs.length*100);const note=Math.round(ok/P.qs.length*200)/10;
+ const p=getProg(P.c.id);res.forEach(r=>{const k=r.q.k;if(r.ok){if(p.wrong[k]){p.wrong[k]--;if(!p.wrong[k])delete p.wrong[k]}}else if(r.a!==null)p.wrong[k]=(p.wrong[k]||0)+1});
+ const st=p.quiz.exam||{best:0,n:0,hist:[]};st.best=Math.max(st.best,pct);st.last=pct;st.n++;st.hist=[...(st.hist||[]),{d:today(),s:pct}].slice(-20);p.quiz.exam=st;
+ p.sessions=[...p.sessions,{d:today(),s:pct,n:P.qs.length}].slice(-80);saveProg(P.c.id,p);S.play=null;
+ const dur=Math.round((Date.now()-P.t0)/60e3);
+ tb.innerHTML=`<div class="qbox"><span class="meta">Mode examen · ${dur} min</span><div class="big">${String(note).replace('.',',')} / 20</div><p class="meta">${ok} bonnes réponses sur ${P.qs.length}${res.some(r=>r.a===null)?' · '+res.filter(r=>r.a===null).length+' sans réponse':''}</p>
+ <div class="acts"><button class="btn pri" id="ag">Nouvel examen</button><a class="btn ghost" href="#c/${esc(P.c.id)}/quiz">Retour aux séries</a></div></div>
+ <h3 style="margin-top:20px">Correction</h3>${res.map((r,i)=>`<div class="card" style="border-left:5px solid ${r.ok?'var(--ok)':'var(--warn)'}"><span class="meta">Question ${i+1} · ${r.ok?'juste':r.a===null?'sans réponse':'fausse'}</span><br><b>${esc(r.q.q)}</b>${!r.ok&&r.a!==null?`<p style="margin:6px 0 0">Ta réponse : ${esc(r.q.options[r.a])}</p>`:''}<p style="margin:6px 0 0">Bonne réponse : <b>${esc(r.q.options[r.q.bonne])}</b>. ${esc(r.q.explication)}</p></div>`).join('')}`;
+ $('#ag').onclick=()=>route();window.scrollTo(0,0)}
+
+/* ---------- recherche dans tous les cours ---------- */
+const norm=t=>strip(String(t||'')).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+async function vSearch(qs){const q=decodeURIComponent(qs||'').trim();$('#sq').value=q;
+ app.innerHTML=`<h1>Recherche</h1><p class="lead">« ${esc(q)} »…</p>`;if(q.length<2){app.innerHTML+='<p class="empty">Tape au moins 2 lettres.</p>';return}
+ const cs=(await Promise.all(S.catalogue.map(e=>getCourse(e.id)))).filter(Boolean);const nq=norm(q);const hits=[];
+ const snip=t=>{const n=norm(t),i=n.indexOf(nq);if(i<0)return null;const raw=strip(t);const a=Math.max(0,i-70);return (a?'…':'')+esc(raw.slice(a,i))+'<mark>'+esc(raw.slice(i,i+q.length))+'</mark>'+esc(raw.slice(i+q.length,i+q.length+110))+'…'};
+ for(const c of cs){const put=(where,tab,t)=>{const s=snip(t);if(s)hits.push({c,where,tab,s})};
+  (c.chapitres||[]).forEach(ch=>put(ch.titre,'cours',(ch.contenu||'')+' '+(ch.html||'')));if(c.html)put('Cours','cours',c.html);
+  (c.fiche||[]).forEach(f=>put('Fiche · '+f.titre,'fiche',(f.points||[]).join(' ')));if(c.ficheHtml)put('Fiche','fiche',c.ficheHtml);
+  (c.cartes||[]).forEach(x=>put('Carte','cartes',x.q+' → '+x.r));
+  (c.quiz||[]).forEach(s=>s.questions.forEach(z=>put('Quiz · '+s.titre,'quiz',z.q+' '+z.explication)))}
+ const lim=hits.slice(0,60);
+ app.innerHTML=`<h1>Recherche</h1><p class="lead">${hits.length} résultat${hits.length>1?'s':''} pour « ${esc(q)} »${hits.length>60?' (60 premiers)':''}</p>${lim.map(h=>`<a class="card" href="#c/${esc(h.c.id)}/${h.tab}" style="display:block;text-decoration:none;color:inherit;border-left:6px solid ${mcol(h.c.matiere)}"><span class="meta">${esc(h.c.titre)} · ${esc(h.where)}</span><p style="margin:6px 0 0">${h.s}</p></a>`).join('')||'<p class="empty">Rien trouvé. Essaie un autre mot.</p>'}`}
 
 /* ---------- séance du jour ---------- */
 async function vJour(){
@@ -429,15 +480,18 @@ function route(){
  document.querySelectorAll('header .nv').forEach(n=>n.classList.toggle('on',n.dataset.n===a||((a==='m'||a==='c')&&n.dataset.n==='home')));
  app.style.removeProperty('--c');if(a!=='c'||(S.play&&S.play.c.id!==b))S.play=null;
  const done=r=>Promise.resolve(r).catch(()=>{app.innerHTML='<p class="empty">Un problème est survenu.</p><a class="btn" href="#home">Retour</a>'});
- if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='jour')done(vJour());else if(a==='add')vAdd();else vHome();
+ if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='jour')done(vJour());else if(a==='r')done(vSearch(b));else if(a==='add')vAdd();else vHome();
  window.scrollTo(0,0);
 }
-window.addEventListener('hashchange',route);window.addEventListener('beforeprint',fit);
+window.addEventListener('hashchange',route);
+$('#srch').onsubmit=e=>{e.preventDefault();const v=$('#sq').value.trim();if(v)location.hash='#r/'+encodeURIComponent(v)};
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});window.addEventListener('beforeprint',fit);
 (async()=>{
  try{[S.matieres,S.catalogue]=await Promise.all([getJSON('data/matieres.json'),getJSON('data/catalogue.json')])}catch(e){app.innerHTML='<p class="empty">Impossible de charger les cours. Recharge la page.</p>';return}
  try{S.journal=await getJSON('data/journal.json')}catch(e){S.journal=[]}
  try{S.etat=await getJSON('data/etat.json')}catch(e){S.etat=null}
  route();
+ setTimeout(()=>S.catalogue.forEach(e=>getCourse(e.id)),3000);
  if(ghKey())syncPull().then(c=>{if((c||location.hash==='#suivi')&&!S.play)route()});
 })();
 }
