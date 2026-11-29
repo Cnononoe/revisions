@@ -30,5 +30,21 @@
   "resume": "Vocabulaire comptable et financier, états financiers en anglais et e-mails professionnels.",
   "source": "reference",
   "date": "2026-11-29"
+ },
+ {
+  "id": "cdg-s3-couts-partiels-20261129",
+  "matiere": "cdg-s3",
+  "titre": "Les coûts partiels et le seuil de rentabilité",
+  "resume": "Coût variable, marge sur coût variable, seuil de rentabilité, point mort, marge de sécurité et levier opérationnel.",
+  "source": "reference",
+  "date": "2026-11-29"
+ },
+ {
+  "id": "cdg-s3-methode-abc-20261129",
+  "matiere": "cdg-s3",
+  "titre": "La méthode ABC",
+  "resume": "Activités, processus, inducteurs de coûts, étapes de la méthode ABC et comparaison avec les centres d'analyse.",
+  "source": "reference",
+  "date": "2026-11-29"
  }
 ]
