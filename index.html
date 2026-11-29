@@ -379,11 +379,13 @@ async function vJour(){
  const ranked=cs.filter(c=>(c.quiz||[]).length).sort((a,b)=>prio(b)-prio(a));
  let guard=0;while(out.length<N&&ranked.length&&guard++<400){const c=ranked[Math.min(ranked.length-1,Math.floor(Math.pow(Math.random(),2)*Math.min(ranked.length,4)))];
   const se=c.quiz.map((s,i)=>({i,s}));const z=se[Math.random()*se.length|0];if(!z.s.questions.length)continue;add(c,'s'+z.i+'-'+(Math.random()*z.s.questions.length|0))}
+ const dueAll=cs.sort((a,b)=>prio(b)-prio(a)).flatMap(c=>dueCards(c,progs[c.id]).filter(x=>(progs[c.id].cards||{})[x.i]||progs[c.id].sessions.length));
  const nE=Math.min(errs.length,10),today_=getProg('_jour').sessions.filter(z=>z.d===today()).length;
  const soon=Object.entries(ev).filter(([m,d])=>joursAvant(d)>=0).sort((a,b)=>a[1]<b[1]?-1:1).slice(0,3);
  app.innerHTML=`<h1>Séance du jour</h1><p class="lead">${out.length} questions de ${new Set(out.map(q=>q.cid)).size} cours : ${nE?nE+' de tes erreurs, ':''}tes « à revoir », puis les cours les moins maîtrisés et ceux dont l’éval approche.</p>
  <div class="kpis"><div class="kpi"><span class="meta">Série en cours</span><b>${streak()} j</b></div><div class="kpi"><span class="meta">Séances aujourd’hui</span><b>${today_}</b></div>${soon.map(([m,d])=>`<div class="kpi"><span class="meta">${esc(mat(m).nom)}</span><b>${joursAvant(d)===0?'auj.':'J-'+joursAvant(d)}</b></div>`).join('')}</div>
- <div id="tb"><div class="chips"><button class="btn pri" id="go">Commencer la séance</button><a class="btn ghost" href="#suivi">Mes dates d’éval</a></div></div>`;
+ <div id="tb"><div class="chips"><button class="btn pri" id="go">Commencer la séance</button>${dueAll.length?`<button class="btn" id="gc">Cartes du jour (${dueAll.length})</button>`:''}<a class="btn ghost" href="#suivi">Mes dates d’éval</a></div></div>`;
+ if($('#gc'))$('#gc').onclick=()=>reviewCards(dueAll.slice(0,40),'Cartes du jour','#jour');
  $('#go').onclick=()=>startQuiz({id:'_jour',titre:'Séance du jour'},'Séance du jour',sh(out),null,true);
 }
 
@@ -412,12 +414,29 @@ function renderRedac(tb,c,p){
 }
 
 /* ---------- cartes ---------- */
+/* répétition espacée : boîte 0 → revue le jour même, puis 1, 3, 7, 15 jours */
+const GAP=[0,1,3,7,15];
+const addDays=(d,n)=>{const x=new Date(d+'T12:00:00');x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+const dueCards=(c,p)=>(c.cartes||[]).map((x,i)=>({...x,i,cid:c.id,ctitre:c.titre})).filter(x=>{const st=(p.cards||{})[x.i];return !st||st.due<=today()});
+function reviewCards(list,titre,back){if(!list.length)return toast('Aucune carte à revoir aujourd’hui. Bravo !');
+ for(let i=list.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[list[i],list[j]]=[list[j],list[i]]}
+ let k=0,ok=0,shown=false;const tb=$('#tb');
+ const draw=()=>{if(k>=list.length){tb.innerHTML=`<div class="qbox"><span class="meta">${esc(titre)}</span><div class="big">${ok} / ${list.length}</div><p class="meta">Les cartes sues reviennent dans quelques jours, les autres demain.</p><div class="acts"><a class="btn pri" href="${esc(back)}">Terminer</a></div></div>`;return}
+  const x=list[k];tb.innerHTML=`<div class="qbox"><div class="qtop"><span>${esc(titre)}${x.ctitre?' · '+esc(x.ctitre):''}</span><span>Carte ${k+1} / ${list.length}</span></div><div class="bar"><i style="width:${k/list.length*100}%"></i></div>
+  <div class="qtext">${esc(x.q)}</div>${shown?`<div class="expl"><b>${esc(x.r)}</b></div><div class="acts"><button class="btn pri" id="cy">Je savais</button><button class="btn" id="cn">Je ne savais pas</button></div>`:`<div class="acts"><button class="btn pri" id="cv">Voir la réponse</button></div>`}</div>`;
+  if(!shown){$('#cv').onclick=()=>{shown=true;draw()};return}
+  const rate=good=>{const p=getProg(x.cid);p.cards=p.cards||{};const st=p.cards[x.i]||{b:0};st.b=good?Math.min(st.b+1,GAP.length-1):0;st.due=addDays(today(),good?GAP[st.b]:1);p.cards[x.i]=st;
+   if(good&&st.b>=3&&!p.known.includes(x.i))p.known.push(x.i);if(!good)p.known=p.known.filter(z=>z!==x.i);saveProg(x.cid,p);if(good)ok++;k++;shown=false;draw()};
+  $('#cy').onclick=()=>rate(true);$('#cn').onclick=()=>rate(false)};
+ draw()}
 function renderCartes(tb,c,p){
  const cs=c.cartes||[];let hide=false;
- const draw=()=>{tb.innerHTML=`<p class="lead">Touche une carte pour la retourner. « Je sais » la grise.</p><div class="chips"><button class="chip${hide?' on':''}" id="hk">Cacher celles que je sais (${p.known.length}/${cs.length})</button><button class="chip" id="rk">Tout remettre à zéro</button></div>
+ const due=dueCards(c,p).length;
+ const draw=()=>{tb.innerHTML=`<div class="card crow"><div><h3>Cartes du jour</h3><span class="meta">${due?due+' carte'+(due>1?'s':'')+' à revoir aujourd’hui. ':'Rien à revoir aujourd’hui. '}Celles que tu sais reviennent de plus en plus tard (1, 3, 7, 15 jours), celles que tu rates reviennent demain.</span></div><button class="btn pri" id="cdj" ${due?'':'disabled'}>Réviser</button></div><p class="lead">Ou parcours toutes les cartes : touche une carte pour la retourner. « Je sais » la grise.</p><div class="chips"><button class="chip${hide?' on':''}" id="hk">Cacher celles que je sais (${p.known.length}/${cs.length})</button><button class="chip" id="rk">Tout remettre à zéro</button></div>
  <div class="flash">${cs.map((x,i)=>hide&&p.known.includes(i)?'':`<div class="fc${p.known.includes(i)?' known':''}" data-i="${i}" role="button" tabindex="0"><span>${esc(x.q)}</span><span class="a">${esc(x.r)}</span><span class="hint">Touche pour voir</span><button class="btn" data-kn="${i}" style="align-self:flex-start">${p.known.includes(i)?'Je ne sais plus':'Je sais'}</button></div>`).join('')}</div>`;
   tb.querySelectorAll('.fc').forEach(f=>f.onclick=e=>{if(e.target.closest('[data-kn]'))return;f.classList.toggle('flip')});
   tb.querySelectorAll('[data-kn]').forEach(b=>b.onclick=()=>{const i=+b.dataset.kn;p.known=p.known.includes(i)?p.known.filter(z=>z!==i):[...p.known,i];saveProg(c.id,p);draw()});
+  $('#cdj').onclick=()=>reviewCards(dueCards(c,p),'Cartes du jour','#c/'+c.id+'/cartes');
   $('#hk').onclick=()=>{hide=!hide;draw()};$('#rk').onclick=()=>{p.known=[];saveProg(c.id,p);draw()}};
  cs.length?draw():tb.innerHTML='<p class="empty">Pas de cartes pour ce cours.</p>';
 }
