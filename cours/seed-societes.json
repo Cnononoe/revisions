@@ -143,7 +143,19 @@
      "explication": "Sanction : 5 ans + 375 000 €."
     }
    ]
-  }
+  },
+  {"titre": "Les essentiels (n° 2)", "questions": [
+    {"q": "Quelle société est une société de personnes à risque illimité ?", "options": ["SARL", "SAS", "SNC", "SA"], "bonne": 2, "explication": "La SNC (comme la SCS) est une société de personnes : ses associés répondent indéfiniment et solidairement des dettes sociales."},
+    {"q": "À quel moment la société acquiert-elle la personnalité morale ?", "options": ["Dès la signature des statuts", "Au premier apport en numéraire", "À l'immatriculation au RCS", "À la publication au BODACC"], "bonne": 2, "explication": "La société devient une personne morale à son immatriculation au RCS, pas avant."},
+    {"q": "L'affectio societatis désigne…", "options": ["La volonté de collaborer ensemble sur un pied d'égalité", "Le capital minimum exigé par la forme sociale", "La liste des apports annexée aux statuts", "La décision de dissoudre la société"], "bonne": 0, "explication": "C'est la collaboration volontaire, active, intéressée et égalitaire des associés : critère de reconnaissance du contrat de société."},
+    {"q": "Dans une SARL, quelle condition permet d'éviter le commissaire aux apports pour un apport en nature ?", "options": ["Un apport inférieur à 5 000 €", "Un seul bien, quelle que soit sa valeur", "L'accord du gérant seul", "Unanimité des associés, chaque bien ≤ 30 000 € et total ≤ 1/2 du capital"], "bonne": 3, "explication": "Les trois conditions sont cumulatives : unanimité, chaque bien ≤ 30 000 €, total ≤ 1/2 du capital."},
+    {"q": "Une société en participation est…", "options": ["Une société immatriculée au RCS", "Une société non immatriculée, volontairement", "Une société dissoute en attente de liquidation", "Une société créée de fait par un tiers"], "bonne": 1, "explication": "Elle n'est pas immatriculée par choix ; la société créée de fait, elle, n'est pas immatriculée parce que les associés l'ignorent."},
+    {"q": "Dans une SARL, la cession de parts à un conjoint ou à un descendant est…", "options": ["Libre, sans agrément", "Soumise à agrément à la majorité simple", "Interdite par la loi", "Soumise à l'accord du seul gérant"], "bonne": 0, "explication": "Les parts sont librement cessibles entre associés, ascendants, descendants et conjoints ; sinon, agrément à la double majorité."},
+    {"q": "Un administrateur de SA peut être révoqué…", "options": ["Uniquement pour juste motif", "Ad nutum, sans avoir à justifier d'un motif", "Uniquement par le tribunal", "Uniquement si le commissaire aux comptes le demande"], "bonne": 1, "explication": "La révocation ad nutum n'exige pas de motif, mais elle ne doit pas être brutale ni injurieuse, sinon des dommages-intérêts sont dus."},
+    {"q": "Un associé bloque sans raison valable une décision utile, dans le seul but de nuire aux majoritaires : il commet…", "options": ["Un abus de majorité", "Une dissolution judiciaire", "Un abus de biens sociaux", "Un abus de minorité"], "bonne": 3, "explication": "Sanction : dommages-intérêts, ou désignation d'un mandataire chargé de prendre la décision."},
+    {"q": "Qui peut être président d'une SAS ?", "options": ["Une personne physique uniquement", "Une personne physique ou une personne morale", "Un associé uniquement", "Un salarié de la société uniquement"], "bonne": 1, "explication": "Le président de SAS peut être une personne physique ou morale, associée ou non."},
+    {"q": "Dans l'ordre, quelles sont les étapes de la liquidation d'une société ?", "options": ["Vente de l'actif, puis radiation, puis paiement des créanciers", "Nomination du liquidateur, arrêt de l'activité, vente de l'actif, paiement des créanciers, partage du boni, radiation", "Paiement des créanciers, puis arrêt de l'activité, puis vente de l'actif", "Partage du boni, puis nomination du liquidateur, puis radiation"], "bonne": 1, "explication": "Liquidateur → arrêt de l'activité → vente de l'actif → paiement des créanciers → boni → radiation au RCS."}
+  ]}
  ],
  "cartes": [
   {
@@ -273,5 +285,5 @@
    "corrigeHtml": "<ul><li><b>Convocation irrégulière</b> : elle doit être écrite, 15 jours avant, avec l'ordre du jour, et adressée à tous. La sanction est la nullité, <b>sauf si tous ont participé</b> : c'est le cas ici (Bernard a voté par correspondance), donc l'AG est probablement sauvée.</li><li><b>Lupo</b> invoque l'<b>abus de majorité</b> : la société est prospère, aucun investissement n'est prévu, la mise en réserve est contraire à l'intérêt social et favorise les majoritaires. Il demande l'<b>annulation</b> + des dommages-intérêts.</li></ul>"
   }
  ],
- "enrichi": null
+ "enrichi": "2026-11-29"
 }
