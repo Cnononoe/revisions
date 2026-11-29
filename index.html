@@ -148,7 +148,31 @@ async function getCourse(id){if(S.cache[id])return S.cache[id];if(!/^[\w-]+$/.te
 const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
 let warned=false;
 function getProg(id){const p=LS.get('rev_p_'+id)||{};return Object.assign({quiz:{},wrong:{},later:[],redac:{},known:[],sessions:[]},p)}
-function saveProg(id,p){p.last=today();if(!LS.set('rev_p_'+id,p)&&!warned){warned=true;toast('Ce navigateur n’enregistre pas ta progression.')}}
+function saveProg(id,p){p.last=today();p.ts=Date.now();if(!LS.set('rev_p_'+id,p)&&!warned){warned=true;toast('Ce navigateur n’enregistre pas ta progression.')}schedulePush()}
+
+/* ---------- synchronisation de la progression (Gist secret GitHub) ---------- */
+const SYNC_DESC='revisions-gea-progression',SYNC_FILE='progression.json';
+const SY={state:'off',at:null,err:''};
+const ghKey=()=>{try{return localStorage.getItem('rev_ghkey')||''}catch(e){return ''}};
+async function gh(path,opt={}){const r=await fetch('https://api.github.com'+path,{...opt,headers:{'Authorization':'Bearer '+ghKey(),'Accept':'application/vnd.github+json','Content-Type':'application/json',...(opt.headers||{})}});if(!r.ok){const e=new Error(String(r.status));e.status=r.status;throw e}return r.status===204?null:r.json()}
+function allLocal(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('rev_p_')){const v=LS.get(k);if(v)o[k.slice(6)]=v}}}catch(e){}return o}
+async function findGist(){let id='';try{id=localStorage.getItem('rev_gist')||''}catch(e){}
+ if(id){try{await gh('/gists/'+id);return id}catch(e){if(e.status!==404)throw e}}
+ for(let page=1;page<=5;page++){const l=await gh('/gists?per_page=100&page='+page);const g=l.find(x=>x.description===SYNC_DESC);if(g){id=g.id;break}if(l.length<100)break}
+ if(!id){const g=await gh('/gists',{method:'POST',body:JSON.stringify({description:SYNC_DESC,public:false,files:{[SYNC_FILE]:{content:JSON.stringify(allLocal())}}})});id=g.id}
+ try{localStorage.setItem('rev_gist',id)}catch(e){}return id}
+function mergeOne(a,b){if(!a)return b;if(!b)return a;const base=JSON.parse(JSON.stringify((b.ts||0)>(a.ts||0)?b:a));const other=base===a?b:a;
+ base.quiz=base.quiz||{};for(const [k,v] of Object.entries(other.quiz||{})){const m=base.quiz[k];if(!m)base.quiz[k]=v;else{m.best=Math.max(m.best||0,v.best||0);m.n=Math.max(m.n||0,v.n||0)}}
+ const ses=[...(a.sessions||[]),...(b.sessions||[])];const seen=new Set();base.sessions=ses.filter(z=>{const k=z.d+'|'+z.s+'|'+z.n;if(seen.has(k))return false;seen.add(k);return true}).slice(-120);return base}
+async function syncPull(){if(!ghKey())return false;SY.state='sync';
+ try{const id=await findGist();const g=await gh('/gists/'+id);const f=g.files&&g.files[SYNC_FILE];let remote={};try{remote=JSON.parse((f&&f.content)||'{}')}catch(e){}
+  let changed=false;for(const [cid,v] of Object.entries(remote)){if(!/^[\w-]+$/.test(cid)||!v||typeof v!=='object')continue;const loc=LS.get('rev_p_'+cid);const m=mergeOne(loc,v);if(JSON.stringify(m)!==JSON.stringify(loc)){LS.set('rev_p_'+cid,m);changed=true}}
+  SY.state='ok';SY.at=new Date();SY.err='';const loc=allLocal();if(Object.keys(loc).some(k=>JSON.stringify(loc[k])!==JSON.stringify(remote[k])))schedulePush(500);return changed}
+ catch(e){SY.state='err';SY.err=e.status===403||e.status===401?'la clé n’a pas la permission « Gists »':'connexion impossible';return false}}
+let pushT=null;
+function schedulePush(ms=4000){if(!ghKey())return;clearTimeout(pushT);pushT=setTimeout(async()=>{try{const id=await findGist();await gh('/gists/'+id,{method:'PATCH',body:JSON.stringify({files:{[SYNC_FILE]:{content:JSON.stringify(allLocal())}}})});SY.state='ok';SY.at=new Date();SY.err=''}catch(e){SY.state='err';SY.err=e.status===403||e.status===401?'la clé n’a pas la permission « Gists »':'connexion impossible'}},ms)}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')syncPull().then(c=>{if(c&&!S.play)route()})});
+const syncLabel=()=>!ghKey()?'désactivée (enregistre ta clé ci-dessous)':SY.state==='ok'?'activée · dernière synchro à '+SY.at.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}):SY.state==='err'?'erreur : '+SY.err:'en cours…';
 const masteryOf=p=>{const v=Object.values((p&&p.quiz)||{});if(!v.length)return 0;return Math.round(v.reduce((a,x)=>a+(x.best||0),0)/v.length)};
 
 /* ---------- accueil ---------- */
@@ -315,20 +339,23 @@ function vSuivi(){
  const P={};S.catalogue.forEach(c=>{const p=LS.get('rev_p_'+c.id);if(p)P[c.id]=getProg(c.id)});
  const ses=Object.values(P).flatMap(p=>p.sessions||[]);const week=ses.filter(s=>(Date.now()-new Date(s.d))/864e5<7);const avg=ses.length?Math.round(ses.reduce((a,s)=>a+s.s,0)/ses.length):0;
  const prio=S.catalogue.filter(c=>P[c.id]).map(c=>({c,m:masteryOf(P[c.id]),w:Object.keys(P[c.id].wrong).length})).sort((a,b)=>(a.m-b.m)||(b.w-a.w));
- app.innerHTML=`<h1>Suivi de mes révisions</h1><p class="lead">Ta progression est enregistrée sur cet appareil. Pour passer du téléphone au PC, exporte-la puis importe-la de l’autre côté.</p>
+ app.innerHTML=`<h1>Suivi de mes révisions</h1><p class="lead">${ghKey()?'Ta progression est partagée entre tes appareils grâce à ta clé GitHub.':'Ta progression est enregistrée sur cet appareil. Enregistre ta clé GitHub plus bas pour la partager entre ton téléphone et ton PC.'}</p>
  <div class="kpis"><div class="kpi"><span class="meta">Questions cette semaine</span><b>${week.reduce((a,s)=>a+s.n,0)}</b></div><div class="kpi"><span class="meta">Sessions</span><b>${ses.length}</b></div><div class="kpi"><span class="meta">Score moyen</span><b>${avg} %</b></div><div class="kpi"><span class="meta">Cours commencés</span><b>${prio.length} / ${S.catalogue.length}</b></div></div>
  <h3>À revoir en priorité</h3>${prio.length?prio.map(z=>`<div class="row" style="--c:${mcol(z.c.matiere)}"><a href="#c/${esc(z.c.id)}/quiz" style="color:inherit;font-weight:600">${esc(z.c.titre)} <span class="meta">· ${esc(mat(z.c.matiere).nom)}</span></a><div class="gauge" style="margin:0"><i style="width:${z.m}%"></i></div><span class="meta">${z.m} % · ${z.w} erreur${z.w>1?'s':''}</span></div>`).join(''):'<p class="empty">Fais un premier quiz pour voir ta progression ici.</p>'}
  <h3 style="margin-top:20px">Jamais révisés</h3><div class="chips">${S.catalogue.filter(c=>!P[c.id]).map(c=>`<a class="chip" href="#c/${esc(c.id)}/fiche">${esc(c.titre)}</a>`).join('')||'<span class="meta">Tout a été révisé au moins une fois.</span>'}</div>
  <h3 style="margin-top:20px">Journal de l’agent École</h3>${S.journal.slice().reverse().slice(0,15).map(j=>`<div class="row"><span class="meta">${esc(j.date)}</span><span>${esc(j.detail)}</span><span class="badge">${esc(j.action)}</span></div>`).join('')||'<p class="meta">Rien pour l’instant.</p>'}
- <div class="card"><h3>Créer en un clic (clé GitHub)</h3><p class="meta">Enregistre une fois par appareil ta clé « Demandes » : les boutons « Créer » enverront alors la demande sans ouvrir GitHub. La clé reste sur cet appareil.</p>
- <p class="meta">État : <b id="kst">${getKey()?'clé enregistrée sur cet appareil':'aucune clé'}</b></p>
+ <div class="card" id="cle"><h3>Clé GitHub : créer en un clic et progression partagée</h3><p class="meta">Enregistre la même clé sur ton téléphone et ton PC : les boutons « Créer » marchent sans ouvrir GitHub, et ta progression est partagée entre tes appareils (dans un fichier secret de ton compte GitHub). La clé reste sur l’appareil.</p>
+ <p class="meta">Clé : <b id="kst">${getKey()?'enregistrée sur cet appareil':'aucune'}</b> · Progression partagée : <b id="sst">${syncLabel()}</b></p>
  <label class="f" for="kin">Colle ta clé (commence par github_pat_)</label><input type="password" id="kin" autocomplete="off" placeholder="github_pat_…">
  <div class="acts"><button class="btn pri" id="ksave">Enregistrer et tester</button><button class="btn ghost" id="kdel">Supprimer la clé</button></div></div>
  <div class="card"><h3>Transférer ma progression</h3><div class="acts"><button class="btn pri" id="ex">Copier ma progression</button></div><label class="f" for="im">Coller une progression copiée sur un autre appareil</label><textarea id="im" style="min-height:90px"></textarea><div class="acts"><button class="btn" id="imb">Importer</button></div></div>`;
  $('#ksave').onclick=async()=>{const k=$('#kin').value.trim();if(!/^(github_pat_|ghp_)/.test(k))return toast('Ce n’est pas une clé GitHub.');
   try{const r=await fetch('https://api.github.com/repos/Cnononoe/revisions-depot',{headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json'}});if(!r.ok)return toast('Clé refusée par GitHub ('+r.status+').');
-   try{localStorage.setItem(KEY,k)}catch(e){return toast('Ce navigateur ne peut pas garder la clé.')}$('#kin').value='';$('#kst').textContent='clé enregistrée sur cet appareil';toast('Clé enregistrée : « Créer » marche maintenant en un clic.')}catch(e){toast('Test impossible : vérifie ta connexion.')}};
- $('#kdel').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}$('#kst').textContent='aucune clé';toast('Clé supprimée de cet appareil.')};
+   const g=await fetch('https://api.github.com/gists?per_page=1',{headers:{'Authorization':'Bearer '+k,'Accept':'application/vnd.github+json'}});
+   try{localStorage.setItem(KEY,k)}catch(e){return toast('Ce navigateur ne peut pas garder la clé.')}$('#kin').value='';$('#kst').textContent='enregistrée sur cet appareil';
+   if(!g.ok){$('#sst').textContent='erreur : la clé n’a pas la permission « Gists »';return toast('Clé enregistrée pour « Créer », mais il manque la permission Gists pour partager la progression.')}
+   toast('Clé enregistrée : synchronisation de ta progression…');await syncPull();schedulePush(300);vSuivi()}catch(e){toast('Test impossible : vérifie ta connexion.')}};
+ $('#kdel').onclick=()=>{try{localStorage.removeItem(KEY);localStorage.removeItem('rev_gist')}catch(e){}SY.state='off';vSuivi();toast('Clé supprimée de cet appareil.')};
  $('#ex').onclick=()=>{const o={};S.catalogue.forEach(c=>{const v=LS.get('rev_p_'+c.id);if(v)o[c.id]=v});const t=JSON.stringify(o);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Progression copiée : colle-la sur l’autre appareil.'),()=>{$('#im').value=t;toast('Copie impossible : sélectionne le texte ci-dessous.')})};
  $('#imb').onclick=()=>{try{const o=JSON.parse($('#im').value);let n=0;for(const [k,v] of Object.entries(o)){if(/^[\w-]+$/.test(k)&&v&&typeof v==='object'){LS.set('rev_p_'+k,v);n++}}toast(n+' cours importés.');vSuivi()}catch(e){toast('Texte invalide.')}};
 }
@@ -357,6 +384,7 @@ window.addEventListener('hashchange',route);window.addEventListener('beforeprint
  try{[S.matieres,S.catalogue]=await Promise.all([getJSON('data/matieres.json'),getJSON('data/catalogue.json')])}catch(e){app.innerHTML='<p class="empty">Impossible de charger les cours. Recharge la page.</p>';return}
  try{S.journal=await getJSON('data/journal.json')}catch(e){S.journal=[]}
  route();
+ if(ghKey())syncPull().then(c=>{if((c||location.hash==='#suivi')&&!S.play)route()});
 })();
 }
 </script>
