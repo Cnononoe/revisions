@@ -1,0 +1,18 @@
+[
+ {
+  "id": "seed-societes",
+  "matiere": "droit-s3",
+  "titre": "Droit des sociétés",
+  "resume": "Constitution, dirigeant, associés, dissolution. Tombe en cas pratique.",
+  "source": "prof",
+  "date": "2026-11-29"
+ },
+ {
+  "id": "seed-travail",
+  "matiere": "droit-s3",
+  "titre": "Droit du travail",
+  "resume": "Sources, contrat, exécution, rupture. Tombe en QCM.",
+  "source": "prof",
+  "date": "2026-11-29"
+ }
+]

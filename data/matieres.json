@@ -1,0 +1,98 @@
+[
+ {
+  "id": "droit-s3",
+  "nom": "Environnement juridique",
+  "sem": "S3",
+  "c": "r"
+ },
+ {
+  "id": "compta-s3",
+  "nom": "Comptabilité approfondie",
+  "sem": "S3",
+  "c": "b"
+ },
+ {
+  "id": "fisca-s3",
+  "nom": "Fiscalité",
+  "sem": "S3",
+  "c": "o"
+ },
+ {
+  "id": "cdg-s3",
+  "nom": "Contrôle de gestion",
+  "sem": "S3",
+  "c": "g"
+ },
+ {
+  "id": "fin-s3",
+  "nom": "Analyse financière",
+  "sem": "S3",
+  "c": "v"
+ },
+ {
+  "id": "grh-s3",
+  "nom": "Droit social et paie",
+  "sem": "S3",
+  "c": "p"
+ },
+ {
+  "id": "eco-s3",
+  "nom": "Économie",
+  "sem": "S3",
+  "c": "t"
+ },
+ {
+  "id": "sid-s3",
+  "nom": "Outils numériques et SI",
+  "sem": "S3",
+  "c": "k"
+ },
+ {
+  "id": "ang-s3",
+  "nom": "Anglais",
+  "sem": "S3",
+  "c": "b"
+ },
+ {
+  "id": "droit-s4",
+  "nom": "Droit des affaires et des contrats",
+  "sem": "S4",
+  "c": "r"
+ },
+ {
+  "id": "compta-s4",
+  "nom": "Comptabilité des sociétés",
+  "sem": "S4",
+  "c": "b"
+ },
+ {
+  "id": "fisca-s4",
+  "nom": "Fiscalité des entreprises",
+  "sem": "S4",
+  "c": "o"
+ },
+ {
+  "id": "cdg-s4",
+  "nom": "Gestion budgétaire",
+  "sem": "S4",
+  "c": "g"
+ },
+ {
+  "id": "fin-s4",
+  "nom": "Politique de financement",
+  "sem": "S4",
+  "c": "v"
+ },
+ {
+  "id": "audit-s4",
+  "nom": "Contrôle interne et audit",
+  "sem": "S4",
+  "c": "k"
+ },
+ {
+  "id": "ang-s4",
+  "nom": "Anglais",
+  "sem": "S4",
+  "c": "b"
+ }
+]

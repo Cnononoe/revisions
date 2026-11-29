@@ -3,58 +3,321 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mes révisions</title>
+<title>Révisions GEA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171b,#ececef);--soft:light-dark(#5b5d66,#a6a8b2);--line:light-dark(#e6e6ea,#2b2d33);--card:light-dark(#ffffff,#1a1c20)}
+/* VOICE: un coach de révision exigeant et calme, la nuit avant l'éval.
+   IDEA: un classeur de cours à onglets colorés : une matière = un intercalaire, un cours = fiche, cours, quiz, rédaction, cartes, progrès.
+   PICTURE: la grille des matières en couleur avec leur jauge de maîtrise ; dans un cours, la fiche A4 ou le quiz occupe l'écran.
+   COLOUR and TYPE: blanc et encre, une couleur franche par matière (rouge Code pour le droit, bleu prusse, vert, orange, violet) ; Literata + Inter.
+   LAYOUT: barre d'en-tête encre, navigation en onglets, une colonne lisible, boutons de 44 px, tout tient sur téléphone. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121316);--ink:light-dark(#16171b,#ececef);--soft:light-dark(#5b5d66,#a6a8b2);--line:light-dark(#e6e6ea,#2b2d33);--card:light-dark(#ffffff,#1a1c20);--wash:light-dark(#f5f5f7,#17191d);
+--ok:light-dark(#11734b,#5fd39c);--okbg:light-dark(#e9f7f0,#13261d);--warn:light-dark(#9a5a00,#ffbf5c);--warnbg:light-dark(#fff6e5,#2a2112);--bad:light-dark(#b3121f,#ff6f74);--badbg:light-dark(#fdf1f1,#2a1618);--acc:light-dark(#0b4f8a,#79b4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
-h1,h2{font-family:Literata,Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
-.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
-header{background:#16171b;color:#fff;padding:40px 0 36px}
-header h1{font-size:clamp(32px,5vw,48px)}
-header p{opacity:.8;margin:10px 0 0;max-width:60ch}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 6px}
-.chip{font:600 15px Inter;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:16px 0 50px}
-a.m{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;border-top:8px solid var(--c);transition:transform .15s}
-a.m:hover{transform:translateY(-3px)}
-a.m h2{font-size:24px}
-a.m .meta{font-size:14px;color:var(--soft)}
-a.m .ev{font-weight:700;color:var(--c);font-size:15px}
-a.m .go{margin-top:auto;font-weight:600}
-.empty{color:var(--soft);padding:30px 0}
-a:focus-visible,button:focus-visible{outline:3px solid #0b4f8a;outline-offset:2px}
-@media(prefers-reduced-motion:reduce){a.m{transition:none}}
-footer{color:var(--soft);font-size:13px;padding:0 0 40px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(28px,4.6vw,42px)}h2{font-size:clamp(22px,3.2vw,30px);margin:6px 0 12px}h3{font-size:19px;margin:0 0 6px}
+p{margin:0 0 10px}ul,ol{margin:0 0 8px;padding-left:22px}li{margin:3px 0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+header.top{background:#16171b;color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-block:12px}
+header.top .brand{font:700 20px Literata,serif;color:#fff;text-decoration:none;margin-right:auto}
+header.top a.nv{color:#fff;opacity:.8;text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+header.top a.nv.on{opacity:1;background:rgba(255,255,255,.14)}
+header.top a.add{background:#fff;color:#16171b;opacity:1}
+main{padding:22px 0 70px}
+.lead{color:var(--soft);max-width:68ch;margin-bottom:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.chip,.btn{font:600 15px Inter,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.chip.on,.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.ghost{background:transparent}.btn.danger{color:var(--bad);border-color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.mcard{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:16px;padding:16px;text-decoration:none;color:inherit;min-height:150px}
+.mcard h3{font-size:20px}.meta{font-size:14px;color:var(--soft)}
+.gauge{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:auto}.gauge i{display:block;height:100%;background:var(--c,var(--ok))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.crow{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--wash);color:var(--soft)}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin:14px 0 18px;position:sticky;top:0;background:var(--bg);z-index:5;padding-top:6px}
+.tabs a{flex:none;text-decoration:none;color:var(--soft);font-weight:600;padding:10px 14px;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
+.tabs a.on{color:var(--ink);border-color:var(--c)}
+details.ch{border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;margin:10px 0;background:var(--card)}
+details.ch summary{cursor:pointer;padding:14px 16px;font:600 18px Literata,serif;list-style:none;min-height:44px}
+details.ch .in{padding:0 16px 16px}
+.in h5{font:700 16px Inter;margin:14px 0 6px;color:var(--c)}
+blockquote{margin:8px 0;padding:10px 14px;border-radius:10px;background:var(--wash);font-style:italic}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}th{text-align:left;font-size:13px;color:var(--soft);border-bottom:2px solid var(--line);padding:7px 6px}td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+.scroll{overflow-x:auto}
+.note{border-radius:12px;padding:12px 14px;margin:10px 0;background:var(--warnbg);border-left:4px solid var(--warn)}
+.okbox{background:var(--okbg);border-left:4px solid var(--ok);border-radius:12px;padding:12px 14px;margin:10px 0}
+/* fiche */
+.page{width:210mm;max-width:100%;margin:0 auto 22px;background:#fff;color:#16171b;padding:8mm 8.5mm;box-shadow:0 4px 22px rgba(0,0,0,.14);border-radius:4px;font-size:9pt;line-height:1.3}
+@media(min-width:840px){.page.fix{height:297mm;overflow:hidden}}
+.page h4{font:700 16pt/1.1 Literata,serif;margin:0 0 1mm}.page .sub4{display:flex;justify-content:space-between;gap:8px;font:600 7.5pt Inter;color:#5b5d66;margin-bottom:2.5mm;border-bottom:2px solid var(--pc,#16171b);padding-bottom:1.5mm}
+.p1{--pc:#b3121f}.p2{--pc:#0b4f8a}
+.cols{column-count:2;column-gap:4.5mm}
+.bx{break-inside:avoid;border-radius:5px;padding:1.8mm 2.4mm;margin:0 0 2.2mm;background:var(--t);border-left:3.5px solid var(--c)}
+.bx .h{display:block;color:var(--c);font-weight:800;font-size:1.05em;margin-bottom:.6mm}.bx p{margin:0 0 .8mm}.bx ul,.bx ol{padding-left:3.6mm;margin:0}.bx li{margin:.2mm 0}
+.page table{font-size:.92em;margin:.8mm 0}.page td,.page th{padding:.5mm .8mm;border-bottom:1px solid rgba(0,0,0,.09);font-size:inherit;color:inherit}.page th{color:var(--c);font-weight:700}
+.page .x{background:#fff;padding:0 2px;border-radius:3px;font-weight:800;color:var(--c);white-space:nowrap}
+.r{--c:#b3121f;--t:#fdf0f0}.b{--c:#0b4f8a;--t:#edf3fb}.g{--c:#11734b;--t:#e8f6ef}.o{--c:#a05a00;--t:#fff4e2}.v{--c:#6b2fa3;--t:#f4edfb}.k{--c:#16171b;--t:#f1f1f3}
+@media(max-width:839px){.cols{column-count:1}.page{font-size:10.5pt;padding:5mm}}
+/* quiz */
+.qbox{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:10px 0}
+.qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--soft);font-size:14px;font-weight:600;margin-bottom:10px}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;background:var(--c);transition:width .25s}
+.qtext{font:600 19px/1.4 Inter;margin-bottom:14px}
+.opts{display:grid;gap:8px}
+.opts button{font:500 16px Inter;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:13px 14px;min-height:48px;cursor:pointer}
+.opts button.good{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}.opts button.bad{background:var(--badbg);border-color:var(--bad)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.expl{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--wash);font-size:15px}
+.big{font:700 clamp(40px,8vw,64px)/1 Literata,serif;color:var(--c)}
+/* forms */
+label.f{display:block;font-weight:600;margin:14px 0 6px}
+input[type=text],select,textarea{width:100%;font:16px Inter;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+textarea{min-height:180px;resize:vertical;line-height:1.5}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.seg label{border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;display:block}.seg input{margin-right:6px}
+.seg label:has(input:checked){border-color:var(--ink);background:var(--wash)}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.thumbs div{position:relative}.thumbs img{width:86px;height:110px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.thumbs button{position:absolute;top:4px;right:4px;width:28px;height:28px;border-radius:50%;border:0;background:#16171b;color:#fff;cursor:pointer}
+.drop{border:2px dashed var(--line);border-radius:16px;padding:22px;text-align:center;cursor:pointer;display:block}
+.log{font-size:15px;margin-top:14px}.log div{padding:4px 0}.log .done::before{content:"✓ ";color:var(--ok);font-weight:800}.log .run::before{content:"… ";color:var(--warn);font-weight:800}.log .err{color:var(--bad)}
+.flash{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.fc{border:1px solid var(--line);border-radius:14px;padding:16px;min-height:130px;cursor:pointer;background:var(--card);text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;justify-content:space-between;gap:8px;border-top:5px solid var(--c)}
+.fc .a{display:none;font:700 19px/1.2 Literata,serif}.fc.flip .a{display:block}.fc.flip .hint{display:none}.fc .hint{font-size:13px;color:var(--soft)}.fc.known{opacity:.55}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#16171b;color:#fff;padding:12px 18px;border-radius:12px;z-index:50;max-width:90vw;font-weight:600}
+.empty{color:var(--soft);padding:24px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}.kpi b{display:block;font:700 30px Literata,serif}
+.row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+@media(max-width:600px){.seg{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}table{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+@media print{@page{size:A4;margin:0}html,body{background:#fff!important}header.top,.tabs,.noprint,.crumb,h2,.lead{display:none!important}main{padding:0!important}.wrap{max-width:none!important;padding:0!important}.page{width:210mm!important;max-width:none!important;margin:0!important;box-shadow:none!important;border-radius:0!important;break-after:page}.page.fix{height:297mm!important;overflow:hidden!important}.cols{column-count:2!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+code{background:var(--wash);padding:1px 6px;border-radius:6px;font-size:.92em}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<h1>Mes révisions</h1>
-<p>BUT GEA · une fiche par matière, avec le cours en clair, les exercices corrigés, des cartes à retourner et un quiz.</p>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home">Révisions GEA</a>
+<a class="nv" href="#home" data-n="home">Matières</a>
+<a class="nv" href="#suivi" data-n="suivi">Suivi</a>
+<a class="nv add" href="#add" data-n="add">+ Ajouter un cours</a>
 </div></header>
-<main class="wrap">
-<div class="filters" id="f"></div>
-<div class="grid" id="g"></div>
-</main>
-<footer class="wrap">Pour ajouter une matière : déposer sa page .html dans le dépôt et ajouter une ligne dans la liste MATIERES de ce fichier.</footer>
+<main class="wrap" id="app"><p class="empty">Chargement…</p></main>
 <script>
 {
-/* ===== Ajouter une matière = ajouter une ligne ici ===== */
-const MATIERES=[
- {titre:"Environnement juridique",fichier:"droit-s3.html",semestre:"S3",eval:"Lundi 30 novembre 2026, 8 h 30",resume:"Droit des sociétés (cas pratique) + droit du travail (QCM)",couleur:"#b3121f"}
-];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const sems=['Tout',...new Set(MATIERES.map(m=>m.semestre))];let cur='Tout';
-const f=document.getElementById('f'),g=document.getElementById('g');
-const draw=()=>{f.innerHTML=sems.map(s=>`<button class="chip${s===cur?' on':''}" data-s="${esc(s)}">${esc(s)}</button>`).join('');
-const L=MATIERES.filter(m=>cur==='Tout'||m.semestre===cur);
-g.innerHTML=L.length?L.map(m=>`<a class="m" href="${esc(m.fichier)}" style="--c:${esc(m.couleur||'#16171b')}"><span class="meta">${esc(m.semestre)}</span><h2>${esc(m.titre)}</h2>${m.eval?`<span class="ev">Éval : ${esc(m.eval)}</span>`:''}<span class="meta">${esc(m.resume||'')}</span><span class="go">Réviser →</span></a>`).join(''):'<p class="empty">Aucune matière pour ce semestre.</p>'};
-f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.s;draw()});
-draw();
+const REPO='Cnononoe/revisions';
+const GH='https://github.com/'+REPO;
+/* ---------- utilitaires ---------- */
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const strip=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+const inl=t=>t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*(?!\s)([^*]+?)\*/g,'$1<i>$2</i>');
+function md(src){const lines=esc(src).split('\n');let out='',list=null,tbl=[];
+ const fl=()=>{if(list){out+='</'+list+'>';list=null}};
+ const ft=()=>{if(!tbl.length)return;const rows=tbl.filter(r=>!/^\s*\|?\s*:?-{2,}/.test(r)).map(r=>r.trim().replace(/^\||\|$/g,'').split('|').map(c=>inl(c.trim())));if(rows.length)out+='<div class="scroll"><table><thead><tr>'+rows[0].map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.slice(1).map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';tbl=[]};
+ for(const l of lines){if(/^\s*\|/.test(l)){fl();tbl.push(l);continue}ft();let m;
+  if(m=l.match(/^#{1,6}\s+(.*)/)){fl();out+='<h5>'+inl(m[1])+'</h5>'}
+  else if(m=l.match(/^\s*[-*•]\s+(.*)/)){if(list!=='ul'){fl();out+='<ul>';list='ul'}out+='<li>'+inl(m[1])+'</li>'}
+  else if(m=l.match(/^\s*\d+[.)]\s+(.*)/)){if(list!=='ol'){fl();out+='<ol>';list='ol'}out+='<li>'+inl(m[1])+'</li>'}
+  else if(m=l.match(/^&gt;\s?(.*)/)){fl();out+='<blockquote>'+inl(m[1])+'</blockquote>'}
+  else if(!l.trim())fl();else{fl();out+='<p>'+inl(l)+'</p>'}}
+ fl();ft();return out}
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const today=()=>new Date().toISOString().slice(0,10);
+let toastT;const toast=m=>{let t=$('.toast');if(!t){t=document.createElement('div');t.className='toast';document.body.append(t)}t.textContent=m;clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),3500)};
+const COL={r:'#b3121f',b:'#0b4f8a',g:'#11734b',o:'#a05a00',v:'#6b2fa3',k:'#16171b',t:'#0e7c86',p:'#c2185b'};
+const SRC={prof:'Cours de la prof',photos:'Photos',fusion:'Photos + référence',reference:'Cours de référence'};
+const isDroit=(c,m)=>/droit|jurid/i.test((m&&m.nom||'')+' '+(c&&c.titre||''));
+
+/* ---------- données du dépôt ---------- */
+const S={matieres:[],catalogue:[],journal:[],cache:{},play:null};
+const getJSON=async p=>{const r=await fetch(p+'?t='+Date.now());if(!r.ok)throw new Error(p);return r.json()};
+const mat=id=>S.matieres.find(m=>m.id===id)||{id,nom:id,sem:'',c:'k'};
+const mcol=id=>COL[mat(id).c]||'#16171b';
+async function getCourse(id){if(S.cache[id])return S.cache[id];if(!/^[\w-]+$/.test(id))return null;try{return S.cache[id]=await getJSON('cours/'+id+'.json')}catch(e){return null}}
+
+/* ---------- progression (sur cet appareil) ---------- */
+const LS={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
+let warned=false;
+function getProg(id){const p=LS.get('rev_p_'+id)||{};return Object.assign({quiz:{},wrong:{},later:[],redac:{},known:[],sessions:[]},p)}
+function saveProg(id,p){p.last=today();if(!LS.set('rev_p_'+id,p)&&!warned){warned=true;toast('Ce navigateur n’enregistre pas ta progression.')}}
+const masteryOf=p=>{const v=Object.values((p&&p.quiz)||{});if(!v.length)return 0;return Math.round(v.reduce((a,x)=>a+(x.best||0),0)/v.length)};
+
+/* ---------- accueil ---------- */
+let semF=null;
+function vHome(){
+ const sems=[...new Set(S.matieres.map(m=>m.sem))];if(!sems.includes(semF))semF=sems[0];
+ const ms=S.matieres.filter(m=>m.sem===semF);
+ app.innerHTML=`<h1>Mes matières</h1><p class="lead">BUT GEA, parcours GC2F, 2e année en alternance. Dépose les photos d’un cours sur GitHub : l’agent École crée la fiche, le cours, les quiz et les sujets, et ils apparaissent ici.</p>
+ <div class="chips">${sems.map(s=>`<button class="chip${s===semF?' on':''}" data-sem="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+ <div class="grid">${ms.map(m=>{const cs=S.catalogue.filter(c=>c.matiere===m.id);const mm=cs.length?Math.round(cs.reduce((a,c)=>a+masteryOf(getProg(c.id)),0)/cs.length):0;
+  return `<a class="mcard" href="#m/${esc(m.id)}" style="--c:${COL[m.c]||'#16171b'}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">${cs.length?cs.length+' cours · maîtrise '+mm+' %':'Aucun cours pour l’instant'}</span><div class="gauge"><i style="width:${mm}%"></i></div></a>`}).join('')}</div>`;
+ app.querySelectorAll('[data-sem]').forEach(b=>b.onclick=()=>{semF=b.dataset.sem;vHome()});
+}
+function vMatiere(id){
+ const m=mat(id);const cs=S.catalogue.filter(c=>c.matiere===id);
+ app.innerHTML=`<a class="crumb meta" href="#home">← Matières</a><h1 style="margin-top:6px">${esc(m.nom)}</h1><p class="lead">${esc(m.sem)} · ${cs.length} cours</p>
+ <div class="chips"><a class="btn pri" href="${GH}/upload/main/depot/${encodeURIComponent(id)}">+ Déposer des photos de cours</a><a class="btn" href="#add">Comment ça marche</a></div>
+ ${cs.length?cs.map(c=>{const mm=masteryOf(getProg(c.id));return `<a class="card crow" href="#c/${esc(c.id)}/fiche" style="text-decoration:none;color:inherit;--c:${mcol(id)};border-left:6px solid var(--c)"><div><h3>${esc(c.titre)}</h3><span class="meta">${esc(c.resume||'')}</span><div style="margin-top:6px"><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${mm} %</span></div></div><span class="btn">Réviser →</span></a>`}).join(''):'<p class="empty">Pas encore de cours ici. Dépose les photos de ton cours : l’agent s’occupe du reste.</p>'}`;
+}
+
+/* ---------- un cours ---------- */
+const TABS=[['fiche','Fiche'],['cours','Cours'],['quiz','Quiz'],['redac','Rédaction'],['cartes','Cartes'],['progres','Progrès']];
+async function vCourse(id,tab){
+ const c=await getCourse(id);if(!c){app.innerHTML='<p class="empty">Cours introuvable.</p><a class="btn" href="#home">Retour</a>';return}
+ const p=getProg(id);app.style.setProperty('--c',mcol(c.matiere));
+ app.innerHTML=`<a class="crumb meta" href="#m/${esc(c.matiere)}">← ${esc(mat(c.matiere).nom)}</a><div style="margin-top:6px"><h1>${esc(c.titre)}</h1><span class="badge">${esc(SRC[c.source]||c.source)}</span> <span class="badge">maîtrise ${masteryOf(p)} %</span>${c.enrichi?` <span class="badge">enrichi le ${esc(c.enrichi)}</span>`:''}</div>
+ <nav class="tabs">${TABS.map(([k,l])=>`<a href="#c/${esc(id)}/${k}" class="${k===tab?'on':''}">${l}</a>`).join('')}</nav><div id="tb"></div>`;
+ const tb=$('#tb');
+ if(tab==='fiche')renderFiche(tb,c);else if(tab==='cours')renderCours(tb,c);else if(tab==='quiz')renderQuizList(tb,c,p);else if(tab==='redac')renderRedac(tb,c,p);else if(tab==='cartes')renderCartes(tb,c,p);else renderProgres(tb,c,p);
+}
+function fit(){if(!matchMedia('(min-width:840px)').matches)return;document.querySelectorAll('.page.fix').forEach(pg=>{let f=9.2;pg.style.fontSize=f+'pt';while(pg.scrollHeight>pg.clientHeight+1&&f>6.6){f-=.15;pg.style.fontSize=f+'pt'}})}
+function renderFiche(tb,c){
+ let body;
+ if(c.ficheHtml)body=c.ficheHtml.replace(/class="page /g,'class="page fix ');
+ else{const bx=(c.fiche||[]).map(b=>`<div class="bx ${/^[rbgovk]$/.test(b.couleur)?b.couleur:'k'}"><span class="h">${inl(esc(b.titre))}</span><ul>${(b.points||[]).map(t=>'<li>'+inl(esc(t))+'</li>').join('')}</ul></div>`).join('');
+  body=`<div class="page"><h4>${esc(c.titre)}</h4><div class="sub4" style="--pc:${mcol(c.matiere)}"><span>Fiche de révision</span><span>${esc(mat(c.matiere).nom)}</span></div><div class="cols">${bx||'<p>Pas de fiche.</p>'}</div></div>`}
+ tb.innerHTML=`<div class="chips noprint"><button class="btn pri" id="pr">Imprimer / PDF</button><a class="btn" href="#c/${esc(c.id)}/quiz">Passer au quiz →</a></div>${body}`;
+ $('#pr').onclick=()=>{try{window.print()}catch(e){toast('Impression indisponible ici.')}};
+ fit();if(document.fonts)document.fonts.ready.then(fit);
+}
+function renderCours(tb,c){
+ const dv=(c.divergences||[]).length?`<div class="note"><b>Cours de la prof et cours de référence comparés</b><ul>${c.divergences.map(d=>'<li>'+inl(esc(d))+'</li>').join('')}</ul></div>`:'';
+ tb.innerHTML=dv+(c.chapitres||[]).map((ch,i)=>`<details class="ch"${i===0?' open':''}><summary>${esc(ch.titre)}</summary><div class="in">${ch.html?ch.html:md(ch.contenu)}</div></details>`).join('')+(c.source==='reference'?'<div class="note">Cours rédigé d’après le programme national, sans tes photos : vérifie-le avec ton cours.</div>':'');
+}
+
+/* ---------- quiz ---------- */
+const allSeries=c=>(c.quiz||[]).map((s,i)=>({key:'s'+i,...s}));
+function renderQuizList(tb,c,p){
+ const se=allSeries(c);const wrongKeys=Object.keys(p.wrong).filter(k=>p.wrong[k]>0);
+ tb.innerHTML=`<div class="chips">${wrongKeys.length?`<button class="btn pri" id="werr">Refaire mes erreurs (${wrongKeys.length})</button>`:''}${p.later.length?`<button class="btn" id="wlat">À revoir (${p.later.length})</button>`:''}<button class="btn" id="wmix">Série mélangée (15 questions)</button></div>
+ ${se.map(s=>{const st=p.quiz[s.key];return `<div class="card crow"><div><h3>${esc(s.titre)}</h3><span class="meta">${s.questions.length} questions${st?` · meilleur ${st.best} % · dernier ${st.last} % · ${st.n} essai${st.n>1?'s':''}`:' · jamais faite'}</span></div><button class="btn pri" data-s="${s.key}">${st?'Recommencer':'Commencer'}</button></div>`}).join('')}
+ <div class="card"><h3>De nouvelles séries chaque nuit</h3><p class="meta">L’agent École ajoute régulièrement de nouvelles questions à tes cours. Pour en avoir tout de suite, lance-le sur GitHub (« Run workflow », tâche « enrichir »).</p><a class="btn" href="${GH}/actions/workflows/ecole.yml">Lancer l’agent sur GitHub</a></div>`;
+ const pick=keys=>{const out=[];for(const k of keys){const [sk,qi]=k.split('-');const s=se.find(z=>z.key===sk);if(s&&s.questions[+qi])out.push({...s.questions[+qi],k})}return out};
+ tb.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const s=se.find(z=>z.key===b.dataset.s);startQuiz(c,s.titre,s.questions.map((q,i)=>({...q,k:s.key+'-'+i})),s.key)});
+ if($('#werr'))$('#werr').onclick=()=>startQuiz(c,'Mes erreurs',pick(wrongKeys),null);
+ if($('#wlat'))$('#wlat').onclick=()=>startQuiz(c,'À revoir',pick(p.later),null);
+ $('#wmix').onclick=()=>{const allq=se.flatMap(s=>s.questions.map((q,i)=>({...q,k:s.key+'-'+i})));for(let i=allq.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[allq[i],allq[j]]=[allq[j],allq[i]]}startQuiz(c,'Série mélangée',allq.slice(0,15),null)};
+}
+function startQuiz(c,titre,qs,serieKey){if(!qs.length)return toast('Rien à réviser ici.');S.play={c,titre,qs,serieKey,i:0,res:[],picked:null};drawQ()}
+function drawQ(){
+ const P=S.play,tb=$('#tb');const q=P.qs[P.i];const done=P.picked!==null;
+ tb.innerHTML=`<div class="qbox"><div class="qtop"><span>${esc(P.titre)}</span><span>Question ${P.i+1} / ${P.qs.length}</span></div><div class="bar"><i style="width:${P.i/P.qs.length*100}%"></i></div>
+ <div class="qtext">${esc(q.q)}</div><div class="opts">${q.options.map((o,j)=>`<button data-j="${j}" class="${done?(j===q.bonne?'good':(j===P.picked?'bad':'')):''}">${esc(o)}</button>`).join('')}</div>
+ ${done?`<div class="expl"><b>${P.picked===q.bonne?'Bonne réponse.':'Pas tout à fait.'}</b> ${esc(q.explication)}</div>`:''}
+ <div class="acts">${done?`<button class="btn pri" id="nx">${P.i+1<P.qs.length?'Question suivante':'Voir mon score'}</button><button class="btn" id="rq">Recommencer la question</button>`:`<button class="btn" id="sk">Passer</button>`}<button class="btn" id="lt">Revoir plus tard</button><button class="btn ghost" id="rs">Recommencer la série</button><button class="btn ghost" id="qq">Quitter</button></div></div>`;
+ tb.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(P.picked!==null)return;P.picked=+b.dataset.j;P.res[P.i]={k:q.k,ok:P.picked===q.bonne};drawQ()});
+ const nxt=()=>{P.picked=null;P.i++;if(P.i>=P.qs.length)endQuiz();else drawQ()};
+ if($('#nx'))$('#nx').onclick=nxt;
+ if($('#rq'))$('#rq').onclick=()=>{P.picked=null;P.res[P.i]=undefined;drawQ()};
+ if($('#sk'))$('#sk').onclick=()=>{P.res[P.i]={k:q.k,ok:false,skip:true};nxt()};
+ $('#lt').onclick=()=>{const p=getProg(P.c.id);if(q.k&&!p.later.includes(q.k)){p.later.push(q.k);saveProg(P.c.id,p)}toast('Ajoutée à « à revoir ».')};
+ $('#rs').onclick=()=>{P.i=0;P.res=[];P.picked=null;drawQ()};
+ $('#qq').onclick=()=>{S.play=null;route()};
+}
+function endQuiz(){
+ const P=S.play,tb=$('#tb');const ans=P.res.filter(Boolean);const ok=ans.filter(r=>r.ok).length;const pct=Math.round(ok/P.qs.length*100);
+ const p=getProg(P.c.id);
+ ans.forEach(r=>{if(!r.k)return;if(r.ok){if(p.wrong[r.k]){p.wrong[r.k]--;if(!p.wrong[r.k])delete p.wrong[r.k]}p.later=p.later.filter(k=>k!==r.k)}else if(!r.skip)p.wrong[r.k]=(p.wrong[r.k]||0)+1});
+ if(P.serieKey){const st=p.quiz[P.serieKey]||{best:0,n:0,hist:[]};st.best=Math.max(st.best,pct);st.last=pct;st.n++;st.hist=[...(st.hist||[]),{d:today(),s:pct}].slice(-20);p.quiz[P.serieKey]=st}
+ p.sessions=[...p.sessions,{d:today(),s:pct,n:P.qs.length}].slice(-80);saveProg(P.c.id,p);
+ const wrong=P.qs.map((q,i)=>({q,r:P.res[i]})).filter(z=>!z.r||!z.r.ok);
+ tb.innerHTML=`<div class="qbox"><span class="meta">${esc(P.titre)}</span><div class="big">${ok} / ${P.qs.length}</div><p class="meta">${pct} % de bonnes réponses${ans.some(r=>r.skip)?' · questions passées comptées fausses':''}</p>
+ <div class="acts">${wrong.length?'<button class="btn pri" id="re">Refaire les erreurs</button>':''}<button class="btn" id="ag">Recommencer la série</button><a class="btn ghost" href="#c/${esc(P.c.id)}/quiz">Retour aux séries</a></div></div>
+ ${wrong.length?'<h3 style="margin-top:20px">À retenir</h3>'+wrong.map(z=>`<div class="card"><b>${esc(z.q.q)}</b><p style="margin:6px 0 0">Réponse : <b>${esc(z.q.options[z.q.bonne])}</b>. ${esc(z.q.explication)}</p></div>`).join(''):'<div class="okbox">Sans faute. Passe à une autre série.</div>'}`;
+ if($('#re'))$('#re').onclick=()=>startQuiz(P.c,'Erreurs : '+P.titre,wrong.map(z=>z.q),null);
+ $('#ag').onclick=()=>startQuiz(P.c,P.titre,P.qs,P.serieKey);
+}
+
+/* ---------- rédaction ---------- */
+const allRedac=c=>(c.redaction||[]).map((r,i)=>({key:'s'+i,...r}));
+function renderRedac(tb,c,p){
+ const rs=allRedac(c);const m=mat(c.matiere);
+ tb.innerHTML=`<p class="lead">Rédige comme à l’examen, puis compare au corrigé ou fais corriger ta copie par Claude : il ouvre une conversation avec le sujet, le corrigé et ta copie déjà remplis.</p>
+ ${rs.map(r=>{const h=p.redac[r.key]||[];return `<details class="ch"><summary>${esc(r.titre)}${h.length?' · dernière note '+h[h.length-1].n+'/20':''}</summary><div class="in"><div class="meta">${md(r.enonce)}</div>
+  <label class="f" for="t_${r.key}">Ta réponse</label><textarea id="t_${r.key}" placeholder="${isDroit(c,m)?'Faits, problème juridique, règle, application, conclusion…':'Ta réponse rédigée…'}"></textarea>
+  <div class="acts"><button class="btn pri" data-cor="${r.key}">Faire corriger par Claude</button><button class="btn" data-sol="${r.key}">Voir le corrigé</button><button class="btn ghost" data-clr="${r.key}">Recommencer</button></div>
+  <div class="acts"><label class="meta" for="n_${r.key}">Ma note obtenue :</label><input type="text" inputmode="decimal" id="n_${r.key}" style="max-width:90px" placeholder="/20"><button class="btn" data-note="${r.key}">Enregistrer</button></div><div id="o_${r.key}"></div></div></details>`}).join('')||'<p class="empty">Pas encore de sujet : l’agent en ajoute chaque nuit.</p>'}`;
+ rs.forEach(r=>{const t=$('#t_'+r.key);t.value=LS.get('rev_d_'+c.id+'_'+r.key)||'';t.oninput=()=>LS.set('rev_d_'+c.id+'_'+r.key,t.value)});
+ const sol=r=>r.corrigeHtml?r.corrigeHtml:md(r.corrige);
+ tb.querySelectorAll('[data-sol]').forEach(b=>b.onclick=()=>{const r=rs.find(z=>z.key===b.dataset.sol);$('#o_'+r.key).innerHTML='<div class="okbox"><b>Corrigé</b>'+sol(r)+'</div>'});
+ tb.querySelectorAll('[data-clr]').forEach(b=>b.onclick=()=>{const k=b.dataset.clr;$('#t_'+k).value='';LS.set('rev_d_'+c.id+'_'+k,'');$('#o_'+k).innerHTML='';$('#t_'+k).focus()});
+ tb.querySelectorAll('[data-note]').forEach(b=>b.onclick=()=>{const k=b.dataset.note;const n=parseFloat(($('#n_'+k).value||'').replace(',','.'));if(!(n>=0&&n<=20))return toast('Entre une note entre 0 et 20.');(p.redac[k]=p.redac[k]||[]).push({d:today(),n});saveProg(c.id,p);toast('Note enregistrée.');renderRedac(tb,c,p)});
+ tb.querySelectorAll('[data-cor]').forEach(b=>b.onclick=()=>{const r=rs.find(z=>z.key===b.dataset.cor);const txt=$('#t_'+r.key).value.trim();if(txt.length<40)return toast('Écris au moins quelques phrases avant de faire corriger.');
+  let corr=r.corrige||strip(r.corrigeHtml);
+  const build=cc=>`Corrige ma copie comme un correcteur exigeant de BUT GEA (2e année, ${m.nom}). Donne une note sur 20, mes points forts, ce qui manque ou est faux, un conseil, puis une copie modèle.${isDroit(c,m)?' Vérifie la méthode du cas pratique : faits, problème juridique, règle avec ses chiffres, application, conclusion.':''}\n\nSUJET :\n${strip(r.enonce)}\n\nATTENDUS :\n${(r.attendus||[]).join(' ; ')}\n\nCORRIGÉ DE RÉFÉRENCE :\n${cc}\n\nMA COPIE :\n${txt}`;
+  let q=build(corr);while(encodeURIComponent(q).length>7000&&corr.length>200){corr=corr.slice(0,Math.floor(corr.length*.7))+'…';q=build(corr)}
+  if(encodeURIComponent(q).length>7000){navigator.clipboard&&navigator.clipboard.writeText(q).then(()=>toast('Copie trop longue pour le lien : texte copié, colle-le dans Claude.'),()=>{});window.open('https://claude.ai/new','_blank');return}
+  window.open('https://claude.ai/new?q='+encodeURIComponent(q),'_blank')});
+}
+
+/* ---------- cartes ---------- */
+function renderCartes(tb,c,p){
+ const cs=c.cartes||[];let hide=false;
+ const draw=()=>{tb.innerHTML=`<p class="lead">Touche une carte pour la retourner. « Je sais » la grise.</p><div class="chips"><button class="chip${hide?' on':''}" id="hk">Cacher celles que je sais (${p.known.length}/${cs.length})</button><button class="chip" id="rk">Tout remettre à zéro</button></div>
+ <div class="flash">${cs.map((x,i)=>hide&&p.known.includes(i)?'':`<div class="fc${p.known.includes(i)?' known':''}" data-i="${i}" role="button" tabindex="0"><span>${esc(x.q)}</span><span class="a">${esc(x.r)}</span><span class="hint">Touche pour voir</span><button class="btn" data-kn="${i}" style="align-self:flex-start">${p.known.includes(i)?'Je ne sais plus':'Je sais'}</button></div>`).join('')}</div>`;
+  tb.querySelectorAll('.fc').forEach(f=>f.onclick=e=>{if(e.target.closest('[data-kn]'))return;f.classList.toggle('flip')});
+  tb.querySelectorAll('[data-kn]').forEach(b=>b.onclick=()=>{const i=+b.dataset.kn;p.known=p.known.includes(i)?p.known.filter(z=>z!==i):[...p.known,i];saveProg(c.id,p);draw()});
+  $('#hk').onclick=()=>{hide=!hide;draw()};$('#rk').onclick=()=>{p.known=[];saveProg(c.id,p);draw()}};
+ cs.length?draw():tb.innerHTML='<p class="empty">Pas de cartes pour ce cours.</p>';
+}
+
+/* ---------- progrès d'un cours ---------- */
+function renderProgres(tb,c,p){
+ const se=allSeries(c),rs=allRedac(c),ses=p.sessions;const totQ=ses.reduce((a,s)=>a+s.n,0);const avg=ses.length?Math.round(ses.reduce((a,s)=>a+s.s,0)/ses.length):0;
+ tb.innerHTML=`<div class="kpis"><div class="kpi"><span class="meta">Maîtrise</span><b>${masteryOf(p)} %</b></div><div class="kpi"><span class="meta">Questions faites</span><b>${totQ}</b></div><div class="kpi"><span class="meta">Score moyen</span><b>${avg} %</b></div><div class="kpi"><span class="meta">Erreurs à revoir</span><b>${Object.keys(p.wrong).length}</b></div></div>
+ <h3>Séries de quiz</h3>${se.map(s=>{const st=p.quiz[s.key];return `<div class="row"><span>${esc(s.titre)}</span><div class="gauge" style="margin:0"><i style="width:${st?st.best:0}%"></i></div><span class="meta">${st?st.best+' % · '+st.n+' essai'+(st.n>1?'s':''):'à faire'}</span></div>`}).join('')}
+ <h3 style="margin-top:20px">Rédaction</h3>${rs.map(r=>{const h=p.redac[r.key]||[];return `<div class="row"><span>${esc(r.titre)}</span><span class="meta">${h.length?h.map(z=>z.n+'/20').join(' → '):'pas encore noté'}</span><span></span></div>`}).join('')||'<p class="meta">Aucun sujet.</p>'}
+ <h3 style="margin-top:20px">Cartes</h3><p class="meta">${p.known.length} sur ${(c.cartes||[]).length} connues.</p>`;
+}
+
+/* ---------- suivi global ---------- */
+function vSuivi(){
+ const P={};S.catalogue.forEach(c=>{const p=LS.get('rev_p_'+c.id);if(p)P[c.id]=getProg(c.id)});
+ const ses=Object.values(P).flatMap(p=>p.sessions||[]);const week=ses.filter(s=>(Date.now()-new Date(s.d))/864e5<7);const avg=ses.length?Math.round(ses.reduce((a,s)=>a+s.s,0)/ses.length):0;
+ const prio=S.catalogue.filter(c=>P[c.id]).map(c=>({c,m:masteryOf(P[c.id]),w:Object.keys(P[c.id].wrong).length})).sort((a,b)=>(a.m-b.m)||(b.w-a.w));
+ app.innerHTML=`<h1>Suivi de mes révisions</h1><p class="lead">Ta progression est enregistrée sur cet appareil. Pour passer du téléphone au PC, exporte-la puis importe-la de l’autre côté.</p>
+ <div class="kpis"><div class="kpi"><span class="meta">Questions cette semaine</span><b>${week.reduce((a,s)=>a+s.n,0)}</b></div><div class="kpi"><span class="meta">Sessions</span><b>${ses.length}</b></div><div class="kpi"><span class="meta">Score moyen</span><b>${avg} %</b></div><div class="kpi"><span class="meta">Cours commencés</span><b>${prio.length} / ${S.catalogue.length}</b></div></div>
+ <h3>À revoir en priorité</h3>${prio.length?prio.map(z=>`<div class="row" style="--c:${mcol(z.c.matiere)}"><a href="#c/${esc(z.c.id)}/quiz" style="color:inherit;font-weight:600">${esc(z.c.titre)} <span class="meta">· ${esc(mat(z.c.matiere).nom)}</span></a><div class="gauge" style="margin:0"><i style="width:${z.m}%"></i></div><span class="meta">${z.m} % · ${z.w} erreur${z.w>1?'s':''}</span></div>`).join(''):'<p class="empty">Fais un premier quiz pour voir ta progression ici.</p>'}
+ <h3 style="margin-top:20px">Jamais révisés</h3><div class="chips">${S.catalogue.filter(c=>!P[c.id]).map(c=>`<a class="chip" href="#c/${esc(c.id)}/fiche">${esc(c.titre)}</a>`).join('')||'<span class="meta">Tout a été révisé au moins une fois.</span>'}</div>
+ <h3 style="margin-top:20px">Journal de l’agent École</h3>${S.journal.slice().reverse().slice(0,15).map(j=>`<div class="row"><span class="meta">${esc(j.date)}</span><span>${esc(j.detail)}</span><span class="badge">${esc(j.action)}</span></div>`).join('')||'<p class="meta">Rien pour l’instant.</p>'}
+ <div class="card"><h3>Transférer ma progression</h3><div class="acts"><button class="btn pri" id="ex">Copier ma progression</button></div><label class="f" for="im">Coller une progression copiée sur un autre appareil</label><textarea id="im" style="min-height:90px"></textarea><div class="acts"><button class="btn" id="imb">Importer</button></div></div>`;
+ $('#ex').onclick=()=>{const o={};S.catalogue.forEach(c=>{const v=LS.get('rev_p_'+c.id);if(v)o[c.id]=v});const t=JSON.stringify(o);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Progression copiée : colle-la sur l’autre appareil.'),()=>{$('#im').value=t;toast('Copie impossible : sélectionne le texte ci-dessous.')})};
+ $('#imb').onclick=()=>{try{const o=JSON.parse($('#im').value);let n=0;for(const [k,v] of Object.entries(o)){if(/^[\w-]+$/.test(k)&&v&&typeof v==='object'){LS.set('rev_p_'+k,v);n++}}toast(n+' cours importés.');vSuivi()}catch(e){toast('Texte invalide.')}};
+}
+
+/* ---------- ajouter un cours ---------- */
+function vAdd(){
+ app.innerHTML=`<h1>Ajouter un cours</h1><p class="lead">Tout se passe sur GitHub. Dès que tu déposes des photos, l’agent École se déclenche, lit ton cours, le compare au cours de référence du programme national, et publie ici la fiche, le cours, les quiz, les cartes et les sujets de rédaction. Compte environ 5 à 10 minutes.</p>
+ <ol><li><b>Choisis la matière</b> ci-dessous : ça ouvre la page d’envoi de photos du bon dossier.</li><li><b>Ajoute les photos</b> (une page par photo, bien cadrée, sans papiers personnels visibles).</li><li>Dans <b>« Commit changes »</b>, écris le <b>titre du cours</b>. Tu peux ajouter une consigne : « photos seules » (sans cours de référence) ou une remarque de la prof, par ex. « l’éval est un cas pratique ».</li><li>Clique sur <b>Commit changes</b>. C’est tout.</li></ol>
+ <div class="note">Le dépôt est public : tes photos de cours sont visibles. Ne photographie jamais tes papiers personnels.</div>
+ <div class="grid">${S.matieres.map(m=>`<a class="mcard" style="--c:${COL[m.c]||'#16171b'};min-height:0" href="${GH}/upload/main/depot/${encodeURIComponent(m.id)}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">Déposer des photos →</span></a>`).join('')}</div>
+ <div class="card"><h3>Sans photo : cours de référence</h3><p class="meta">Crée un fichier <code>consignes.txt</code> dans le dossier de la matière avec le titre du cours et le mot « référence » : l’agent rédige le cours d’après le programme national.</p><a class="btn" href="${GH}/new/main/depot">Créer le fichier</a></div>
+ <div class="card"><h3>Suivre l’agent</h3><p class="meta">Pour voir s’il travaille, ou le lancer à la main (« Run workflow »).</p><a class="btn" href="${GH}/actions/workflows/ecole.yml">Ouvrir l’agent sur GitHub</a></div>`;
+}
+
+/* ---------- routeur ---------- */
+function route(){
+ const h=location.hash.slice(1)||'home';const [a,b,cc]=h.split('/');
+ document.querySelectorAll('header .nv').forEach(n=>n.classList.toggle('on',n.dataset.n===a||((a==='m'||a==='c')&&n.dataset.n==='home')));
+ app.style.removeProperty('--c');if(a!=='c'||(S.play&&S.play.c.id!==b))S.play=null;
+ const done=r=>Promise.resolve(r).catch(()=>{app.innerHTML='<p class="empty">Un problème est survenu.</p><a class="btn" href="#home">Retour</a>'});
+ if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='add')vAdd();else vHome();
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);window.addEventListener('beforeprint',fit);
+(async()=>{
+ try{[S.matieres,S.catalogue]=await Promise.all([getJSON('data/matieres.json'),getJSON('data/catalogue.json')])}catch(e){app.innerHTML='<p class="empty">Impossible de charger les cours. Recharge la page.</p>';return}
+ try{S.journal=await getJSON('data/journal.json')}catch(e){S.journal=[]}
+ route();
+})();
 }
 </script>
 </body>

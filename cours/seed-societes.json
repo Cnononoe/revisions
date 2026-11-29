@@ -1,0 +1,277 @@
+{
+ "matiere": "droit-s3",
+ "source": "prof",
+ "createdAt": "2026-11-29",
+ "id": "seed-societes",
+ "titre": "Droit des sociétés",
+ "resume": "Constitution, dirigeant, associés, dissolution. Tombe en cas pratique.",
+ "ficheHtml": "<div class=\"page p1\"><h4>Droit des sociétés</h4><div class=\"sub4\"><span>Fiche 1/2 · cas pratique</span><span>Environnement juridique S3</span></div><div class=\"cols\">\n<div class=\"bx k\"><span class=\"h\">Méthode du cas pratique</span><ol style=\"padding-left:4mm;margin:0\"><li><b>Faits</b> : forme de société ? Risque limité ou illimité ?</li><li><b>Problème</b> : « X peut-il… ? »</li><li><b>Règle</b> du cours avec son chiffre</li><li><b>Application</b>, condition par condition</li><li><b>Conclusion</b> : oui ou non, et la conséquence</li></ol><p style=\"margin-top:1mm\">Pour un acte du dirigeant : <b>contrat valable ?</b> · <b>société engagée ?</b> · <b>dirigeant responsable ?</b></p></div>\n<div class=\"bx r\"><span class=\"h\">Risque limité ou illimité</span><p><b>Limité</b> (SARL, EURL, SAS, SA) : associés tenus à hauteur de leurs <b>apports</b> ; abus de biens sociaux possible.</p><p><b>Illimité</b> (SNC, société de fait) : associés <b>indéfiniment et solidairement</b> responsables.</p></div>\n<div class=\"bx r\"><span class=\"h\">Constituer la société</span><p><b>Art. 1832</b> : la société est un <b>contrat</b> ; elle devient une <b>personne morale</b> à l'immatriculation au RCS.</p><ul><li>Conditions de tout contrat (art. 1128) : consentement non vicié (ni erreur, ni dol, ni violence), capacité, contenu certain et licite (objet social dans les statuts).</li><li>Conditions propres : apports, <b>affectio societatis</b> (collaboration volontaire, active, intéressée, égalitaire), partage des bénéfices et contribution aux pertes.</li><li>Époux en communauté : biens communs → conjoint informé ; en SARL, il peut revendiquer la qualité d'associé pour 1/2 des parts.</li></ul></div>\n<div class=\"bx o\"><span class=\"h\">Les apports</span><table><tr><th>Type</th><th>Où</th><th>Règle</th></tr><tr><td><b>Numéraire</b></td><td>Partout</td><td>Libéré à <span class=\"x\">1/5</span> en SARL, <span class=\"x\">1/2</span> en SA et SAS, le reste <span class=\"x\">≤ 5 ans</span></td></tr><tr><td><b>Nature</b></td><td>Partout</td><td>Pleine propriété, usufruit ou jouissance. Commissaire aux apports ; sinon associés solidaires <span class=\"x\">5 ans</span></td></tr><tr><td><b>Industrie</b></td><td>Sauf SA et SE</td><td>Hors capital, donne vote et dividendes ; sans évaluation = l'apport le plus faible</td></tr></table><p>Sans commissaire aux apports (SARL, SAS) : unanimité + chaque bien ≤ <span class=\"x\">30 000 €</span> + total ≤ <span class=\"x\">1/2 du capital</span>. Capital minimum d'une SA : <span class=\"x\">37 000 €</span>.</p></div>\n<div class=\"bx g\"><span class=\"h\">Formalités et société en formation</span><p>Statuts → annonce légale (SHAL) → RCS (greffe du TC) → BODACC.</p><table><tr><th>Acte passé</th><th>Reprise par</th></tr><tr><td>Avant les statuts</td><td>Liste annexée aux statuts</td></tr><tr><td>Entre statuts et immatriculation</td><td>Mandat spécial</td></tr><tr><td>Après l'immatriculation</td><td>Vote des associés</td></tr></table><p>Reprise = substitution rétroactive. Sans reprise : <b>le signataire reste tenu</b>.</p><p><b>Société créée de fait</b> : associés sans le savoir → régime SNC ; un tiers prouve juste l'apparence. <b>Société en participation</b> : non immatriculée volontairement.</p></div>\n<div class=\"bx v\"><span class=\"h\">Le dirigeant</span><table><tr><th>Forme</th><th>Qui</th><th>Révocation</th></tr><tr><td>SARL, EURL : gérant</td><td>Personne physique</td><td>Juste motif, AGO</td></tr><tr><td>SA : administrateur</td><td>5 mandats max.</td><td>Ad nutum</td></tr><tr><td>SA : DG</td><td>Pers. physique &lt; 65 ans</td><td>Juste motif</td></tr><tr><td>SAS : président</td><td>Physique ou morale</td><td>Statuts</td></tr></table><ul><li>Nomination dans les statuts ou en AGO + publicité au RCS.</li><li>Sans juste motif → dommages-intérêts. Ad nutum : ni brutale ni injurieuse.</li><li><b>Cumul avec un contrat de travail</b> : fonctions techniques distinctes + rémunération distincte + subordination (gérant <b>minoritaire</b>). Libre pour le président de SAS ; administrateur de SA : PME seulement.</li></ul></div>\n<div class=\"bx v\"><span class=\"h\">Pouvoirs et limites</span><p>Les pouvoirs les plus étendus. Plusieurs gérants : chacun a tous les pouvoirs ; opposition <b>avant</b> l'acte, tiers informé.</p><ul><li><b>Objet social</b> dépassé : risque limité → société engagée envers le tiers de bonne foi + responsabilité civile ; risque illimité → acte nul.</li><li><b>Intérêt social</b> violé → acte annulable + civil + pénal.</li><li><b>Limite des statuts</b> → inopposable aux tiers : société engagée + responsabilité civile.</li></ul></div>\n<div class=\"bx r\"><span class=\"h\">Responsabilité (dirigeant de droit ou de fait)</span><ul><li><b>Civile</b> : faute (loi, statuts, gestion) + préjudice + lien → dommages-intérêts. Action sociale (<i>ut singuli</i>), individuelle ou d'un tiers (faute détachable). Prescription <span class=\"x\">3 ans</span>.</li><li><b>Pénale, abus de biens sociaux</b> (risque limité) : mauvaise foi + biens de la société + contraire à l'intérêt social + fins personnelles → <span class=\"x\">5 ans</span> + <span class=\"x\">375 000 €</span>.</li><li><b>Fiscale</b> : manœuvres frauduleuses → il paie solidairement les impôts.</li></ul></div>\n<div class=\"bx b\"><span class=\"h\">Assemblées générales</span><p>Au moins 1 par an, convoquée par le dirigeant, <b>par écrit</b>, <span class=\"x\">15 j</span> avant (<span class=\"x\">6 j</span> en 2e convocation), avec l'ordre du jour. Sinon nullité, sauf si <b>tous ont participé</b>. Visio ou écrit si les statuts le prévoient.</p><p><b>AGO</b> : comptes, quitus, dividendes, nomination et révocation des dirigeants et du CAC. <b>AGE</b> : tout ce qui modifie les statuts.</p><table><tr><th>Assemblée</th><th>Majorité</th></tr><tr><td>AGO SARL</td><td>&gt; 50 % des parts (puis majorité des votes)</td></tr><tr><td>AGE SARL avant le 4/8/2005</td><td>3/4 des parts</td></tr><tr><td>AGE SARL après</td><td>2/3 (quorum 1/4 puis 1/5)</td></tr><tr><td>AGE SA</td><td>2/3 (quorum 1/4 puis 1/5)</td></tr><tr><td>SAS</td><td>Statuts</td></tr></table></div>\n<div class=\"bx b\"><span class=\"h\">Les associés</span><ul><li>Droits : vote (selon les apports), information, action en responsabilité, dividendes, boni de liquidation.</li><li>Parts de SARL : libres entre associés, ascendants, descendants et conjoints ; sinon <b>agrément</b> à la double majorité. Actions : libres sauf clauses.</li><li><b>Abus de majorité</b> : contraire à l'intérêt social + favorise les majoritaires → annulation + dommages-intérêts.</li><li><b>Abus de minorité</b> : blocage pour nuire → dommages-intérêts ou mandataire.</li></ul></div>\n<div class=\"bx k\"><span class=\"h\">Dissolution</span><p><b>Volontaire</b> : terme (99 ans), objet réalisé, clause, <b>AGE</b>, fusion, toutes les parts dans une seule main. <b>Accidentelle</b> : nullité, liquidation judiciaire, <b>justes motifs</b> (mésentente qui paralyse) → c'est le juge qui décide.</p><p>Liquidation : liquidateur → arrêt de l'activité → vente de l'actif → paiement des créanciers → boni → radiation.</p></div>\n</div></div>",
+ "chapitres": [
+  {
+   "titre": "Introduction : entreprise et société",
+   "html": "\n<h5>Exercer une activité économique</h5>\n<ul><li>Seul, sans personne morale : commerçant, artisan ou profession libérale en entreprise individuelle (EI).</li><li>En société, qui est une <b>personne morale</b> : société civile (SCI…) ou société commerciale.</li><li>Ou en <b>GIE</b> (groupement d'intérêt économique).</li></ul>\n<h5>La notion de société</h5>\n<blockquote>Art. 1832 C. civ. : la société est instituée par deux ou plusieurs personnes qui conviennent par un contrat d'affecter à une entreprise commune des biens ou leur industrie, en vue de partager le bénéfice ou de profiter de l'économie qui pourra en résulter. Elle peut être instituée par une seule personne dans les cas prévus par la loi. Les associés s'engagent à contribuer aux pertes.</blockquote>\n<h5>Les sociétés commerciales</h5>\n<table class=\"stack\"><thead><tr><th>Famille</th><th>Formes</th><th>Caractères</th></tr></thead><tbody>\n<tr><td>Sociétés de personnes</td><td>SNC (et SCS)</td><td>Risque <b>illimité</b>. Statuts libres, pas de capital minimum, apports en industrie autorisés. Parts sociales cessibles avec l'agrément des autres. Pas de publicité des comptes. Impôt sur le revenu. Associés choisis <i>intuitu personae</i>, commerçants, responsables de façon illimitée. Dirigeant au statut d'indépendant ; il n'engage pas la société s'il dépasse l'objet social.</td></tr>\n<tr><td>Sociétés mixtes</td><td>SARL, EURL</td><td>Très encadrées par le Code de commerce. Pas de capital minimum, apports en industrie autorisés. Parts librement cessibles dans la « famille » et entre associés, sinon agrément. Comptes déposés au greffe. Impôt sur les sociétés. Responsabilité limitée aux apports, pas de qualité de commerçant. Gérant : cumul possible avec un contrat de travail ; la société est engagée même s'il dépasse l'objet social ; abus de biens sociaux possible.</td></tr>\n<tr><td>Sociétés de capitaux</td><td>SA, SAS</td><td>Règles du Code de commerce (sauf SAS, plus libre). Capital minimum seulement en SA (37 000 €). Apports en industrie interdits (sauf SAS depuis 2009). Actions librement cessibles (sauf parfois en SAS). Comptes publiés. Impôt sur les sociétés. Responsabilité limitée aux apports. Dirigeants au régime des salariés ; la société est engagée même hors objet social ; responsabilité pénale spécifique (abus de biens sociaux).</td></tr>\n</tbody></table>\n<p><b>Sociétés non immatriculées</b> : si le juge qualifie une situation de « société créée de fait », il applique aux associés de fait le régime des sociétés de personnes : ils sont <b>indéfiniment et solidairement responsables</b>.</p>\n"
+  },
+  {
+   "titre": "Ch. 1 : constituer une société",
+   "html": "\n<h5>Les conditions de fond</h5>\n<ul><li><b>Règles de tous les contrats</b> : consentement (pas d'erreur, de dol ni de violence) ; capacité (être titulaire de droits et pouvoir les exercer : intérêt des sociétés à risque limité pour les mineurs ou majeurs incapables) ; contenu certain et licite, c'est-à-dire un <b>objet social</b> (les activités que la société peut exercer) indiqué dans les statuts et licite.</li><li><b>Conjoint marié sous la communauté</b> : pour des biens propres, ni information ni accord ; pour des biens communs, information obligatoire du conjoint, qui a droit à la moitié des dividendes et de la valeur des titres. En SARL, il peut revendiquer la qualité d'associé pour la moitié des parts.</li></ul>\n<h5>Les apports</h5>\n<blockquote>Art. 1843-2 C. civ. : les droits de chaque associé dans le capital sont proportionnels à ses apports. Les apports en industrie ne concourent pas à la formation du capital mais donnent droit au partage des bénéfices et de l'actif net, à charge de contribuer aux pertes.</blockquote>\n<p>L'apport est le contrat par lequel l'associé transfère un bien ou un droit à la société, contre des titres (actions ou parts sociales).</p>\n<ul><li><b>Numéraire</b> : une somme d'argent, quel que soit le montant. 1) Souscription à la rédaction des statuts ; 2) libération : fonds déposés sur un compte bloqué jusqu'à l'immatriculation, débloqués sur présentation du Kbis. Minimum libéré : 1/5 en SARL, 1/2 de la valeur nominale en SA et SAS ; le reste sous 5 ans à l'appel du dirigeant. Pas d'évaluation.</li><li><b>Nature</b> : un bien autre que de l'argent (meuble, immeuble, corporel ou non), en pleine propriété, en usufruit ou en jouissance. Évalué par un commissaire aux apports désigné à l'unanimité ou par le président du TC ; sinon, associés solidairement responsables 5 ans de la valeur. Obligatoire en SARL et SAS, sauf unanimité + chaque bien ≤ 30 000 € + total ≤ 1/2 du capital. Toujours obligatoire en SA.</li><li><b>Industrie</b> : travail, compétences ou connaissances mis à disposition. Admis sauf en SA et SE. Parts d'industrie hors capital, mais avec droit de vote et dividendes. Évaluées dans les statuts ; à défaut, égales à la part de celui qui a le moins apporté.</li></ul>\n<p><b>Effets de l'apport</b> : formation du capital (minimum 37 000 € en SA), limitation de l'engagement des associés (risque limité), critère de répartition des droits de vote et des bénéfices.</p>\n<h5>Participation aux résultats et affectio societatis</h5>\n<p>Tous les associés ont vocation au partage des bénéfices ou des économies et contribuent aux pertes : participation aux dettes, ou obligation aux dettes dans les sociétés à risque illimité.</p>\n<p><b>Affectio societatis</b> : la volonté, implicite ou explicite, des associés de collaborer ensemble sur un pied d'égalité à la poursuite de leur intérêt commun. Collaboration volontaire, active, intéressée et égalitaire. C'est le critère de reconnaissance du contrat de société.</p>\n<h5>Les conditions de forme</h5>\n<ol><li><b>Rédaction des statuts</b> : compte bancaire et dépôt des apports, choix du fonctionnement (dirigeants, décisions en AG, durée, objet social).</li><li><b>Publicité</b> sur un SHAL (support habilité à recevoir les annonces légales, ex-JAL).</li><li><b>Inscription au RCS</b> par le greffier du TC du siège après contrôle formel (délai d'un jour franc).</li><li><b>Publicité au BODACC</b> par le greffier.</li></ol>\n<h5>La reprise des actes de la société en formation</h5>\n<p>L'acte doit être signé au nom de la société en formation, et cela doit être indiqué au cocontractant. Avant les statuts : liste annexée aux statuts et votée par les associés. Après les statuts, avant l'immatriculation : mandat spécial. Après l'immatriculation : vote des associés. Effet : <b>substitution rétroactive</b> des débiteurs, les engagements des fondateurs disparaissent au profit de la société.</p>\n<p><b>Non-respect des conditions de forme</b> : requalification possible en société créée de fait.</p>\n"
+  },
+  {
+   "titre": "Ch. 2 : le dirigeant",
+   "html": "\n<p><b>Définition</b> : la personne chargée des pouvoirs de direction et de représentation de la société.</p>\n<h5>Désignation</h5>\n<ul><li>Par les associés, dans les statuts ou en AGO à la majorité, puis publicité au RCS pour être opposable aux tiers.</li><li>Conditions : capacité civile et droit de diriger (ne pas en avoir été déchu) ; le plus souvent une personne physique, parfois avec une limite d'âge (65 ans pour le DG de SA).</li><li>Cumul des mandats en SA : 5 mandats d'administrateur, 1 seul mandat de DG.</li><li>Cumul avec un contrat de travail : libre pour le président de SAS ; sous conditions pour le DG, le gérant (et l'administrateur, dans les PME seulement) : fonctions distinctes, rémunération, lien de subordination (gérant minoritaire).</li></ul>\n<table class=\"stack\"><thead><tr><th>Forme</th><th>Dirigeant</th><th>Nommé par</th><th>Conditions</th></tr></thead><tbody>\n<tr><td>SNC</td><td>Gérant</td><td>Les statuts ou les associés à l'unanimité ; sinon tous les associés sont gérants</td><td>Aucune</td></tr>\n<tr><td>SARL</td><td>Gérant</td><td>Les statuts ou une AGO</td><td>Personne physique, associée ou non, cumul possible avec un contrat de travail</td></tr>\n<tr><td>SA à conseil d'administration</td><td>Administrateurs, DG, DGD</td><td>AGO (administrateurs, 6 ans) ; conseil d'administration (DG)</td><td>5 mandats d'administrateur max ; DG personne physique de moins de 65 ans, 1 mandat</td></tr>\n<tr><td>SA à directoire</td><td>Conseil de surveillance, directoire</td><td>AGO ; directoire nommé pour 4 ans</td><td>Moins de 65 ans</td></tr>\n<tr><td>SAS</td><td>Président</td><td>Les statuts ou une AG</td><td>Personne physique ou morale</td></tr>\n</tbody></table>\n<h5>Fin du mandat</h5>\n<p>Cessation naturelle (terme, limite d'âge, décès), démission (avec préavis), révocation. <b>Pour juste motif</b> (gérant de SARL, DG de SA, voire président de SAS) : faute de gestion, mésentente grave… sinon dommages-intérêts ; vote en AGO à la majorité. <b>Ad nutum</b> (administrateurs de SA, voire président de SAS) : pas besoin de motif, mais ni brutale ni injurieuse, sinon dommages-intérêts.</p>\n<h5>Pouvoirs</h5>\n<p>Les pouvoirs les plus étendus pour agir au nom de la société. Il assure la direction économique (chef d'entreprise) et juridique (représentant légal). Avec plusieurs dirigeants, chacun a tous les pouvoirs, sauf clause, et peut s'opposer à une opération avant sa conclusion en informant les tiers. Il ne peut pas décider à la place des associés.</p>\n<ul><li><b>Objet social</b> : en société à risque limité, la limite est inopposable aux tiers de bonne foi ; la société est engagée et le dirigeant responsable civilement. En société à risque illimité : acte nul.</li><li><b>Intérêt social</b> : acte annulable, responsabilité civile, poursuites pénales possibles.</li><li><b>Limites statutaires</b> : inopposables aux tiers ; la société est engagée, la responsabilité civile du dirigeant aussi.</li></ul>\n<h5>Responsabilité (dirigeant de droit ou de fait)</h5>\n<ul><li><b>Civile</b> : 3 sources (violation des statuts, des lois, faute de gestion) + préjudice + lien de causalité ; 3 actions (au nom de la société, d'un associé, d'un tiers si faute détachable) ; dommages-intérêts ; prescription 3 ans à compter de la faute ou de sa découverte.</li><li><b>Pénale</b> : abus de biens sociaux, pour un dirigeant de société à risque limité qui fait, de mauvaise foi, un usage des biens ou du crédit de la société contraire à son intérêt, à des fins personnelles : 5 ans d'emprisonnement et 375 000 € d'amende.</li><li><b>Fiscale</b> (rare) : manœuvres frauduleuses ou inobservation grave et répétée des obligations fiscales ; le dirigeant peut payer solidairement les impôts et pénalités.</li><li>Procédure collective (S4) : insuffisance d'actif, faillite personnelle, banqueroute.</li></ul>\n"
+  },
+  {
+   "titre": "Ch. 3 : les associés",
+   "html": "\n<h5>Les assemblées générales</h5>\n<p>Au moins une par an, convoquée par le dirigeant en principe, <b>par écrit</b> (lettre simple ou recommandée), au moins 15 jours avant la 1re convocation, 6 jours avant la 2e. Mentions obligatoires : date, heure, lieu, ordre du jour et pièces justificatives. Sanction : nullité des délibérations, sauf si tous les associés ont participé.</p>\n<p><b>AGO</b> : comptes annuels et quitus, nomination et révocation des dirigeants et du CAC, dividendes, autorisation de dépasser les pouvoirs du dirigeant, conventions réglementées. Au moins annuelle. <b>AGE</b> : modification des statuts. Irrégulière, en cas de besoin.</p>\n<p>Déroulement : feuille de présence (présents, représentés, votes par correspondance), qui permet de calculer le quorum ; débat et vote. Nouvelles modalités : visioconférence, ou consultation écrite si les statuts le prévoient.</p>\n<table class=\"stack\"><thead><tr><th>Forme</th><th>Assemblée</th><th>Quorum (1re / 2e)</th><th>Majorité</th></tr></thead><tbody>\n<tr><td>SARL</td><td>AGO</td><td>Aucun</td><td>1re consultation : majorité absolue des parts ; 2e : majorité des votes</td></tr>\n<tr><td>SARL créée avant le 04/08/2005</td><td>AGE</td><td>Aucun</td><td>3/4 des parts</td></tr>\n<tr><td>SARL créée après</td><td>AGE</td><td>1/4 / 1/5 des parts</td><td>2/3 des parts des présents ou représentés</td></tr>\n<tr><td>SA</td><td>AGO</td><td>1/5 / aucun</td><td>Majorité des voix des présents ou représentés</td></tr>\n<tr><td>SA</td><td>AGE</td><td>1/4 / 1/5 des actions</td><td>2/3 des présents ou représentés</td></tr>\n<tr><td>SAS</td><td>AGO, AGE</td><td>Statuts</td><td>Statuts</td></tr>\n</tbody></table>\n<h5>Les droits de l'associé</h5>\n<ul><li><b>Vote</b> : proportionnel aux apports (1 associé = 1 voix dans les sociétés de personnes), librement exercé, d'où un <b>droit à l'information</b> (documents avant l'AG, questions écrites, consultation au siège).</li><li><b>Agir en responsabilité</b> contre le dirigeant en cas de faute.</li><li><b>Droits financiers</b> : dividendes, réserves, boni de liquidation, proportionnels aux apports.</li><li><b>Céder ses titres</b> : parts de SARL soumises à agrément à la double majorité (associés et parts), sauf entre associés, ascendants, descendants et conjoints ; actions librement cessibles sauf clause d'agrément, de préemption ou d'inaliénabilité.</li></ul>\n<h5>Les limites</h5>\n<p><b>Abus de majorité</b> : décision contraire à l'intérêt social, prise dans l'unique dessein de favoriser les majoritaires (ex. : mise en réserve systématique des bénéfices) → annulation + dommages-intérêts. <b>Abus de minorité</b> : blocage d'une décision utile, dans le seul but de nuire aux majoritaires → dommages-intérêts ou désignation d'un mandataire.</p>\n"
+  },
+  {
+   "titre": "Ch. 4 : la disparition de la société",
+   "html": "\n<ul><li><b>Causes volontaires</b> prévues dès le départ : arrivée du terme (99 ans max), réalisation de l'objet social, clause des statuts. Décidées en cours de vie : décision de dissoudre (AGE), fusion, réunion de toutes les parts dans une seule main (tout intéressé peut demander la dissolution sous 1 an).</li><li><b>Causes accidentelles</b> : nullité du contrat de société, liquidation judiciaire, dissolution judiciaire pour justes motifs (inexécution de ses obligations par un associé, mésentente), demandée par un associé ayant un intérêt légitime.</li></ul>\n<p><b>Liquidation</b> : dissolution décidée par les associés (AGE) ou par le juge ; nomination d'un liquidateur ; arrêt de l'activité (licenciements, résiliation des contrats) ; vente de l'actif et paiement des créanciers ; partage de l'éventuel boni ; radiation du RCS.</p>\n"
+  }
+ ],
+ "quiz": [
+  {
+   "titre": "Le QCM de l'autre classe",
+   "questions": [
+    {
+     "q": "Où les apports en industrie sont-ils interdits ?",
+     "options": [
+      "SARL",
+      "SAS",
+      "SA",
+      "EURL"
+     ],
+     "bonne": 2,
+     "explication": "Ils sont interdits en SA et SE, autorisés ailleurs."
+    },
+    {
+     "q": "Qu'est-ce qu'une société créée de fait ?",
+     "options": [
+      "Une société radiée",
+      "Des personnes agissant en associés sans en avoir conscience",
+      "Une société volontairement non immatriculée",
+      "Une société en formation"
+     ],
+     "bonne": 1,
+     "explication": "La société volontairement non immatriculée, c'est la société en participation."
+    },
+    {
+     "q": "Qui peut exercer la gérance d'une SARL ?",
+     "options": [
+      "Une personne morale",
+      "Uniquement un associé",
+      "Une ou plusieurs personnes physiques",
+      "Le commissaire aux comptes"
+     ],
+     "bonne": 2,
+     "explication": "Toujours une personne physique, associée ou non."
+    },
+    {
+     "q": "L'intérêt social, c'est l'intérêt…",
+     "options": [
+      "Du dirigeant",
+      "Des associés",
+      "De la société en tant que personne morale",
+      "Des salariés"
+     ],
+     "bonne": 2,
+     "explication": "L'intérêt propre de la société."
+    },
+    {
+     "q": "Une décision collective extraordinaire…",
+     "options": [
+      "Modifie les statuts",
+      "Approuve les comptes",
+      "Nomme le gérant",
+      "Distribue les dividendes"
+     ],
+     "bonne": 0,
+     "explication": "C'est le domaine de l'AGE."
+    },
+    {
+     "q": "Libération du capital d'une SARL à la constitution",
+     "options": [
+      "1/2 du capital",
+      "1/4 du capital",
+      "1/5 des apports en numéraire",
+      "La totalité"
+     ],
+     "bonne": 2,
+     "explication": "Le reste dans les 5 ans."
+    },
+    {
+     "q": "Les actes accomplis avant la signature des statuts…",
+     "options": [
+      "Sont repris automatiquement",
+      "Sont repris s'ils sont annexés aux statuts",
+      "Restent toujours à la charge de celui qui a signé",
+      "Sont nuls"
+     ],
+     "bonne": 1,
+     "explication": "Après les statuts : mandat spécial ; après l'immatriculation : vote des associés."
+    },
+    {
+     "q": "Un tiers qui invoque une société créée de fait doit prouver…",
+     "options": [
+      "Tous les éléments du contrat",
+      "Un comportement apparent d'associés",
+      "Une immatriculation",
+      "Un écrit"
+     ],
+     "bonne": 1,
+     "explication": "L'apparence suffit pour un tiers."
+    },
+    {
+     "q": "Qu'est-ce qui peut causer la dissolution d'une SARL ?",
+     "options": [
+      "La fin du mandat du gérant",
+      "Un chiffre d'affaires faible",
+      "Une mésentente qui paralyse la société",
+      "Un nouvel associé"
+     ],
+     "bonne": 2,
+     "explication": "Dissolution judiciaire pour justes motifs (ou décision en AGE)."
+    },
+    {
+     "q": "Un dirigeant de SARL qui utilise la carte de la société pour ses vacances commet…",
+     "options": [
+      "Un abus de majorité",
+      "Un abus de biens sociaux",
+      "Un abus de minorité",
+      "Rien si c'est remboursé un jour"
+     ],
+     "bonne": 1,
+     "explication": "Sanction : 5 ans + 375 000 €."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "q": "Libération du numéraire en SARL",
+   "r": "1/5, le reste sous 5 ans"
+  },
+  {
+   "q": "Libération du numéraire en SA et SAS",
+   "r": "1/2"
+  },
+  {
+   "q": "Capital minimum d'une SA",
+   "r": "37 000 €"
+  },
+  {
+   "q": "Dispense de commissaire aux apports",
+   "r": "Unanimité + bien ≤ 30 000 € + total ≤ 1/2 du capital"
+  },
+  {
+   "q": "Apport en industrie interdit dans…",
+   "r": "SA et SE"
+  },
+  {
+   "q": "Valeur d'une part d'industrie sans évaluation",
+   "r": "Celle de l'associé qui a le moins apporté"
+  },
+  {
+   "q": "Gérant de SARL",
+   "r": "Toujours une personne physique"
+  },
+  {
+   "q": "Révocation d'un administrateur de SA",
+   "r": "Ad nutum"
+  },
+  {
+   "q": "Révocation d'un gérant de SARL",
+   "r": "Pour juste motif, en AGO"
+  },
+  {
+   "q": "Abus de biens sociaux",
+   "r": "5 ans + 375 000 €"
+  },
+  {
+   "q": "Prescription de l'action en responsabilité civile",
+   "r": "3 ans"
+  },
+  {
+   "q": "Délai de convocation d'une AG",
+   "r": "15 jours (6 pour la 2e)"
+  },
+  {
+   "q": "AGE de SARL d'avant le 04/08/2005",
+   "r": "3/4 des parts"
+  },
+  {
+   "q": "AGE de SARL d'après le 04/08/2005",
+   "r": "2/3 des parts"
+  },
+  {
+   "q": "Acte signé avant les statuts",
+   "r": "Repris s'il est annexé aux statuts"
+  },
+  {
+   "q": "Modifier les statuts",
+   "r": "AGE"
+  }
+ ],
+ "redaction": [
+  {
+   "titre": "Pouss Pouss (SARL) · Chen peut-il être gérant et salarié ?",
+   "enonce": "Il veut devenir directeur technique du service de réparation.",
+   "corrigeHtml": "<p class='ans'>Oui.</p><p>Le cumul est possible avec <b>3 conditions</b> : des fonctions techniques distinctes, une rémunération distincte et un lien de subordination. La réparation est bien distincte de la gestion. Chen a <b>30 %</b> des parts, il est donc <b>minoritaire</b> et peut être subordonné. Il faut seulement lui prévoir un salaire propre à ce poste.</p>"
+  },
+  {
+   "titre": "Pouss Pouss · Ses 4 actes sont-ils valables ?",
+   "enonce": "Embauche d'une vendeuse, publicité à 12 000 €, voyage aux Pays-Bas, contrat motos Auto'Boucle.",
+   "corrigeHtml": "<table class='stack'><thead><tr><th>Acte</th><th>Contrat</th><th>Société engagée ?</th><th>Responsabilité de Chen</th></tr></thead><tbody><tr><td>Vendeuse</td><td>Valable</td><td>Oui</td><td>Aucune : gestion courante</td></tr><tr><td>Pub à 12 000 € (statuts : autorisation au-delà de 11 000 €)</td><td>Valable</td><td>Oui : une limite des statuts est inopposable aux tiers</td><td>Civile, pour violation des statuts</td></tr><tr><td>Voyage personnel</td><td>Annulable</td><td>—</td><td><b>Abus de biens sociaux</b> (5 ans + 375 000 €), plus civile</td></tr><tr><td>Motos (objet social = vélos)</td><td>Valable</td><td>Oui, si le tiers est de bonne foi</td><td>Civile</td></tr></tbody></table>"
+  },
+  {
+   "titre": "Pouss Pouss · Quel rôle joue Vespo ?",
+   "enonce": "Il dirige la société et signe les contrats importants pendant l'absence de Chen.",
+   "corrigeHtml": "<p class='ans'>C'est un dirigeant de fait.</p><p>Il dirige sans avoir été nommé gérant. Il encourt donc <b>la même responsabilité</b> qu'un gérant de droit : civile, pénale et fiscale.</p>"
+  },
+  {
+   "titre": "Pouss Pouss · Comment évincer Chen ?",
+   "enonce": "Vespo veut le voir quitter la société comme gérant, directeur technique et associé.",
+   "corrigeHtml": "<ul><li><b>Comme gérant</b> : révocation pour <b>juste motif</b> en AGO, à plus de 50 % des parts. Vespo n'a que 45 % : il a besoin de Muda (25 %), ce qui fait 70 %. Les justes motifs sont là (abus de biens sociaux, dépassements, absences). <b>Bonnes chances.</b></li><li><b>Comme salarié</b> : la révocation ne touche pas le contrat de travail. Il faut un licenciement séparé, avec une cause réelle et sérieuse.</li><li><b>Comme associé</b> : impossible de le forcer. Il ne part que s'il vend ses parts.</li></ul>"
+  },
+  {
+   "titre": "Trottinette (SARL de 2004, 5 associés à 20 %) · Raphaël peut-il signer seul le bail ?",
+   "enonce": "Yannick, co-gérant, est contre.",
+   "corrigeHtml": "<p class='ans'>Oui.</p><p>Chaque gérant a <b>tous les pouvoirs</b>. Yannick peut s'opposer, mais <b>avant</b> la signature et en prévenant le bailleur. Si le bail nuit à la société, c'est Raphaël, auteur de la faute de gestion, qui est responsable, pas Yannick.</p>"
+  },
+  {
+   "titre": "Trottinette · Raphaël a-t-il commis une infraction ?",
+   "enonce": "Il a payé 35 000 € d'achats personnels et 10 000 € de frais familiaux avec le chéquier de la société, et s'est accordé une prime.",
+   "corrigeHtml": "<p class='ans'>Oui : abus de biens sociaux.</p><p>Les 4 conditions sont réunies : mauvaise foi, biens de la société, acte contraire à l'intérêt social, fins personnelles. Sanction : 5 ans + 375 000 €. Sa rémunération n'est pas à lui de la fixer : elle relève des <b>statuts ou de l'AGO</b>.</p>"
+  },
+  {
+   "titre": "Trottinette · Consultation écrite ? Entrée de Marianne ?",
+   "enonce": "Yannick veut approuver les comptes par écrit et faire entrer sa belle-sœur au capital.",
+   "corrigeHtml": "<ul><li><b>Consultation écrite</b> : possible <b>si les statuts le prévoient</b>.</li><li><b>Marianne</b> : l'augmentation de capital relève de l'AGE, à <b>3/4 des parts</b> (SARL d'avant 2005). Une belle-sœur n'est ni ascendante, ni descendante, ni conjointe : il faut aussi l'<b>agrément</b>. Raphaël n'a que 20 %, moins que les 25 % nécessaires pour bloquer : <b>il ne peut pas l'empêcher seul</b>. S'il bloquait sans motif, ce serait un abus de minorité.</li></ul>"
+  },
+  {
+   "titre": "Trottinette · Raphaël peut-il dissoudre la société ?",
+   "enonce": "Il menace de la liquider.",
+   "corrigeHtml": "<p class='ans'>Pas seul.</p><p>La dissolution volontaire se vote en AGE (3/4), et il n'a que 20 %. Il peut demander au <b>juge</b> une dissolution pour <b>justes motifs</b> (mésentente qui paralyse la société), mais c'est le juge qui décide. Succès incertain, car il a lui-même causé une partie des problèmes.</p>"
+  },
+  {
+   "titre": "Mélanie · La SARL est-elle engagée par le bail ?",
+   "enonce": "Bail signé par Dimitri le 20 septembre, statuts signés le 4 octobre sans le bail en annexe, immatriculation le 10 octobre.",
+   "corrigeHtml": "<p class='ans'>Non, pas pour l'instant.</p><p>Un acte signé <b>avant les statuts</b> doit figurer dans la <b>liste annexée aux statuts</b>. Ce n'est pas le cas : Dimitri reste <b>personnellement tenu</b>. Seule solution : depuis l'immatriculation, un <b>vote des associés</b> pour reprendre le bail.</p>"
+  },
+  {
+   "titre": "Apports A, B, C, D · Types, capital et pourcentages",
+   "enonce": "A : 20 000 € en argent ; B : une clientèle à 10 000 € ; C : l'usage d'un immeuble pendant 10 ans, 15 000 € ; D : ses compétences.",
+   "corrigeHtml": "<ul><li>A : <b>numéraire</b>. B : <b>nature en pleine propriété</b>. C : <b>nature en jouissance</b>. D : <b>industrie</b>.</li><li><b>Capital = 45 000 €</b> (l'industrie n'y entre pas).</li><li>D vaut l'apport le plus petit (10 000 €), d'où une base de 55 000 : <b>A 36,4 %, B 18,2 %, C 27,3 %, D 18,2 %</b> des votes et des bénéfices.</li><li>Forme : <b>SARL</b> ou SAS (pas de SA à cause de l'apport en industrie).</li><li>Les apports en nature (25 000 €) dépassent la moitié du capital (22 500 €) : <b>commissaire aux apports obligatoire</b>.</li><li>Créanciers : ils ne peuvent saisir que le patrimoine de la société ; les associés ne paient qu'à hauteur de leurs apports.</li></ul>"
+  },
+  {
+   "titre": "Renov'Tout (SA) · Les 3 questions",
+   "enonce": "Juste Net achète des actions pour avoir un siège ; Propret veut devenir salarié ; Brosse est révoqué brutalement.",
+   "corrigeHtml": "<ul><li><b>Juste Net</b> devient actionnaire (vote, dividendes, information) et doit libérer au moins la moitié tout de suite, le reste sous 5 ans. La promesse de siège ne vaut rien : <b>seule l'AGO</b> nomme les administrateurs.</li><li><b>Propret</b> : un administrateur ne peut devenir salarié que <b>dans une PME</b>, avec un vrai travail distinct.</li><li><b>Brosse</b> : la révocation <b>ad nutum</b> est valable, mais elle a été <b>brutale et vexatoire</b> (le lendemain de l'altercation, devant tout le monde). Il peut obtenir des <b>dommages-intérêts</b>, pas sa réintégration.</li></ul>"
+  },
+  {
+   "titre": "Lhermitte (SA) · L'AG est-elle régulière ? Que peut faire Lupo ?",
+   "enonce": "Convocation orale lors d'un dîner, ordre du jour discuté à table, bénéfices mis en réserve tous les ans.",
+   "corrigeHtml": "<ul><li><b>Convocation irrégulière</b> : elle doit être écrite, 15 jours avant, avec l'ordre du jour, et adressée à tous. La sanction est la nullité, <b>sauf si tous ont participé</b> : c'est le cas ici (Bernard a voté par correspondance), donc l'AG est probablement sauvée.</li><li><b>Lupo</b> invoque l'<b>abus de majorité</b> : la société est prospère, aucun investissement n'est prévu, la mise en réserve est contraire à l'intérêt social et favorise les majoritaires. Il demande l'<b>annulation</b> + des dommages-intérêts.</li></ul>"
+  }
+ ],
+ "enrichi": null
+}
