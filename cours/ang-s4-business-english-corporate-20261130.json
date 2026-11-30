@@ -1,0 +1,150 @@
+{
+  "id": "ang-s4-business-english-corporate-20261130",
+  "matiere": "ang-s4",
+  "titre": "Business English : corporate and financial communication",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "Présenter des résultats, décrire des tendances, conduire et suivre une réunion, rédiger un reporting et un e-mail financier en anglais.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. Corporate vocabulary: company and results",
+      "contenu": "### The company\n| English | Français |\n|---|---|\n| **headquarters (HQ)** | siège social |\n| **subsidiary** | filiale |\n| **parent company** | société mère |\n| **shareholder** | actionnaire |\n| **board of directors** | conseil d'administration |\n| **CEO** (Chief Executive Officer) | directeur général |\n| **CFO** (Chief Financial Officer) | directeur financier |\n| **workforce / staff** | effectif |\n\n### Financial results\n| English | Français |\n|---|---|\n| **turnover** (UK) / **revenue, sales** (US) | chiffre d'affaires |\n| **gross profit / gross margin** | marge brute |\n| **operating profit** (EBIT) | résultat d'exploitation |\n| **profit before tax** | résultat avant impôt |\n| **net profit / net income** | résultat net |\n| **earnings per share (EPS)** | bénéfice par action |\n| **dividend** | dividende |\n| **cash flow** | flux de trésorerie |\n| **overheads** | frais généraux |\n| **debt / gearing** | dette / endettement |\n| **fiscal (financial) year** | exercice |\n| **forecast / budget / target** | prévision / budget / objectif |\n| **variance** | écart |\n\n### Pièges\n- **turnover** = chiffre d'affaires, mais **staff turnover** = rotation du personnel.\n- **a loss** = une perte ; **to make a profit** = réaliser un bénéfice.\n- **billion** = 1 000 000 000 (milliard), **million** = 1 000 000, **trillion** = 10¹²."
+    },
+    {
+      "titre": "2. Describing figures and trends",
+      "contenu": "### Verbes de variation\n| Hausse | Baisse | Stabilité |\n|---|---|---|\n| to **rise, increase, grow** | to **fall, decrease, decline, drop** | to **remain stable, stay flat** |\n| to **soar, jump, surge** (forte) | to **plummet, slump, collapse** (forte) | to **level off, plateau** |\n| to **edge up** (légère) | to **dip, edge down** (légère) | to **peak** (sommet), to **bottom out** |\n\n### Prépositions (le grand piège)\n- **by** + écart : sales rose **by 5 %** (augmenté de 5 %).\n- **to** + niveau atteint : sales rose **to €12 million** (pour atteindre).\n- **from … to …** : from €10 million to €12 million.\n- **at** + niveau stable : profit remained **at** €3 million.\n- **of** avec le nom : **an increase of** 5 % ; **a fall of** 2 %.\n\n### Adjectifs et adverbes\n- sharp / dramatic / significant → **sharply, dramatically, significantly**\n- steady / gradual → **steadily, gradually**\n- slight / modest → **slightly, modestly**\n\n### Comparer\n- **year-on-year (YoY)** : par rapport à l'an dernier ; **quarter-on-quarter (QoQ)**.\n- **compared with / versus last year**, **in line with forecasts**, **below / above expectations**.\n- **H1 / H2** : premier / second semestre ; **Q1 à Q4** : trimestres.\n\n### Exemple\n*Turnover rose steadily by 8 % to €45 million in 2026, while net profit fell slightly from €4.2 million to €4.0 million.*"
+    },
+    {
+      "titre": "3. Presenting financial results",
+      "contenu": "### Structure d'une présentation\n1. **Opening** : Good morning everyone. Thank you for joining us.\n2. **Purpose** : *Today I would like to present our results for the first half.*\n3. **Outline** : *I'll start with…, then I'll move on to…, and finally…*\n4. **Key figures** : *As you can see on this slide…*\n5. **Analysis** : causes and consequences.\n6. **Outlook** : *We expect… / We are forecasting…*\n7. **Conclusion** : *To sum up…* ; **Questions**: *I'd be happy to take any questions.*\n\n### Décrire un graphique\n- **bar chart** (histogramme), **pie chart** (camembert), **line graph** (courbe), **table**.\n- *The graph shows… / This slide illustrates… / If you look at the figures for…*\n- *Turning to… / Moving on to… / Let's now look at…*\n\n### Expliquer les causes\n- **due to, owing to, because of** + nom ; **as a result of**.\n- **thanks to** (cause positive).\n- **This was driven by… / This can be explained by…**\n- **As a consequence, … / Therefore, …**\n\n### Exprimer la prudence et l'objectif\n- *We expect revenue to reach… / We are on track to… / We aim to…*\n- *Subject to market conditions…*\n\n### Conseils\nUne idée par diapositive, chiffres arrondis à l'oral (*around, approximately, just under, over*), ton neutre et factuel."
+    },
+    {
+      "titre": "4. Meetings: chairing, participating, minutes",
+      "contenu": "### Vocabulaire\n| English | Français |\n|---|---|\n| **agenda** | ordre du jour |\n| **chair(person)** | président de séance |\n| **minutes** | compte rendu |\n| **action points** | actions à mener |\n| **deadline** | date limite |\n| **AOB** (any other business) | questions diverses |\n| **to adjourn** | ajourner |\n| **quorum** | quorum |\n\n### Ouvrir et conduire\n- *Let's get started. The purpose of this meeting is to… *\n- *Shall we move on to the next item?*\n- *Could we stick to the agenda?*\n- *Let's come back to that later.*\n\n### Donner son avis, accepter, refuser\n- **Opinion** : *In my opinion… / I believe… / It seems to me that…*\n- **Accord** : *I totally agree. / That's a good point.*\n- **Désaccord poli** : *I see your point, but… / I'm afraid I disagree. / I'm not sure that's realistic.*\n- **Interrompre poliment** : *Sorry to interrupt, but… / May I add something?*\n- **Clarifier** : *Could you clarify…? / What do you mean by…?*\n\n### Conclure\n*To sum up, we have agreed that… / Let me summarise the action points. / Who will take care of…? / The next meeting will be held on…*\n\n### Minutes (compte rendu)\n- Au **passé** ou au **présent de narration**, style impersonnel : *It was agreed that… ; Ms Martin will send… by Friday.*\n- Contenu : date, lieu, participants (present / apologies for absence), points traités, décisions, actions (qui, quoi, quand)."
+    },
+    {
+      "titre": "5. Reporting and financial emails",
+      "contenu": "### Le rapport (report)\nStructure : **Title / Introduction (purpose) / Findings / Analysis / Conclusion / Recommendations**. Style formel, phrases courtes, titres, chiffres précis, ton impersonnel.\n\n### Connecteurs utiles\n- Addition : **moreover, in addition, furthermore**.\n- Opposition : **however, although, whereas, nevertheless**.\n- Cause : **because of, due to, as**.\n- Conséquence : **therefore, as a result, consequently**.\n- Conclusion : **in conclusion, overall, to sum up**.\n\n### L'e-mail professionnel\n| Élément | Formule |\n|---|---|\n| Salutation | **Dear Mr Smith,** / **Dear Sir or Madam,** (inconnu) |\n| Objet | **Subject: Q3 results – request for approval** |\n| Introduction | *I am writing to… / Further to our call… / Thank you for your email of…* |\n| Pièce jointe | *Please find attached… / I attach…* |\n| Demande | *Could you please send…? / I would be grateful if you could…* |\n| Réponse attendue | *I look forward to hearing from you.* |\n| Clôture | **Yours sincerely** (nom connu) / **Yours faithfully** (Dear Sir or Madam) ; **Kind regards**, **Best regards** (courant) |\n\n### Registre\n- Formel : *I would like to inform you that…* ; éviter contractions et argot.\n- Un e-mail = un objectif ; dernière phrase = **action attendue**.\n\n### Reporting interne\n**KPI** (key performance indicator), **dashboard** (tableau de bord), **year-to-date (YTD)** (cumul depuis le début de l'année), **actual vs. budget**, **variance analysis**."
+    },
+    {
+      "titre": "6. Faux amis, grammaire utile et méthode d'examen",
+      "contenu": "### Faux amis fréquents\n| Mot anglais | Vrai sens | À ne pas confondre avec |\n|---|---|---|\n| **actually** | en fait | actuellement = *currently* |\n| **eventually** | finalement | éventuellement = *possibly* |\n| **to attend** | assister à | attendre = *to wait for* |\n| **sensible** | raisonnable | sensible = *sensitive* |\n| **assistance** | aide | assister = *to attend* |\n| **to cancel** | annuler | |\n| **figures** | chiffres | figures = *shapes* possible |\n| **a library** | une bibliothèque | librairie = *bookshop* |\n| **to resume** | reprendre | résumer = *to summarise* |\n\n### Grammaire utile\n- **Present perfect** pour un lien avec le présent : *Sales have increased since January.* **Prétérit** pour un fait daté : *Sales increased in 2025.*\n- **Futur** : *will* (décision, prévision), *is going to* (intention), **present continuous** (projet arrangé).\n- **Conditionnel** : *If we cut costs, we will improve margins* (type 1) ; *If we cut costs, we would improve margins* (type 2).\n- **Passif** : *The results were announced yesterday.*\n- **Dénombrables / indénombrables** : *information, advice, equipment* n'ont pas de pluriel ; *fewer* (dénombrable) / *less* (indénombrable).\n\n### Nombres et chiffres à l'oral\n- 2 500 000 : *two and a half million* ; 3,5 % : *three point five per cent* ; 0,2 : *nought point two*.\n- En anglais, **virgule** des milliers et **point** décimal : 1,250.50.\n- Années : 2026 = *twenty twenty-six*.\n\n### Méthode d'examen\n1. Identifier la tâche (résumer, rédiger un e-mail, présenter).\n2. Respecter le **registre** et la **forme**.\n3. Citer les **chiffres** exacts du document.\n4. Relire : **prépositions des tendances**, accords, orthographe."
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Repérer la **tâche** et le registre", "Citer les **chiffres** du document", "Soigner les **prépositions** (by / to)", "Relire orthographe et accords"]},
+    {"titre": "Results vocabulary", "couleur": "b", "points": ["**turnover** / revenue = CA", "**net profit** = résultat net", "**gross margin** = marge brute", "**overheads** = frais généraux", "**EPS** = bénéfice par action"]},
+    {"titre": "Hausse et baisse", "couleur": "g", "points": ["**rise, grow, increase**", "**fall, drop, decline**", "**soar** / **plummet** (forte)", "**edge up / dip** (légère)", "**level off** = se stabiliser"]},
+    {"titre": "Prépositions", "couleur": "o", "points": ["**by** = écart (by 5 %)", "**to** = niveau atteint", "**from … to …**", "**at** = niveau stable", "**an increase of** 5 %"]},
+    {"titre": "Comparaisons", "couleur": "v", "points": ["**YoY** = sur un an", "**QoQ** = sur un trimestre", "**YTD** = depuis janvier", "**H1 / H2** = semestres", "**actual vs. budget**"]},
+    {"titre": "Présentation", "couleur": "r", "points": ["Opening → purpose → outline", "*As you can see on this slide…*", "Cause : **due to / thanks to**", "Outlook : **we expect…**", "Fin : **to sum up** + questions"]},
+    {"titre": "Réunion : vocabulaire", "couleur": "b", "points": ["**agenda** = ordre du jour", "**minutes** = compte rendu", "**action points**", "**AOB** = questions diverses", "**to adjourn** = ajourner"]},
+    {"titre": "Réunion : formules", "couleur": "g", "points": ["Accord : *I totally agree*", "Désaccord : *I see your point, but…*", "Interrompre : *May I add…?*", "Clore : *Let me summarise*"]},
+    {"titre": "E-mail formel", "couleur": "o", "points": ["**Dear Mr Smith** → **Yours sincerely**", "**Dear Sir or Madam** → **Yours faithfully**", "*I am writing to…*", "*Please find attached…*", "*I look forward to hearing from you*"]},
+    {"titre": "Rapport", "couleur": "v", "points": ["Intro, findings, conclusion, recommandations", "Style **impersonnel**", "Connecteurs : **however, therefore**", "Chiffres précis"]},
+    {"titre": "Faux amis", "couleur": "r", "points": ["**actually** = en fait", "**eventually** = finalement", "**to attend** = assister à", "**sensible** = raisonnable", "**to resume** = reprendre"]},
+    {"titre": "Grammaire", "couleur": "k", "points": ["**Present perfect** + since / for", "**Prétérit** + date précise", "*fewer* + dénombrable, *less* + indénombrable", "*information* : jamais de **s**"]}
+  ],
+  "quiz": [
+    {
+      "titre": "Les essentiels",
+      "questions": [
+        {"q": "Que signifie « turnover » en anglais britannique des affaires ?", "options": ["Bénéfice net", "Chiffre d'affaires", "Dette", "Dividende"], "bonne": 1, "explication": "Turnover (UK) = revenue / sales (US) = chiffre d'affaires."},
+        {"q": "Comment dit-on « résultat net » ?", "options": ["Gross profit", "Operating profit", "Net profit", "Overheads"], "bonne": 2, "explication": "Net profit (ou net income) = résultat net ; gross profit = marge brute."},
+        {"q": "« Subsidiary » désigne :", "options": ["Une filiale", "Un actionnaire", "Un siège social", "Un fournisseur"], "bonne": 0, "explication": "Subsidiary = filiale ; parent company = société mère."},
+        {"q": "Quelle phrase est correcte ?", "options": ["Sales rose of 5 %.", "Sales rose by 5 %.", "Sales rose to 5 %.", "Sales rose at 5 %."], "bonne": 1, "explication": "By + écart (augmenté de 5 %). To sert à indiquer le niveau atteint."},
+        {"q": "Que signifie « to plummet » ?", "options": ["Augmenter légèrement", "Se stabiliser", "Chuter fortement", "Atteindre un sommet"], "bonne": 2, "explication": "To plummet, to slump = chuter brutalement."},
+        {"q": "« The minutes » d'une réunion, c'est :", "options": ["La durée", "Le compte rendu", "L'ordre du jour", "Les participants"], "bonne": 1, "explication": "Minutes = compte rendu ; agenda = ordre du jour."},
+        {"q": "Quelle formule de politesse pour un e-mail commençant par « Dear Sir or Madam » ?", "options": ["Yours sincerely", "Yours faithfully", "Cheers", "See you"], "bonne": 1, "explication": "Dear Sir or Madam → Yours faithfully ; Dear Mr Smith → Yours sincerely."},
+        {"q": "« AOB » à la fin d'un ordre du jour signifie :", "options": ["Any other business", "Annual operating budget", "Approval of balance", "Audit of branches"], "bonne": 0, "explication": "AOB = any other business = questions diverses."},
+        {"q": "Que signifie « YoY » ?", "options": ["Yield of year", "Year-on-year", "Year over yield", "Yes or yes"], "bonne": 1, "explication": "Year-on-year = par rapport à la même période de l'année précédente."},
+        {"q": "Comment traduit-on « faux ami » : « actually » ?", "options": ["Actuellement", "En fait", "Finalement", "Éventuellement"], "bonne": 1, "explication": "Actually = en fait ; actuellement = currently ; éventuellement = possibly."}
+      ]
+    },
+    {
+      "titre": "Chiffres, délais et pièges",
+      "questions": [
+        {"q": "Choisissez la bonne préposition : « Profit rose ___ €0.5 million, to reach €2.5 million. »", "options": ["by", "of", "at", "for"], "bonne": 0, "explication": "By + écart (0,5 M€) ; to + niveau atteint (2,5 M€)."},
+        {"q": "« Sales fell ___ €10 million ___ €8 million. » Les prépositions correctes :", "options": ["by … to", "from … to", "to … from", "at … by"], "bonne": 1, "explication": "From (point de départ) … to (point d'arrivée)."},
+        {"q": "1 billion en anglais américain et britannique moderne vaut :", "options": ["1 million", "1 000 milliards", "1 milliard", "100 millions"], "bonne": 2, "explication": "Billion = 10⁹ = un milliard."},
+        {"q": "« The company made a loss » signifie :", "options": ["Elle a réalisé un bénéfice", "Elle a réalisé une perte", "Elle a perdu un client", "Elle a changé de siège"], "bonne": 1, "explication": "A loss = une perte."},
+        {"q": "Which sentence uses the present perfect correctly?", "options": ["Sales increased since January.", "Sales have increased since January.", "Sales are increasing since January.", "Sales has increased since January."], "bonne": 1, "explication": "Since + point de départ dans le passé : present perfect (have increased)."},
+        {"q": "« Staff turnover » désigne :", "options": ["Le chiffre d'affaires du personnel", "La rotation du personnel", "Le salaire moyen", "L'effectif total"], "bonne": 1, "explication": "Staff turnover = rotation du personnel, à ne pas confondre avec turnover (CA)."},
+        {"q": "« To level off » signifie :", "options": ["Chuter", "Se stabiliser", "Monter en flèche", "Doubler"], "bonne": 1, "explication": "To level off / to plateau = se stabiliser après une évolution."},
+        {"q": "3,5 % se lit :", "options": ["three comma five per cent", "three point five per cent", "three five per cent", "thirty-five per cent"], "bonne": 1, "explication": "Le séparateur décimal anglais est le point : three point five per cent."},
+        {"q": "Quelle phrase est correcte ?", "options": ["We need less employees.", "We need fewer employees.", "We need few employee.", "We need lesser employees."], "bonne": 1, "explication": "Fewer + nom dénombrable ; less + nom indénombrable."},
+        {"q": "« H1 » dans un rapport financier désigne :", "options": ["Le premier trimestre", "Le premier semestre", "La première heure", "Le premier harmonisé"], "bonne": 1, "explication": "H1 = first half (semestre) ; Q1 = premier trimestre."}
+      ]
+    },
+    {
+      "titre": "Mises en situation",
+      "questions": [
+        {"q": "Vous ouvrez une présentation des résultats. Quelle phrase convient ?", "options": ["Hey guys, let's talk money.", "Today I would like to present our results for the first half.", "Results are bad, sorry.", "I don't have anything prepared."], "bonne": 1, "explication": "Une présentation formelle annonce clairement son objet : « Today I would like to present… »."},
+        {"q": "Un collègue interrompt trop tôt. Quelle réponse est la plus polie ?", "options": ["Shut up.", "Please let me finish, and I will take questions at the end.", "No.", "That's stupid."], "bonne": 1, "explication": "Ton ferme mais poli : « Please let me finish… »."},
+        {"q": "Vous n'êtes pas d'accord avec une proposition. Quelle formule est adaptée ?", "options": ["You are wrong.", "I see your point, but I'm afraid I disagree.", "That's nonsense.", "No way."], "bonne": 1, "explication": "On reconnaît l'avis de l'autre avant d'exprimer son désaccord."},
+        {"q": "La diapositive montre une baisse nette du CA de 30 % en un trimestre. Quelle formule décrit le mieux ?", "options": ["Sales edged down slightly.", "Sales plummeted by 30 % in the quarter.", "Sales levelled off.", "Sales soared."], "bonne": 1, "explication": "Plummet = chute forte ; by 30 % indique l'écart."},
+        {"q": "Le budget prévoyait un CA de 12 M€ ; le réel est de 11 M€. Quelle phrase est exacte ?", "options": ["Actual sales were above budget.", "Actual sales were below budget by €1 million.", "Actual sales equalled budget.", "Actual sales were 1 million higher."], "bonne": 1, "explication": "Below budget by €1 million : sous le budget d'un million d'euros."},
+        {"q": "Vous terminez le compte rendu d'une réunion. Quelle phrase d'action point est correcte ?", "options": ["Mr Brown will send the revised budget by Friday.", "Mr Brown sent the revised budget by the Friday yesterday.", "Mr Brown send budget.", "Mr Brown has to sends the budget."], "bonne": 0, "explication": "Futur « will » + date limite « by Friday » : qui, quoi, quand."},
+        {"q": "Dans un e-mail au directeur financier, vous joignez le fichier. Quelle phrase ?", "options": ["Please find attached the Q3 report.", "I join the Q3 report to you.", "Here is attached to you.", "Look the file."], "bonne": 0, "explication": "« Please find attached… » est la formule professionnelle standard."},
+        {"q": "« The company is on track to reach its target » signifie :", "options": ["L'entreprise a raté son objectif", "L'entreprise est en bonne voie d'atteindre son objectif", "L'entreprise a changé de voie ferrée", "L'entreprise abandonne son objectif"], "bonne": 1, "explication": "On track = en bonne voie, conforme au plan."},
+        {"q": "Choisissez la phrase correcte :", "options": ["The informations are in the report.", "The information is in the report.", "The informations is in the report.", "An information are available."], "bonne": 1, "explication": "Information est indénombrable : singulier, pas de s."},
+        {"q": "Dans un rapport, vous devez expliquer une hausse des coûts due au prix de l'énergie. Quelle phrase ?", "options": ["Costs rose due to higher energy prices.", "Costs rose thanks higher energy prices.", "Costs rose because energy prices.", "Costs rose despite of energy."], "bonne": 0, "explication": "Due to + groupe nominal. Thanks to se réserve aux causes positives ; because of + nom."}
+      ]
+    }
+  ],
+  "cartes": [
+    {"q": "Chiffre d'affaires", "r": "Turnover (UK) / revenue, sales (US)."},
+    {"q": "Résultat net", "r": "Net profit / net income."},
+    {"q": "Marge brute", "r": "Gross profit / gross margin."},
+    {"q": "Frais généraux", "r": "Overheads."},
+    {"q": "Filiale / société mère", "r": "Subsidiary / parent company."},
+    {"q": "Rotation du personnel", "r": "Staff turnover."},
+    {"q": "Augmenter de 5 %", "r": "To rise by 5 %."},
+    {"q": "Passer de 10 à 12", "r": "To rise from 10 to 12."},
+    {"q": "Chuter fortement", "r": "To plummet / slump."},
+    {"q": "Se stabiliser", "r": "To level off / plateau."},
+    {"q": "Par rapport à l'an dernier", "r": "Year-on-year (YoY)."},
+    {"q": "Cumul depuis le début de l'année", "r": "Year-to-date (YTD)."},
+    {"q": "Ordre du jour", "r": "Agenda."},
+    {"q": "Compte rendu de réunion", "r": "Minutes."},
+    {"q": "Questions diverses", "r": "AOB: any other business."},
+    {"q": "Ci-joint, veuillez trouver", "r": "Please find attached…"},
+    {"q": "Dear Sir or Madam se termine par", "r": "Yours faithfully."},
+    {"q": "Dear Mr Smith se termine par", "r": "Yours sincerely."},
+    {"q": "Faux ami : actually", "r": "En fait (≠ actuellement = currently)."},
+    {"q": "Faux ami : eventually", "r": "Finalement (≠ éventuellement = possibly)."}
+  ],
+  "carteMentale": {
+    "centre": "Business English corporate",
+    "branches": [
+      {"titre": "Vocabulaire financier", "items": [{"t": "Turnover = CA", "sous": ["Revenue, sales"]}, {"t": "Profit", "sous": ["Gross", "Operating", "Net"]}, "Overheads, cash flow"]},
+      {"titre": "Tendances", "items": [{"t": "Hausse", "sous": ["Rise, grow", "Soar (forte)"]}, {"t": "Baisse", "sous": ["Fall, drop", "Plummet (forte)"]}, "Level off"]},
+      {"titre": "Prépositions", "items": ["By = écart", "To = niveau atteint", "From … to …", "At = niveau stable"]},
+      {"titre": "Présentation", "items": [{"t": "Plan", "sous": ["Opening", "Outline", "Key figures"]}, "Causes : due to", "Outlook, to sum up"]},
+      {"titre": "Réunion", "items": [{"t": "Vocabulaire", "sous": ["Agenda", "Minutes", "AOB"]}, "Accord / désaccord poli", "Action points"]},
+      {"titre": "Écrits", "items": [{"t": "E-mail", "sous": ["Dear / Yours", "Please find attached"]}, "Rapport formel", "Connecteurs"]}
+    ]
+  },
+  "redaction": [
+    {
+      "titre": "Writing 1: summarise the half-year results",
+      "enonce": "You work in the finance department of **Delta Packaging**, a French SME. Here are the first-half figures (in € million):\n\n| | H1 2025 | H1 2026 |\n|---|---|---|\n| Turnover | 40.0 | 44.0 |\n| Operating profit | 4.0 | 3.8 |\n| Net profit | 2.5 | 2.5 |\n| Staff | 210 | 225 |\n\nWrite a **paragraph of 100 to 130 words** for the management report, describing the main trends and giving one reason and one forecast.",
+      "attendus": ["Turnover up by 10 % from 40 to 44", "Operating profit down 5 % from 4.0 to 3.8", "Net profit stable at 2.5", "Bonnes prépositions (by, from, to, at)", "Cause (due to) et prévision (we expect)"],
+      "corrige": "In the first half of 2026, Delta Packaging's turnover rose by 10 %, from €40 million to €44 million. However, operating profit fell slightly by 5 %, from €4.0 million to €3.8 million, mainly due to higher staff costs, as the workforce grew from 210 to 225 employees. Net profit remained stable at €2.5 million. Overall, growth in sales has not yet translated into higher profitability. We expect operating profit to recover in the second half as new recruits become fully productive, and we are aiming for a turnover of around €90 million for the full year.\n\nContrôles : 44 / 40 = + 10 % ; 3,8 / 4,0 = − 5 % ; net stable à 2,5."
+    },
+    {
+      "titre": "Writing 2: email to the CFO",
+      "enonce": "You are Alex Martin, management accountant at Delta Packaging. The CFO, Ms Claire Bennett, asked for the variance analysis. Write a **formal e-mail (about 100 words)**: subject line, attach the report, explain that costs are **€150,000 above budget** because of higher energy prices, ask for a meeting next Tuesday to discuss corrective actions.",
+      "attendus": ["Objet clair", "Dear Ms Bennett / Yours sincerely", "Please find attached", "Cause : due to higher energy prices", "Demande de rendez-vous poli"],
+      "corrige": "**Subject:** Variance analysis – costs €150,000 above budget\n\nDear Ms Bennett,\n\nFurther to your request, please find attached the variance analysis for the first half.\n\nAs you will see, total costs are €150,000 above budget, mainly due to higher energy prices. All other items are in line with forecasts.\n\nI would be grateful if we could meet next Tuesday to discuss possible corrective actions, such as renegotiating our energy contract. Please let me know whether you are available in the morning.\n\nI look forward to hearing from you.\n\nYours sincerely,\n\nAlex Martin\nManagement Accountant"
+    },
+    {
+      "titre": "Writing 3: minutes of a budget meeting",
+      "enonce": "A meeting took place on 12 November 2026 at Delta Packaging. Present: Ms Bennett (chair), Mr Dupont (sales), Ms Roy (production). Mr Lee was absent. Decisions: sales budget increased by 3 %; production to reduce waste by 5 % before 31 January; Mr Dupont to send the new price list by 20 November. Next meeting: 10 December. Write the **minutes** (about 120 words).",
+      "attendus": ["Titre, date, présents, absent (apologies)", "Décisions au passé/passif", "Actions : qui, quoi, quand", "Prochaine réunion"],
+      "corrige": "**Minutes of the budget meeting – 12 November 2026**\n\n**Present:** Ms Bennett (chair), Mr Dupont (Sales), Ms Roy (Production).\n**Apologies for absence:** Mr Lee.\n\n**1. Sales budget**\nIt was agreed that the sales budget would be increased by 3 %.\n\n**2. Production**\nMs Roy explained that waste must be reduced. It was decided that production would cut waste by 5 % before 31 January.\n\n**3. Pricing**\nMr Dupont will send the new price list by 20 November.\n\n**Action points**\n- Ms Roy: waste reduction plan – 31 January.\n- Mr Dupont: price list – 20 November.\n\n**Next meeting:** 10 December 2026.\n\nThe meeting was closed by the chair."
+    }
+  ]
+}

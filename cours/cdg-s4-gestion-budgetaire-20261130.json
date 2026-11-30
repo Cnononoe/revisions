@@ -1,0 +1,150 @@
+{
+  "id": "cdg-s4-gestion-budgetaire-20261130",
+  "matiere": "cdg-s4",
+  "titre": "La gestion budgétaire",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "Budget des ventes, de production, des approvisionnements et de trésorerie : enchaînement, formules, calculs et contrôle des écarts.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. Principes de la gestion budgétaire",
+      "contenu": "### Définitions\n- **Prévision** : estimation de ce qui devrait arriver (souvent chiffrée).\n- **Budget** : prévision **chiffrée**, en valeur, d'un **programme d'actions** décidé, rattaché à un **responsable** et à une **période**.\n- **Gestion budgétaire** : prévoir (budgets), suivre (réalisations), comparer (**écarts**) et corriger.\n\n### Le cycle\n1. **Prévoir** : traduire le plan stratégique en budgets annuels, découpés en mois.\n2. **Coordonner** : les budgets s'emboîtent (le budget des ventes commande tous les autres).\n3. **Contrôler** : comparer budget et réalisé.\n4. **Corriger** : actions correctives ou révision du budget.\n\n### Les budgets, du plan au budget général\n- Plan stratégique (long terme) → plan opérationnel (moyen terme) → **budgets** (court terme, 1 an).\n- **Budgets opérationnels** : ventes, production, approvisionnements, frais de personnel, frais généraux.\n- **Budgets financiers** : investissements, financement, **trésorerie**.\n- **Budget général** : synthèse prévisionnelle (compte de résultat prévisionnel, bilan prévisionnel, plan de trésorerie).\n\n### Le facteur limitatif\nLe budget démarre par la contrainte principale : en général le **marché** (budget des ventes), parfois la **capacité de production** ou l'approvisionnement.\n\n### Rôle des budgets\nCoordination, délégation (responsabilisation), motivation, contrôle, communication."
+    },
+    {
+      "titre": "2. Le budget des ventes",
+      "contenu": "### Point de départ\nLe budget des ventes est **le premier budget** : il fixe les quantités et les prix, donc le **chiffre d'affaires prévisionnel**.\n\n### Méthode\n1. **Analyser** l'historique des ventes (tendance, saisonnalité).\n2. **Prévoir** : ajustement linéaire, coefficients saisonniers, étude de marché, avis des commerciaux, objectifs commerciaux.\n3. **Chiffrer** : quantités × prix de vente unitaire, par produit, par mois, par zone ou par client.\n\n### Présentation\n| Produit | Quantités | Prix HT | CA HT |\n|---|---|---|---|\n| A | 1 000 | 80 € | 80 000 € |\n| B | 500 | 120 € | 60 000 € |\n| Total | | | **140 000 €** |\n\n### Coefficients saisonniers\nCoefficient d'un mois = ventes moyennes de ce mois ÷ ventes moyennes mensuelles de l'année. Ventes prévues du mois = ventes mensuelles de la tendance × coefficient.\n\n### Budget des ventes et TVA\nLe budget des ventes est en **HT**. La TVA (20 %) n'intervient qu'au **budget de trésorerie** : encaissements **TTC** = HT × 1,20.\n\n### Frais commerciaux\nCommissions, publicité, transport sur ventes : budgétés à part, souvent en pourcentage du CA."
+    },
+    {
+      "titre": "3. Le budget de production",
+      "contenu": "### Objectif\nDéterminer **combien produire** pour satisfaire les ventes et gérer les stocks de produits finis.\n\n### Formule fondamentale\n**Production = Ventes + Stock final − Stock initial**\n\nÉquation d'équilibre : Stock initial + Production = Ventes + Stock final.\n\n### Exemple\nVentes de A : 1 000 ; stock initial : 100 ; stock final souhaité : 150.\nProduction = 1 000 + 150 − 100 = **1 050 unités**.\n\n### Politique de stock\nLe stock final d'un mois est souvent un **pourcentage des ventes du mois suivant** (ex. 20 %). Le stock final d'un mois est le stock initial du suivant.\n\n### Tableau mensuel (stock final = 20 % des ventes du mois suivant)\n| | Janv. | Fév. | Mars |\n|---|---|---|---|\n| Ventes | 400 | 500 | 600 |\n| Stock final | 100 | 120 | 140 |\n| Stock initial | 80 | 100 | 120 |\n| **Production** | **420** | **520** | **620** |\n\n### Au-delà des quantités\nOn en déduit les besoins en **main-d'œuvre** (heures), en **machines** (capacité) et le **coût de production** budgété."
+    },
+    {
+      "titre": "4. Le budget des approvisionnements",
+      "contenu": "### Objectif\nPrévoir les **achats** de matières et de marchandises pour la production et les ventes, en quantités puis en valeur.\n\n### Deux étapes\n1. **Besoins** (consommations) = quantité produite × consommation unitaire.\n2. **Achats** = **Besoins + Stock final − Stock initial**.\n\nPour une entreprise commerciale : achats de marchandises = ventes (en coût d'achat) + stock final − stock initial.\n\n### Exemple\nProduction : 1 050 unités ; 2 kg de matière par unité ; prix 5 €/kg ; stock initial 200 kg ; stock final 300 kg.\n- Besoins : 1 050 × 2 = **2 100 kg**.\n- Achats : 2 100 + 300 − 200 = **2 200 kg**.\n- Valeur : 2 200 × 5 = **11 000 € HT**.\n\n### Gestion des stocks\nStock de sécurité, délai de livraison, **lot économique** (Wilson), fournisseurs : l'approvisionnement doit éviter la rupture sans immobiliser trop de trésorerie.\n\n### Attention\n- **Besoins ≠ achats** : on consomme la production, on achète en tenant compte des stocks.\n- Le coût des stocks **n'est pas un décaissement** : seul l'achat est payé (selon le délai fournisseur)."
+    },
+    {
+      "titre": "5. Le budget de trésorerie",
+      "contenu": "### Objectif\nSuivre mois par mois les **encaissements** et **décaissements** pour **détecter** les besoins de financement ou les excédents, et agir avant la rupture.\n\n### Règles\n- On ne budgète que des **flux de trésorerie** (argent réellement encaissé ou payé).\n- Montants en **TTC** pour ventes, achats, charges, investissements soumis à TVA.\n- Sont **exclus** : dotations aux amortissements et provisions, valeur comptable des éléments cédés (non décaissables).\n- Dates de règlement = date de l'opération + **délai de paiement** (comptant, 30 jours, 60 jours).\n\n### Encaissements\nVentes TTC selon le crédit client (ex. 40 % comptant, 60 % à 30 jours), apports en capital, emprunts reçus, cessions, subventions.\n\n### Décaissements\nAchats TTC (délai fournisseur), salaires et charges sociales, loyers, impôts (IS, TVA à décaisser), remboursements d'emprunts, investissements TTC, dividendes.\n\n### TVA\nTVA à décaisser = TVA collectée − TVA déductible, payée **le mois suivant** (régime réel normal, CA3).\n\n### Structure\n| | Janv. | Fév. |\n|---|---|---|\n| Trésorerie initiale | A | D |\n| + Encaissements | B | E |\n| − Décaissements | C | F |\n| **Trésorerie finale** | A + B − C | D + E − F |\n\nLa trésorerie finale d'un mois devient la trésorerie initiale du suivant.\n\n### Décisions\nSolde négatif : découvert, escompte, affacturage, crédit de trésorerie, report d'investissement. Solde positif : placement."
+    },
+    {
+      "titre": "6. Le contrôle budgétaire et les écarts",
+      "contenu": "### Principe\n**Écart = Réalisé − Budget** (à comparer à la **base flexible** si l'activité a varié).\n- Écart **favorable (F)** : améliore le résultat (produit réel > budget ou charge réelle < budget).\n- Écart **défavorable (D)** : dégrade le résultat.\n\n### Écart sur chiffre d'affaires\n- **Écart global** = CA réel − CA budgété.\n- **Écart sur quantité** = (Q réelle − Q budgétée) × **prix budgété**.\n- **Écart sur prix** = (P réel − P budgété) × **Q réelle**.\nLa somme des deux donne l'écart global.\n\n### Écart sur charge (matière)\n- Écart global = coût réel − budget.\n- Écart sur **activité** = (Q produites réelle − prévue) × consommation et prix standards.\n- Écart sur **quantité consommée** = (Q consommée réelle − Q standard pour l'activité réelle) × prix standard.\n- Écart sur **prix** = (prix réel − prix standard) × Q réellement consommée.\n\n### Méthode\n1. Calculer l'écart global et son signe.\n2. Le **décomposer** (activité/quantité/prix).\n3. **Identifier les causes** et le responsable (prix d'achat : service achats ; rendement : production ; volume : commercial).\n4. Proposer des **actions correctives**.\n\n### Budget flexible\nCharges variables recalculées sur l'activité réelle ; charges fixes inchangées. Ex. : 3 €/unité + 20 000 € fixes à 9 000 unités = 47 000 €.\n\n### Tableau de bord\nSynthèse d'indicateurs clés (KPI), suivi mensuel, destiné au responsable de centre de responsabilité."
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Toujours partir du **budget des ventes**", "Ordre : ventes → production → appro → trésorerie", "Poser la **formule** avant les chiffres", "Vérifier **HT ou TTC** et les délais", "Conclure avec le **signe** F ou D"]},
+    {"titre": "Définitions", "couleur": "b", "points": ["**Budget** = prévision chiffrée d'un programme d'actions", "Un budget = un **responsable**, une **période**", "Écart = **réalisé − budget**", "Contrôle = comparer, analyser, corriger"]},
+    {"titre": "Budget des ventes", "couleur": "g", "points": ["Premier budget (facteur limitatif : marché)", "**Q × prix HT** par produit et par mois", "Prévision : tendance × **coef. saisonnier**", "TVA **absente** du budget des ventes"]},
+    {"titre": "Budget de production", "couleur": "o", "points": ["**P = Ventes + SF − SI**", "SF souvent **% des ventes M+1**", "SF d'un mois = SI du suivant", "Déduire heures et capacité"]},
+    {"titre": "Budget des approvisionnements", "couleur": "v", "points": ["Besoins = **production × conso. unitaire**", "**Achats = Besoins + SF − SI**", "Valeur = quantité achetée × prix", "Pas de rupture, stock de sécurité"]},
+    {"titre": "Trésorerie : principes", "couleur": "r", "points": ["Que des **flux réels**", "Montants **TTC**", "Exclure **amortissements** et provisions", "Décaler selon les **délais** de paiement"]},
+    {"titre": "Trésorerie : calculs", "couleur": "b", "points": ["TTC = HT × **1,20**", "TVA à payer **M+1** = collectée − déductible", "**SF = SI + enc. − déc.**", "SF M = SI M+1"]},
+    {"titre": "Écarts sur CA", "couleur": "g", "points": ["Quantité = **(Qr − Qb) × Pb**", "Prix = **(Pr − Pb) × Qr**", "Somme = **écart global**", "CA : réel > budget = **F**"]},
+    {"titre": "Écarts sur charges", "couleur": "o", "points": ["Réel > budget = **D**", "Activité, quantité consommée, **prix**", "Prix = (Pr − Ps) × **Qr**", "Désigner le **responsable**"]},
+    {"titre": "Budget flexible", "couleur": "v", "points": ["Variables × **activité réelle**", "Fixes inchangées", "Compare à armes égales", "Évite d'accuser à tort"]},
+    {"titre": "Décisions de trésorerie", "couleur": "r", "points": ["Solde négatif : **découvert**, escompte, affacturage", "Solde positif : **placement**", "Décaler un investissement", "Négocier les délais"]},
+    {"titre": "Pièges classiques", "couleur": "k", "points": ["Oublier **stock initial** / final", "Confondre **besoins et achats**", "Mettre les **dotations** en trésorerie", "Mélanger HT et TTC", "Mauvais **signe** de l'écart"]}
+  ],
+  "quiz": [
+    {
+      "titre": "Les essentiels",
+      "questions": [
+        {"q": "Que désigne un budget ?", "options": ["Une prévision chiffrée d'un programme d'actions rattaché à un responsable et à une période", "Le bilan de l'exercice écoulé", "Une dépense autorisée sans contrôle", "Le résultat comptable définitif"], "bonne": 0, "explication": "Un budget est une prévision chiffrée, en valeur, d'un programme d'actions décidé, avec un responsable et une période."},
+        {"q": "Quel budget est en général élaboré en premier ?", "options": ["Le budget de trésorerie", "Le budget des approvisionnements", "Le budget des ventes", "Le budget d'investissement"], "bonne": 2, "explication": "Le marché est le plus souvent le facteur limitatif : le budget des ventes commande tous les autres."},
+        {"q": "Quel est l'enchaînement logique des budgets opérationnels ?", "options": ["Trésorerie → ventes → production", "Ventes → production → approvisionnements → trésorerie", "Production → ventes → trésorerie", "Approvisionnements → ventes → production"], "bonne": 1, "explication": "On part des ventes, on en déduit la production, puis les achats, puis on traduit tout en flux de trésorerie."},
+        {"q": "Quelle formule donne la production à budgéter ?", "options": ["Ventes − stock final + stock initial", "Ventes + stock final − stock initial", "Ventes + stock initial + stock final", "Ventes − stock initial"], "bonne": 1, "explication": "Stock initial + production = ventes + stock final, donc production = ventes + SF − SI."},
+        {"q": "Quelle formule donne les achats de matières en quantité ?", "options": ["Besoins + stock final − stock initial", "Besoins − stock final + stock initial", "Besoins + stock initial", "Production × prix"], "bonne": 0, "explication": "Achats = besoins + stock final − stock initial."},
+        {"q": "Dans le budget de trésorerie, les montants sont exprimés :", "options": ["En HT uniquement", "En TTC pour les opérations soumises à TVA", "En valeur comptable nette", "En pourcentages"], "bonne": 1, "explication": "L'argent encaissé ou payé inclut la TVA : on budgète en TTC."},
+        {"q": "Lequel de ces éléments ne figure PAS au budget de trésorerie ?", "options": ["Le paiement d'un loyer", "Le remboursement d'un emprunt", "La dotation aux amortissements", "Le versement des salaires"], "bonne": 2, "explication": "La dotation est une charge calculée, non décaissable : elle n'a aucun effet sur la trésorerie."},
+        {"q": "Que signifie un écart défavorable ?", "options": ["Il améliore le résultat", "Il dégrade le résultat par rapport au budget", "Il est toujours négatif", "Il est sans conséquence"], "bonne": 1, "explication": "Écart D : produit inférieur au budget ou charge supérieure au budget, donc résultat dégradé."},
+        {"q": "Qu'est-ce qu'un budget flexible ?", "options": ["Un budget modifiable par chaque salarié", "Un budget recalculé sur l'activité réelle", "Un budget sans charges fixes", "Un budget sur 5 ans"], "bonne": 1, "explication": "Le budget flexible adapte les charges variables à l'activité réelle pour comparer à armes égales."},
+        {"q": "Quelles sont les étapes du contrôle budgétaire ?", "options": ["Prévoir seulement", "Comparer, analyser les écarts, corriger", "Comptabiliser puis archiver", "Payer puis déclarer"], "bonne": 1, "explication": "Le contrôle compare réalisé et budget, analyse les écarts, identifie les responsables et décide des actions correctives."}
+      ]
+    },
+    {
+      "titre": "Chiffres, délais et pièges",
+      "questions": [
+        {"q": "Ventes prévues : 800 unités ; stock initial : 100 ; stock final souhaité : 150. Quelle production ?", "options": ["750", "850", "950", "1 050"], "bonne": 1, "explication": "800 + 150 − 100 = 850 unités."},
+        {"q": "Besoins de matières : 3 000 kg ; stock initial : 400 kg ; stock final : 500 kg. Quels achats ?", "options": ["2 900 kg", "3 100 kg", "3 900 kg", "3 000 kg"], "bonne": 1, "explication": "3 000 + 500 − 400 = 3 100 kg."},
+        {"q": "Vente de 10 000 € HT, TVA 20 %. Quel encaissement TTC ?", "options": ["10 200 €", "11 000 €", "12 000 €", "8 000 €"], "bonne": 2, "explication": "10 000 × 1,20 = 12 000 € TTC."},
+        {"q": "Ventes de 30 000 € HT en mars, payées à 30 jours, TVA 20 %. Quel encaissement en avril ?", "options": ["30 000 €", "36 000 €", "25 000 €", "6 000 €"], "bonne": 1, "explication": "30 000 × 1,20 = 36 000 € TTC, encaissés un mois après."},
+        {"q": "Budget : 1 000 unités à 50 € ; réel : 1 100 unités à 48 €. Quel est l'écart sur prix ?", "options": ["+ 5 000 € F", "− 2 200 € D", "− 2 000 € D", "+ 2 800 € F"], "bonne": 1, "explication": "(48 − 50) × 1 100 = − 2 200 € : défavorable, car le prix est plus bas que prévu."},
+        {"q": "Même énoncé : quel est l'écart global sur chiffre d'affaires ?", "options": ["+ 2 800 €", "− 2 200 €", "+ 5 000 €", "− 2 800 €"], "bonne": 0, "explication": "Réel 1 100 × 48 = 52 800 ; budget 50 000 ; écart global + 2 800 € (5 000 − 2 200)."},
+        {"q": "Trésorerie initiale : 5 000 € ; encaissements : 40 000 € ; décaissements : 43 000 €. Trésorerie finale ?", "options": ["8 000 €", "2 000 €", "− 2 000 €", "88 000 €"], "bonne": 1, "explication": "5 000 + 40 000 − 43 000 = 2 000 €."},
+        {"q": "Quelle incidence a une dotation aux amortissements de 8 000 € sur les décaissements ?", "options": ["8 000 € décaissés", "8 000 € décaissés avec TVA", "Aucune", "4 000 € décaissés"], "bonne": 2, "explication": "Charge calculée non décaissable : aucun flux de trésorerie."},
+        {"q": "Achats de 20 000 € HT, payés à 60 jours, TVA 20 %. Décaissement au bout de 2 mois :", "options": ["20 000 €", "24 000 €", "4 000 €", "16 000 €"], "bonne": 1, "explication": "TTC = 20 000 × 1,20 = 24 000 €, payés à M+2."},
+        {"q": "Ventes de 10 000 € HT en M, 40 % comptant et 60 % à 30 jours, TVA 20 %. Encaissements en M puis M+1 :", "options": ["4 000 € puis 6 000 €", "4 800 € puis 7 200 €", "6 000 € puis 4 000 €", "12 000 € puis 0 €"], "bonne": 1, "explication": "TTC 12 000 € ; 40 % = 4 800 € en M ; 60 % = 7 200 € en M+1."}
+      ]
+    },
+    {
+      "titre": "Mises en situation",
+      "questions": [
+        {"q": "Menuiserie Delmas : ventes de janvier 200 unités, de février 250 ; stock final = 10 % des ventes du mois suivant ; stock initial de janvier 20. Production de janvier ?", "options": ["195", "205", "225", "200"], "bonne": 1, "explication": "SF janvier = 10 % × 250 = 25 ; 200 + 25 − 20 = 205."},
+        {"q": "Même entreprise : ventes de mars 300. Production de février ?", "options": ["245", "255", "275", "250"], "bonne": 1, "explication": "SI = 25 ; SF = 10 % × 300 = 30 ; 250 + 30 − 25 = 255."},
+        {"q": "Chaque unité consomme 2 kg de matière. Production de janvier : 205. Besoins en matière ?", "options": ["205 kg", "410 kg", "102,5 kg", "615 kg"], "bonne": 1, "explication": "205 × 2 = 410 kg."},
+        {"q": "Besoins : 410 kg ; stock initial 40 kg ; stock final 50 kg ; prix 6 €/kg HT. Valeur des achats HT ?", "options": ["2 460 €", "2 520 €", "2 400 €", "2 280 €"], "bonne": 1, "explication": "Achats = 410 + 50 − 40 = 420 kg ; 420 × 6 = 2 520 € HT."},
+        {"q": "Ventes de mars : 20 000 € HT, TVA 20 %, 50 % encaissé à 30 jours et 50 % à 60 jours. Encaissement d'avril ?", "options": ["10 000 €", "12 000 €", "24 000 €", "20 000 €"], "bonne": 1, "explication": "TTC 24 000 € ; 50 % à 30 jours = 12 000 € en avril (et 12 000 € en mai)."},
+        {"q": "Budget : 500 h à 20 €/h ; réel : 520 h à 19 €/h. Quel est l'écart sur temps ?", "options": ["− 520 € F", "+ 400 € D", "− 120 € F", "+ 380 € D"], "bonne": 1, "explication": "(520 − 500) × 20 = + 400 € défavorable. Écart sur taux : (19 − 20) × 520 = − 520 € F ; global − 120 € F."},
+        {"q": "La trésorerie prévisionnelle est négative de 15 000 € en mars. Quelle mesure est cohérente ?", "options": ["Distribuer un dividende", "Négocier un découvert ou accélérer les encaissements (escompte, affacturage)", "Acheter un stock supplémentaire", "Ignorer le solde, car le résultat est positif"], "bonne": 1, "explication": "Le budget de trésorerie sert à anticiper : on finance le besoin avant qu'il ne survienne. Un résultat positif n'empêche pas un solde négatif."},
+        {"q": "Un écart défavorable sur le prix d'achat des matières apparaît. Qui en est a priori responsable ?", "options": ["Le service commercial", "Le service achats", "La direction financière uniquement", "Le service qualité"], "bonne": 1, "explication": "L'écart sur prix d'achat relève du responsable des achats ; l'écart sur quantité consommée, de la production."},
+        {"q": "Charges variables 3 € par unité, charges fixes 20 000 €. Budget flexible pour 9 000 unités ?", "options": ["27 000 €", "47 000 €", "50 000 €", "20 000 €"], "bonne": 1, "explication": "3 × 9 000 + 20 000 = 47 000 €."},
+        {"q": "TVA collectée du mois : 24 000 € (120 000 € HT) ; TVA déductible : 14 000 €. Que payer et quand ?", "options": ["10 000 € le mois suivant", "24 000 € le mois en cours", "14 000 € le mois suivant", "38 000 € le mois suivant"], "bonne": 0, "explication": "TVA à décaisser = 24 000 − 14 000 = 10 000 €, payée le mois suivant (CA3)."}
+      ]
+    }
+  ],
+  "cartes": [
+    {"q": "Définition d'un budget", "r": "Prévision chiffrée d'un programme d'actions, avec un responsable et une période."},
+    {"q": "Premier budget élaboré", "r": "Le budget des ventes (facteur limitatif : le marché)."},
+    {"q": "Formule de la production", "r": "Ventes + stock final − stock initial."},
+    {"q": "Formule des achats", "r": "Besoins + stock final − stock initial."},
+    {"q": "Besoins de matières", "r": "Production × consommation unitaire."},
+    {"q": "TTC à partir du HT (taux normal)", "r": "HT × 1,20."},
+    {"q": "Budget de trésorerie : en HT ou TTC ?", "r": "En TTC (flux réels)."},
+    {"q": "Éléments exclus de la trésorerie", "r": "Dotations aux amortissements et provisions."},
+    {"q": "Trésorerie finale", "r": "Trésorerie initiale + encaissements − décaissements."},
+    {"q": "TVA à décaisser", "r": "TVA collectée − TVA déductible, payée M+1."},
+    {"q": "Écart", "r": "Réalisé − budget."},
+    {"q": "Écart sur quantité (CA)", "r": "(Qr − Qb) × prix budgété."},
+    {"q": "Écart sur prix (CA)", "r": "(Pr − Pb) × quantité réelle."},
+    {"q": "Écart favorable", "r": "Améliore le résultat."},
+    {"q": "Écart défavorable", "r": "Dégrade le résultat."},
+    {"q": "Budget flexible", "r": "Budget adapté à l'activité réelle (variables recalculées, fixes inchangées)."},
+    {"q": "Budgets opérationnels", "r": "Ventes, production, approvisionnements, personnel, frais généraux."},
+    {"q": "Budgets financiers", "r": "Investissements, financement, trésorerie."},
+    {"q": "Étapes du contrôle budgétaire", "r": "Comparer, analyser, identifier les responsables, corriger."},
+    {"q": "Coefficient saisonnier", "r": "Ventes moyennes du mois ÷ ventes moyennes mensuelles de l'année."}
+  ],
+  "carteMentale": {
+    "centre": "La gestion budgétaire",
+    "branches": [
+      {"titre": "Principes", "items": [{"t": "Budget = prévision chiffrée", "sous": ["Responsable", "Période"]}, {"t": "Cycle", "sous": ["Prévoir", "Contrôler", "Corriger"]}, "Facteur limitatif"]},
+      {"titre": "Budget des ventes", "items": [{"t": "Quantités × prix HT", "sous": ["Tendance", "Coef. saisonnier"]}, "Premier budget", "Sans TVA"]},
+      {"titre": "Production", "items": [{"t": "P = V + SF − SI", "sous": ["SF = % ventes M+1"]}, "Capacité et main-d'œuvre"]},
+      {"titre": "Approvisionnements", "items": [{"t": "Besoins = P × conso.", "sous": []}, {"t": "Achats = B + SF − SI", "sous": ["Valeur = Q × prix"]}, "Stock de sécurité"]},
+      {"titre": "Trésorerie", "items": [{"t": "Encaissements TTC", "sous": ["Comptant", "30 / 60 jours"]}, {"t": "Décaissements TTC", "sous": ["Achats", "Salaires", "TVA M+1"]}, "SF = SI + Enc − Déc", "Hors amortissements"]},
+      {"titre": "Contrôle", "items": [{"t": "Écart = réel − budget", "sous": ["Favorable", "Défavorable"]}, {"t": "Décomposition", "sous": ["Quantité", "Prix"]}, "Budget flexible", "Actions correctives"]}
+    ]
+  },
+  "redaction": [
+    {
+      "titre": "Exercice 1 : budget de trésorerie du premier trimestre",
+      "enonce": "La société **Menuiserie Delmas** vend des meubles. Ses ventes prévues (HT) sont : janvier **50 000 €**, février **60 000 €**, mars **70 000 €**. Les clients paient **40 % au comptant** et **60 % à 30 jours**. TVA : **20 %**. On néglige les créances de décembre.\n\n1. Calculez les encaissements TTC de janvier, février et mars.\n2. Les décaissements TTC sont : janvier 30 000 €, février 80 000 €, mars 85 000 €. La trésorerie au 1er janvier est de 8 000 €. Établissez le budget de trésorerie.\n3. Commentez et proposez une solution.",
+      "attendus": ["Passage HT vers TTC (× 1,20)", "Décalage 40 % / 60 % à 30 jours", "Trésorerie finale = initiale + enc. − déc.", "Commentaire et solution de financement"],
+      "corrige": "**1. Encaissements TTC**\n- Janvier : 50 000 × 1,20 × 40 % = **24 000 €**.\n- Février : 60 000 × 1,20 × 40 % = 28 800 € + 50 000 × 1,20 × 60 % = 36 000 € → **64 800 €**.\n- Mars : 70 000 × 1,20 × 40 % = 33 600 € + 60 000 × 1,20 × 60 % = 43 200 € → **76 800 €**.\n\n**2. Budget de trésorerie**\n| | Janv. | Fév. | Mars |\n|---|---|---|---|\n| Trésorerie initiale | 8 000 | 2 000 | − 13 200 |\n| Encaissements | 24 000 | 64 800 | 76 800 |\n| Décaissements | 30 000 | 80 000 | 85 000 |\n| **Trésorerie finale** | **2 000** | **− 13 200** | **− 21 400** |\n\nContrôle : février = 2 000 + 64 800 − 80 000 = − 13 200 ; mars = − 13 200 + 76 800 − 85 000 = − 21 400.\n\n**3. Commentaire** : la trésorerie devient négative dès février et atteint − 21 400 € en mars, à cause du crédit client de 60 % à 30 jours alors que les décaissements augmentent. Solutions : découvert autorisé ou crédit de trésorerie, escompte d'effets, affacturage, négociation de délais fournisseurs, réduction du crédit client."
+    },
+    {
+      "titre": "Exercice 2 : budgets de production et d'approvisionnement",
+      "enonce": "L'entreprise **Meubles Lefèvre** prévoit de vendre **400** tables en janvier, **500** en février, **600** en mars et **700** en avril. Le stock final de produits finis de chaque mois doit être égal à **20 %** des ventes du mois suivant ; le stock initial de janvier est de **80** tables. Chaque table consomme **3 kg** de bois à **4 € HT/kg**. Le stock final de bois est égal à **10 %** des besoins du mois suivant ; stock initial de janvier : **126 kg**.\n\n1. Établissez le budget de production de janvier à mars.\n2. Calculez les besoins en bois de janvier puis le budget d'achat de janvier (en kg et en € HT).",
+      "attendus": ["SF = 20 % des ventes M+1", "P = V + SF − SI", "Besoins = P × 3", "Achats = besoins + SF − SI"],
+      "corrige": "**1. Production**\n| | Janv. | Fév. | Mars |\n|---|---|---|---|\n| Ventes | 400 | 500 | 600 |\n| Stock final (20 % ventes M+1) | 100 | 120 | 140 |\n| Stock initial | 80 | 100 | 120 |\n| **Production** | **420** | **520** | **620** |\n\nExemple : janvier = 400 + 100 − 80 = 420 ; février = 500 + 120 − 100 = 520 ; mars = 600 + 140 − 120 = 620.\n\n**2. Approvisionnement de janvier**\n- Besoins : 420 × 3 = **1 260 kg**.\n- Besoins de février : 520 × 3 = 1 560 kg → stock final de janvier = 10 % × 1 560 = **156 kg**.\n- Achats : 1 260 + 156 − 126 = **1 290 kg**.\n- Valeur : 1 290 × 4 = **5 160 € HT** (6 192 € TTC).\n\nContrôle : le stock initial 126 kg correspond bien à 10 % des besoins de janvier (1 260 kg)."
+    },
+    {
+      "titre": "Exercice 3 : contrôle budgétaire et analyse des écarts",
+      "enonce": "La société **Boissons du Sud** avait budgété pour le mois : **10 000 unités** vendues à **20 €** et une consommation de **2 kg de sucre par unité** à **4 €/kg**, soit 80 000 € de matière. Réalisé : **9 500 unités** vendues à **21 €**, **19 475 kg** consommés à **4,10 €/kg**.\n\n1. Calculez l'écart global sur chiffre d'affaires, puis décomposez-le (quantité, prix).\n2. Calculez l'écart global sur matières, puis décomposez-le en écart d'activité, écart sur quantité consommée et écart sur prix.\n3. Commentez et identifiez les responsables.",
+      "attendus": ["Écart global CA = − 500 €", "Décomposition quantité / prix", "Écart global matière = − 152,50 €", "Trois écarts matière, signes F/D, responsables"],
+      "corrige": "**1. Chiffre d'affaires**\n- Budget : 10 000 × 20 = 200 000 € ; réel : 9 500 × 21 = 199 500 €.\n- Écart global : 199 500 − 200 000 = **− 500 €** (D).\n- Écart sur quantité : (9 500 − 10 000) × 20 = **− 10 000 €** (D).\n- Écart sur prix : (21 − 20) × 9 500 = **+ 9 500 €** (F).\n- Contrôle : − 10 000 + 9 500 = − 500 €.\n\n**2. Matières**\n- Coût réel : 19 475 × 4,10 = 79 847,50 € ; budget : 80 000 € ; écart global : **− 152,50 €** (F).\n- Écart d'activité : (9 500 − 10 000) × 2 × 4 = **− 4 000 €** (F : on a produit moins).\n- Écart sur quantité consommée : consommation standard pour 9 500 unités = 19 000 kg ; (19 475 − 19 000) × 4 = **+ 1 900 €** (D).\n- Écart sur prix : (4,10 − 4) × 19 475 = **+ 1 947,50 €** (D).\n- Contrôle : − 4 000 + 1 900 + 1 947,50 = − 152,50 €.\n\n**3. Commentaire** : le CA baisse de 500 € seulement car la hausse du prix compense la perte de volume ; le service commercial doit vérifier l'effet du prix sur la demande. Sur les matières, l'écart global favorable masque deux dérives : surconsommation (responsable : production, 475 kg de perte) et hausse du prix du sucre (responsable : achats). Actions : contrôle des rendements, renégociation fournisseur."
+    }
+  ]
+}

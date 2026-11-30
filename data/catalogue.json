@@ -357,5 +357,21 @@
   "resume": "Rôle, nomination, missions, opinion et normes du commissaire aux comptes.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "cdg-s4-gestion-budgetaire-20261130",
+  "matiere": "cdg-s4",
+  "titre": "La gestion budgétaire",
+  "resume": "Budget des ventes, de production, des approvisionnements et de trésorerie : enchaînement, formules, calculs et contrôle des écarts.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ang-s4-business-english-corporate-20261130",
+  "matiere": "ang-s4",
+  "titre": "Business English : corporate and financial communication",
+  "resume": "Présenter des résultats, décrire des tendances, conduire et suivre une réunion, rédiger un reporting et un e-mail financier en anglais.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
