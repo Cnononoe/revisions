@@ -435,6 +435,121 @@
      "explication": "Le repos quotidien minimum est de 11 h consécutives entre deux journées de travail. Ici, 8 h seulement sont respectées : le planning est irrégulier, même avec l'accord du salarié."
     }
    ]
+  },
+  {
+   "titre": "Chiffres, délais et pièges (n° 1)",
+   "questions": [
+    {
+     "q": "Quelle amende maximale risque une société (personne morale) qui commet du travail dissimulé ?",
+     "options": [
+      "45 000 €",
+      "90 000 €",
+      "225 000 €",
+      "750 €"
+     ],
+     "bonne": 2,
+     "explication": "Le travail dissimulé est puni de 3 ans d'emprisonnement et 45 000 € d'amende ; pour une personne morale (une société), l'amende est multipliée par 5, soit 225 000 €."
+    },
+    {
+     "q": "Une seule pression grave, sans répétition, peut-elle constituer un harcèlement sexuel ?",
+     "options": [
+      "Oui : une pression grave, même unique, suffit",
+      "Non : il faut au moins trois faits distincts",
+      "Non : il faut un signalement préalable du CSE",
+      "Non : seul le harcèlement moral est sanctionné"
+     ],
+     "bonne": 0,
+     "explication": "Le harcèlement sexuel est caractérisé par des propos répétés, ou par une pression grave, même unique, visant un acte sexuel. Il est puni de 2 ans et 30 000 €."
+    },
+    {
+     "q": "Dans quel délai un salarié doit-il contester son licenciement devant le conseil de prud'hommes ?",
+     "options": [
+      "2 mois",
+      "6 mois",
+      "12 mois",
+      "3 ans"
+     ],
+     "bonne": 2,
+     "explication": "La contestation d'un licenciement se fait dans un délai de 12 mois. Le délai de 3 ans concerne la prescription des salaires, non la contestation de la rupture."
+    },
+    {
+     "q": "Un salarié en arrêt de travail pour maladie non professionnelle acquiert combien de jours de congés payés par mois ?",
+     "options": [
+      "2,5 jours",
+      "2 jours",
+      "1 jour",
+      "Aucun"
+     ],
+     "bonne": 1,
+     "explication": "Depuis le 24 avril 2024, la maladie non professionnelle ouvre droit à 2 jours de congés par mois ; la règle des 2,5 jours vaut pour le travail effectif."
+    },
+    {
+     "q": "Un salarié à temps partiel doit travailler au minimum 24 heures par semaine. Combien d'heures cela représente-t-il par mois environ ?",
+     "options": [
+      "151,67 h",
+      "104 h",
+      "24 h",
+      "120 h"
+     ],
+     "bonne": 1,
+     "explication": "24 h par semaine × 52 semaines / 12 mois ≈ 104 h par mois : c'est le minimum du temps partiel (sauf exceptions)."
+    },
+    {
+     "q": "Au-delà de quel montant le salaire doit-il être payé par chèque ou par virement ?",
+     "options": [
+      "1 000 €",
+      "1 500 €",
+      "2 000 €",
+      "1 867 €"
+     ],
+     "bonne": 1,
+     "explication": "Le paiement scriptural (chèque ou virement) est obligatoire au-delà de 1 500 € de salaire ; 1 867 € est le SMIC mensuel brut, sans rapport avec ce seuil."
+    },
+    {
+     "q": "Une période d'essai de CDI est renouvelée. Quelle condition est nécessaire ?",
+     "options": [
+      "Aucune : l'employeur décide seul",
+      "Un accord de branche, une clause du contrat et l'accord écrit du salarié",
+      "Un accord du CSE seul",
+      "Un avenant signé par l'inspecteur du travail"
+     ],
+     "bonne": 1,
+     "explication": "Le renouvellement de la période d'essai suppose un accord de branche, une clause dans le contrat et l'accord écrit du salarié."
+    },
+    {
+     "q": "Pour une sanction lourde (mise à pied, rétrogradation, mutation), quand doit intervenir la notification ?",
+     "options": [
+      "Le jour même de la faute",
+      "Entre 2 jours ouvrables et 1 mois après l'entretien",
+      "Dans les 15 jours après la faute",
+      "Dans les 2 mois après l'entretien"
+     ],
+     "bonne": 1,
+     "explication": "La notification d'une sanction lourde doit intervenir entre 2 jours ouvrables et 1 mois après l'entretien préalable. Le délai de 2 mois concerne la prescription de la faute, non la notification."
+    },
+    {
+     "q": "Quel est le contingent annuel d'heures supplémentaires à défaut d'accord plus favorable ?",
+     "options": [
+      "180 h",
+      "220 h",
+      "1 607 h",
+      "48 h"
+     ],
+     "bonne": 1,
+     "explication": "Le contingent annuel d'heures supplémentaires est de 220 h. Les 1 607 h correspondent à la durée annuelle légale ; les 48 h sont le maximum hebdomadaire."
+    },
+    {
+     "q": "Quel jour férié est obligatoirement chômé ?",
+     "options": [
+      "Le 8 mai",
+      "Le 14 juillet",
+      "Le 1er mai",
+      "Le 25 décembre"
+     ],
+     "bonne": 2,
+     "explication": "Seul le 1er mai est obligatoirement chômé ; les autres jours fériés peuvent être travaillés selon les dérogations."
+    }
+   ]
   }
  ],
  "cartes": [
