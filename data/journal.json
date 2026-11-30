@@ -228,5 +228,15 @@
   "date": "2026-11-30",
   "action": "nouveau cours",
   "detail": "Anglais commercial international (BTS CI, langues) : 6 chapitres, 30 questions, 3 sujets de rédaction"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "Les achats à l'international (import) (BTS CI, opérations) : 6 chapitres, 30 questions, 2 exercices chiffrés et 1 cas pratique"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "La communication interculturelle (BTS CI, relation) : 6 chapitres, 30 questions, 3 sujets de rédaction"
  }
 ]

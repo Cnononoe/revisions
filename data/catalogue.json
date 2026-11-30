@@ -293,5 +293,21 @@
   "resume": "Vocabulaire du commerce international, correspondance commerciale, négociation, téléphone et faux amis.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-achats-import-20261130",
+  "matiere": "ci-operations",
+  "titre": "Les achats à l'international (import)",
+  "resume": "Sourcing et sélection des fournisseurs étrangers, appel d'offres, coût de revient d'un produit importé (prix, fret, assurance, droits de douane, TVA), suivi des commandes et litiges.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-relation-communication-interculturelle-20261130",
+  "matiere": "ci-relation",
+  "titre": "La communication interculturelle",
+  "resume": "Culture et dimensions culturelles (Hofstede, Hall : contexte, temps, espace), stéréotypes, adaptation de la communication, étiquette des affaires selon les zones.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
