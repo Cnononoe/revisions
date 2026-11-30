@@ -373,5 +373,21 @@
   "resume": "Présenter des résultats, décrire des tendances, conduire et suivre une réunion, rédiger un reporting et un e-mail financier en anglais.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "compta-s4-constitution-societes-20261201",
+  "matiere": "compta-s4",
+  "titre": "La constitution des sociétés",
+  "resume": "Apports (numéraire, nature), capital souscrit, appelé, libéré, prime d'émission, frais de constitution et écritures comptables de la création d'une société.",
+  "source": "reference",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "compta-s4-affectation-resultat-20261201",
+  "matiere": "compta-s4",
+  "titre": "L'affectation du résultat",
+  "resume": "Bénéfice distribuable, réserve légale, réserves statutaires, dividendes, report à nouveau, traitement d'une perte et écritures d'affectation.",
+  "source": "reference",
+  "date": "2026-12-01"
  }
 ]
