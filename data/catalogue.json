@@ -192,10 +192,25 @@
   "date": "2026-11-30"
  },
  {
-  "id": "ci-cejm-concurrence-marche-20261130",
-  "matiere": "ci-cejm",
+  "id": "ci-cejm-concurrence-marche-20261130",  "matiere": "ci-cejm",
   "titre": "L'entreprise et son marché, la concurrence",
   "resume": "Fonctionnement du marché, structures de marché, analyse concurrentielle (Porter), stratégies, droit de la concurrence (ententes, abus de position dominante, pratiques restrictives, concurrence déloyale).",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-cejm-management-strategie-20261130",
+  "matiere": "ci-cejm",
+  "titre": "Management et stratégie de l'entreprise",
+  "resume": "Diagnostic stratégique (interne, externe, SWOT), choix stratégiques, modes de croissance interne et externe, internationalisation de l'entreprise.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-developpement-modes-presence-20261130",
+  "matiere": "ci-developpement",
+  "titre": "Les modes de présence à l'étranger",
+  "resume": "Exportation directe, indirecte et concertée, agent commercial, importateur-distributeur, bureau, succursale, filiale, franchise, licence, joint-venture : avantages, inconvénients et critères de choix.",
   "source": "reference",
   "date": "2026-11-30"
  }
