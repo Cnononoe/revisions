@@ -110,5 +110,21 @@
   "resume": "Les SIG, leurs retraitements, la capacité d'autofinancement (méthodes additive et soustractive) et l'autofinancement.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "fin-s3-ratios-20261130",
+  "matiere": "fin-s3",
+  "titre": "L'analyse par les ratios",
+  "resume": "Ratios de structure, de rotation, de rentabilité et de solvabilité, et construction d'un diagnostic financier.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "fin-s3-bilan-fonctionnel-20261130",
+  "matiere": "fin-s3",
+  "titre": "Le bilan fonctionnel",
+  "resume": "Reclassements du bilan, FRNG, BFR (exploitation et hors exploitation), trésorerie nette et diagnostic de l'équilibre financier.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
