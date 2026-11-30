@@ -1,0 +1,137 @@
+{
+  "id": "ci-developpement-veille-etude-marche-20261130",
+  "matiere": "ci-developpement",
+  "titre": "La veille et l'étude de marché international",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "Types de veille, sources d'information, diagnostic PESTEL du pays, étude de marché documentaire et terrain, sélection des marchés par grille multicritère, présentation des résultats.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. La veille internationale",
+      "contenu": "### Définition\n\nLa **veille** est la surveillance **organisée et continue** de l'environnement pour détecter des informations utiles à la décision (opportunités, menaces).\n\n### Types de veille\n\n| Type | Objet | Exemple export |\n|---|---|---|\n| **Commerciale** | clients, fournisseurs, demande | un distributeur allemand cherche un fournisseur |\n| **Concurrentielle** | concurrents, prix, offres | baisse de prix d'un rival italien |\n| **Technologique** | innovations, brevets | nouveau procédé d'emballage |\n| **Juridique et réglementaire** | normes, douane, fiscalité | nouvelle norme d'étiquetage, droits de douane |\n| **Environnementale / sociétale** | RSE, climat, attentes des consommateurs | exigences d'écoconception |\n\n### Le cycle de la veille\n\n1. **Cibler** les besoins (que surveiller ? quels pays ?).\n2. **Collecter** (sources fiables, alertes).\n3. **Analyser et valider** (recouper au moins 2 sources).\n4. **Diffuser** (synthèse, tableau de bord, alerte).\n5. **Décider** et capitaliser.\n\n### Outils\n\nAlertes (Google Alerts), flux RSS, réseaux professionnels, newsletters, veille réglementaire des douanes. Une veille efficace est **ciblée, régulière et partagée**."
+    },
+    {
+      "titre": "2. Les sources d'information",
+      "contenu": "### Sources primaires et secondaires\n\n- **Primaires** : recueillies pour l'occasion (enquête, entretien, salon, visite).\n- **Secondaires** : déjà existantes (statistiques, rapports, presse).\n\n### Sources utiles à l'export\n\n| Source | Apport |\n|---|---|\n| **Business France**, Team France Export | études de marché, mises en relation |\n| **CCI**, CCI France International | informations pays, conseil |\n| **Direction générale du Trésor** (fiches pays) | économie, risque, réglementation |\n| **Douane** (base RITA, Access2Markets pour l'UE) | droits, nomenclature, formalités |\n| **Trade Map / ITC**, **UN Comtrade**, **Eurostat** | flux d'import/export par produit |\n| **Banque mondiale**, **FMI**, **OMC**, **OCDE** | données macroéconomiques |\n| **Assureurs-crédit** (Coface…) | notation du risque pays |\n| Presse spécialisée, salons, ambassades | tendances, contacts |\n\n### Fiabilité\n\nVérifier **l'auteur, la date, la méthode, l'indépendance** ; recouper ; citer les sources dans le rapport."
+    },
+    {
+      "titre": "3. Le diagnostic du pays : la grille PESTEL",
+      "contenu": "### Principe\n\nLa grille **PESTEL** analyse le macro-environnement d'un pays. Chaque facteur est classé **opportunité** ou **menace** pour l'entreprise.\n\n| Lettre | Facteur | Exemples de questions |\n|---|---|---|\n| **P** | Politique | stabilité, accords de libre-échange, corruption |\n| **E** | Économique | PIB, croissance, inflation, change, pouvoir d'achat |\n| **S** | Socioculturel | démographie, langue, religion, habitudes de consommation |\n| **T** | Technologique | infrastructures, numérique, e-commerce |\n| **E** | Écologique | normes environnementales, sensibilité au développement durable |\n| **L** | Légal | douane, normes, propriété intellectuelle, droit des contrats |\n\n### Complément : le risque pays\n\nOn distingue le risque **politique**, **économique/de transfert**, **commercial** (défaut de l'acheteur), de **change**.\n\n### Résultat attendu\n\nUne **synthèse** : forces et faiblesses du pays, **opportunités / menaces** pour le produit, et une recommandation (go / no go / à approfondir)."
+    },
+    {
+      "titre": "4. L'étude de marché documentaire et terrain",
+      "contenu": "### Démarche en 4 phases\n\n1. **Définir le problème** (objectifs, produit, cible, budget, délai).\n2. **Étude documentaire** (*desk research*) : peu coûteuse, rapide, sources secondaires.\n3. **Étude de terrain** : sources primaires.\n4. **Analyse et recommandations**.\n\n### Documentaire vs terrain\n\n| | Documentaire | Terrain |\n|---|---|---|\n| Source | secondaire | primaire |\n| Coût | faible | élevé |\n| Délai | court | plus long |\n| Précision | générale | adaptée au besoin |\n\n### Études de terrain\n\n- **Qualitatives** (comprendre : entretiens, focus groups, observation) : peu de personnes.\n- **Quantitatives** (mesurer : questionnaire, panel, sondage) : échantillon important.\n\n### Quantifier le marché\n\n- **Marché potentiel** = demande maximale du produit dans la zone.\n- **Marché actuel** = ventes réelles actuelles.\n- **Part de marché** = ventes de l'entreprise / ventes totales du marché × 100.\n- Projection : **Marché futur = marché actuel × (1 + taux de croissance)ⁿ**.\n\n### Précision d'un sondage\n\nMarge d'erreur approximative au seuil de 95 % : **± 1,96 × √[p(1 − p) / n]**, soit environ **± 1/√n** pour p = 50 %.\n\n### Taux de réponse\n\nNombre de questionnaires à envoyer = réponses souhaitées / taux de réponse."
+    },
+    {
+      "titre": "5. Sélectionner les marchés : la grille multicritère",
+      "contenu": "### Du tri général au choix final\n\nOn part de **nombreux pays** et on élimine progressivement (entonnoir) :\n\n1. **Pré-sélection** par critères éliminatoires (embargo, droits trop élevés, risque pays rédhibitoire).\n2. **Notation** des pays restants avec une **grille pondérée**.\n3. **Choix** de 1 à 3 marchés prioritaires, avec un marché « test ».\n\n### La grille pondérée\n\n- Choisir les **critères** (taille du marché, croissance, accessibilité douanière, risque pays, concurrence, proximité culturelle, logistique).\n- Attribuer un **coefficient** à chaque critère selon son importance pour l'entreprise.\n- Noter chaque pays (par exemple de 1 à 5).\n- **Note pondérée d'un pays = Σ (note × coefficient)** ; **moyenne = total / somme des coefficients**.\n\n### Exemple\n\n| Critère | Coef. | Pays A | Pays B |\n|---|---|---|---|\n| Potentiel | 3 | 4 | 5 |\n| Risque | 2 | 5 | 2 |\n| Accessibilité | 1 | 3 | 4 |\n\nPays A = 3×4 + 2×5 + 1×3 = **25** ; Pays B = 3×5 + 2×2 + 1×4 = **23**. Moyenne : 25/6 ≈ **4,17** contre 23/6 ≈ **3,83**.\n\n### Limites\n\nLes notes restent **subjectives** : faire une **analyse de sensibilité** (modifier les coefficients) pour vérifier la robustesse du classement."
+    },
+    {
+      "titre": "6. Présenter et exploiter les résultats",
+      "contenu": "### Le rapport d'étude\n\n1. **Synthèse** (1 page, conclusions et recommandation).\n2. **Contexte et objectifs**.\n3. **Méthodologie** (sources, échantillon, dates).\n4. **Résultats** (chiffres, tableaux, graphiques commentés).\n5. **Recommandations** et plan d'action (marchés, mode de présence, calendrier, budget).\n6. **Annexes** (questionnaire, sources).\n\n### Qualités d'une présentation\n\n- **Claire** : un message par page ; graphiques lisibles (titre, unité, source).\n- **Argumentée** : chaque recommandation s'appuie sur des chiffres.\n- **Honnête** : limites et risques signalés.\n- **Orientée décision** : go / no go, prochaines étapes.\n\n### À l'oral\n\nAnnonce du plan, 5 à 10 minutes, support visuel sobre, réponse aux objections, conclusion avec la recommandation."
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Définir l'**objectif** de l'étude", "Du **général** (pays) au **précis** (marché)", "Toujours **sourcer** et recouper", "Finir par une **recommandation**"]},
+    {"titre": "Types de veille", "couleur": "b", "points": ["**Commerciale**, **concurrentielle**", "**Technologique**, **juridique**", "**Environnementale / sociétale**", "Cycle : cibler, collecter, analyser, diffuser"]},
+    {"titre": "Sources", "couleur": "b", "points": ["**Primaires** : enquête, entretien", "**Secondaires** : stats, rapports", "Business France, Trésor, Douane", "Trade Map, Comtrade, Eurostat"]},
+    {"titre": "PESTEL", "couleur": "g", "points": ["**P**olitique, **E**conomique, **S**ocioculturel", "**T**echnologique, **E**cologique, **L**égal", "Classer : opportunité ou menace"]},
+    {"titre": "Risque pays", "couleur": "g", "points": ["Politique", "Économique et de transfert", "Commercial (défaut de l'acheteur)", "De change"]},
+    {"titre": "Documentaire vs terrain", "couleur": "o", "points": ["Documentaire : **secondaire**, peu coûteux", "Terrain : **primaire**, plus cher", "Qualitatif = comprendre", "Quantitatif = mesurer"]},
+    {"titre": "Formules clés", "couleur": "o", "points": ["Part de marché = ventes / marché × 100", "Marché futur = actuel × (1 + t)ⁿ", "Marge d'erreur ≈ **1/√n** (p = 50 %)", "À envoyer = réponses / taux de réponse"]},
+    {"titre": "Entonnoir de sélection", "couleur": "v", "points": ["Critères **éliminatoires**", "Grille **pondérée**", "1 à 3 marchés prioritaires", "Marché **test**"]},
+    {"titre": "Grille multicritère", "couleur": "v", "points": ["Total = Σ note × coefficient", "Moyenne = total / Σ coefficients", "Critères : taille, croissance, risque, accès", "Faire une **analyse de sensibilité**"]},
+    {"titre": "Rapport d'étude", "couleur": "r", "points": ["Synthèse en tête", "Méthode et sources", "Résultats chiffrés", "Recommandations et budget"]},
+    {"titre": "Pièges", "couleur": "r", "points": ["Source non datée ou non fiable", "Confondre marché potentiel et actuel", "Coefficients arbitraires non justifiés", "Pas de recommandation finale"]}
+  ],
+  "quiz": [
+    {"titre": "Les essentiels", "questions": [
+      {"q": "Qu'est-ce que la veille commerciale ?", "options": ["La surveillance des clients, fournisseurs et de la demande", "L'étude des brevets", "L'analyse du droit de la concurrence", "Le suivi du budget"], "bonne": 0, "explication": "La veille commerciale porte sur les clients, fournisseurs et la demande ; la technologique sur les innovations."},
+      {"q": "Que signifie le « L » de PESTEL ?", "options": ["Logistique", "Légal", "Local", "Linguistique"], "bonne": 1, "explication": "PESTEL : Politique, Économique, Socioculturel, Technologique, Écologique, Légal."},
+      {"q": "Une statistique d'Eurostat est une source :", "options": ["Primaire", "Secondaire", "Qualitative", "Interne et confidentielle"], "bonne": 1, "explication": "Une donnée déjà publiée et non recueillie pour l'étude est une source secondaire."},
+      {"q": "Un focus group relève d'une étude :", "options": ["Documentaire", "Qualitative de terrain", "Quantitative de terrain", "Statistique nationale"], "bonne": 1, "explication": "Discussion en petit groupe pour comprendre les motivations : étude qualitative de terrain."},
+      {"q": "Quel organisme propose des études de marché et des mises en relation pour les exportateurs français ?", "options": ["Business France", "La Cour des comptes", "L'INSEE seul", "L'Urssaf"], "bonne": 0, "explication": "Business France (Team France Export) accompagne les PME à l'export."},
+      {"q": "Quel est le premier temps du cycle de la veille ?", "options": ["Diffuser", "Cibler les besoins", "Décider", "Archiver"], "bonne": 1, "explication": "On commence par définir ce qu'il faut surveiller."},
+      {"q": "Une étude documentaire est généralement :", "options": ["Plus coûteuse qu'une enquête", "Rapide et peu coûteuse", "Impossible sans questionnaire", "Réservée aux grandes entreprises"], "bonne": 1, "explication": "Elle exploite des sources secondaires déjà disponibles."},
+      {"q": "Un critère éliminatoire est par exemple :", "options": ["Un embargo sur le produit", "Une note moyenne de 3", "Un coefficient de 2", "Un salon"], "bonne": 0, "explication": "Un embargo interdit la vente : le pays est écarté sans notation."},
+      {"q": "Le marché potentiel est :", "options": ["Les ventes réelles", "La demande maximale possible du produit", "La part de l'entreprise", "Le chiffre d'affaires du concurrent"], "bonne": 1, "explication": "C'est le plafond théorique de la demande, par différence avec le marché actuel."},
+      {"q": "À quoi sert une analyse de sensibilité ?", "options": ["À vérifier la robustesse du classement quand on change les coefficients", "À calculer la TVA", "À fixer le prix", "À choisir l'Incoterm"], "bonne": 0, "explication": "On fait varier les pondérations pour voir si le choix du marché reste le même."}
+    ]},
+    {"titre": "Chiffres, délais et pièges", "questions": [
+      {"q": "Marché actuel de 80 M€, croissance de 5 % par an. Marché dans 2 ans ?", "options": ["88,0 M€", "88,2 M€", "90,0 M€", "84,0 M€"], "bonne": 1, "explication": "80 × 1,05² = 80 × 1,1025 = 88,2 M€ (88,0 oublie les intérêts composés)."},
+      {"q": "Ventes de l'entreprise : 1,2 M€ ; marché : 60 M€. Part de marché ?", "options": ["0,2 %", "2 %", "5 %", "20 %"], "bonne": 1, "explication": "1,2 / 60 × 100 = 2 %."},
+      {"q": "On veut 250 questionnaires exploitables, avec un taux de réponse de 20 %. Combien en envoyer ?", "options": ["50", "250", "1 000", "1 250"], "bonne": 3, "explication": "250 / 0,20 = 1 250."},
+      {"q": "Marge d'erreur approximative (≈ 1/√n) pour un échantillon de 400 personnes ?", "options": ["± 2,5 points", "± 5 points", "± 10 points", "± 20 points"], "bonne": 1, "explication": "1/√400 = 1/20 = 0,05, soit ± 5 points environ."},
+      {"q": "Grille : Potentiel coef. 3 (note 4), Risque coef. 2 (note 3), Accès coef. 1 (note 5). Total pondéré ?", "options": ["12", "15", "23", "36"], "bonne": 2, "explication": "3×4 + 2×3 + 1×5 = 12 + 6 + 5 = 23. Moyenne 23/6 ≈ 3,83."},
+      {"q": "Piège : un pays obtient 23 sur une grille dont la somme des coefficients est 6. Sa moyenne sur 5 est :", "options": ["3,83", "4,60", "23", "5"], "bonne": 0, "explication": "23 / 6 ≈ 3,83 ; on divise le total par la somme des coefficients."},
+      {"q": "Combien de sources recouper au minimum pour valider une information importante ?", "options": ["1", "2", "5", "10"], "bonne": 1, "explication": "Recouper au moins deux sources indépendantes limite les erreurs."},
+      {"q": "Quelle étude donne la mesure statistique d'un phénomène ?", "options": ["Quantitative", "Qualitative", "Observation informelle", "Veille"], "bonne": 0, "explication": "Le quantitatif mesure sur un grand échantillon ; le qualitatif explique."},
+      {"q": "Marché actuel 50 M€ ; ventes de l'entreprise visées à 3 % dans 3 ans, croissance 0 %. Ventes visées ?", "options": ["0,15 M€", "1,5 M€", "15 M€", "3 M€"], "bonne": 1, "explication": "50 × 3 % = 1,5 M€."},
+      {"q": "Piège : une étude de 2015 sans source citée sur un marché volatil est :", "options": ["Une référence fiable", "Une source à écarter ou à actualiser", "Une source primaire", "Obligatoire"], "bonne": 1, "explication": "Une source ancienne ou non vérifiable doit être actualisée ou recoupée."}
+    ]},
+    {"titre": "Mises en situation", "questions": [
+      {"q": "Une PME de conserves de poisson hésite entre le Japon et le Chili. Que faire en premier ?", "options": ["Envoyer un conteneur", "Mener une étude documentaire (statistiques d'import, droits, normes)", "Ouvrir une filiale", "Embaucher un agent"], "bonne": 1, "explication": "On commence par le moins coûteux : documentaire puis terrain."},
+      {"q": "Un exportateur découvre en veille une nouvelle norme d'étiquetage sur un marché cible. Quelle veille ?", "options": ["Commerciale", "Juridique et réglementaire", "Technologique", "Aucune"], "bonne": 1, "explication": "Il s'agit d'une évolution de norme : veille juridique et réglementaire."},
+      {"q": "Pays A : 3×4 + 2×5 + 1×3 ; pays B : 3×5 + 2×2 + 1×4. Qui gagne ?", "options": ["A, 25 contre 23", "B, 25 contre 23", "Égalité", "B, 27 contre 25"], "bonne": 0, "explication": "A = 12 + 10 + 3 = 25 ; B = 15 + 4 + 4 = 23."},
+      {"q": "Le dirigeant refuse de payer une étude terrain. Quelle alternative ?", "options": ["Aucune décision", "Études documentaires gratuites et entretiens ciblés (salons, clients)", "Copier un concurrent", "Annuler l'export"], "bonne": 1, "explication": "Business France, douane, Trade Map donnent beaucoup à faible coût, complétés par quelques entretiens."},
+      {"q": "Un pays est très attractif mais sous embargo pour le produit. Que faire ?", "options": ["Le garder en tête de grille", "L'écarter (critère éliminatoire)", "Baisser son coefficient", "L'ignorer"], "bonne": 1, "explication": "Un embargo élimine le pays avant toute notation."},
+      {"q": "Pour comprendre pourquoi les consommateurs coréens refusent un emballage, quelle étude ?", "options": ["Qualitative (entretiens, focus group)", "Quantitative uniquement", "Documentaire uniquement", "Aucune"], "bonne": 0, "explication": "Comprendre des motivations : méthode qualitative."},
+      {"q": "Marché de 120 M€, croissance 6 %/an ; part visée 2 % dans 3 ans. Ventes visées (arrondies) ?", "options": ["2,4 M€", "2,86 M€", "3,6 M€", "7,2 M€"], "bonne": 1, "explication": "120 × 1,06³ = 142,92 M€ ; × 2 % = 2,86 M€ (2,4 M€ oublie la croissance)."},
+      {"q": "Après un changement de coefficients, le classement reste identique. Que conclure ?", "options": ["Le choix est robuste", "La grille est fausse", "Il faut tout refaire", "Aucune conclusion"], "bonne": 0, "explication": "C'est précisément le but de l'analyse de sensibilité."},
+      {"q": "Dans un rapport d'étude, où placer la recommandation principale ?", "options": ["Dans les annexes", "Dans la synthèse en tête et en conclusion", "Nulle part", "Seulement à l'oral"], "bonne": 1, "explication": "Le décideur lit d'abord la synthèse orientée décision."},
+      {"q": "Un acheteur potentiel risque de ne pas payer. Quel risque pays ?", "options": ["Risque commercial", "Risque de change", "Risque politique", "Risque climatique"], "bonne": 0, "explication": "Le défaut de l'acheteur est un risque commercial (assurable par Coface, par exemple)."}
+    ]}
+  ],
+  "cartes": [
+    {"q": "Définition de la veille ?", "r": "Surveillance organisée et continue de l'environnement pour décider."},
+    {"q": "5 types de veille ?", "r": "Commerciale, concurrentielle, technologique, juridique, environnementale."},
+    {"q": "Cycle de la veille ?", "r": "Cibler, collecter, analyser, diffuser, décider."},
+    {"q": "Source primaire ?", "r": "Information recueillie pour l'étude (enquête, entretien)."},
+    {"q": "Source secondaire ?", "r": "Information déjà publiée (statistiques, rapports)."},
+    {"q": "Que signifie PESTEL ?", "r": "Politique, Économique, Socioculturel, Technologique, Écologique, Légal."},
+    {"q": "4 risques pays ?", "r": "Politique, économique/transfert, commercial, change."},
+    {"q": "Qui produit des fiches pays ?", "r": "La Direction générale du Trésor, Business France, les CCI."},
+    {"q": "Où trouver les flux d'import-export ?", "r": "Trade Map, UN Comtrade, Eurostat."},
+    {"q": "Étude documentaire ?", "r": "Desk research : sources secondaires, rapide, peu coûteuse."},
+    {"q": "Étude qualitative ?", "r": "Comprendre les motivations : entretiens, focus group."},
+    {"q": "Étude quantitative ?", "r": "Mesurer sur un grand échantillon : questionnaire, sondage."},
+    {"q": "Part de marché ?", "r": "Ventes de l'entreprise / ventes du marché × 100."},
+    {"q": "Marché futur ?", "r": "Marché actuel × (1 + taux)ⁿ."},
+    {"q": "Marge d'erreur approchée ?", "r": "≈ 1/√n (p = 50 %, seuil de 95 %)."},
+    {"q": "Questionnaires à envoyer ?", "r": "Réponses souhaitées / taux de réponse."},
+    {"q": "Critère éliminatoire ?", "r": "Critère qui écarte un pays sans notation (embargo…)."},
+    {"q": "Total pondéré ?", "r": "Σ (note × coefficient)."},
+    {"q": "Analyse de sensibilité ?", "r": "Faire varier les coefficients pour tester la robustesse du choix."},
+    {"q": "Structure d'un rapport d'étude ?", "r": "Synthèse, objectifs, méthode, résultats, recommandations, annexes."}
+  ],
+  "carteMentale": {"centre": "Veille et étude de marché", "branches": [
+    {"titre": "La veille", "items": [{"t": "Types de veille", "sous": ["Commerciale", "Concurrentielle", "Juridique", "Technologique"]}, {"t": "Cycle", "sous": ["Cibler", "Collecter", "Analyser", "Diffuser"]}]},
+    {"titre": "Les sources", "items": [{"t": "Primaires", "sous": ["Enquête", "Entretien"]}, {"t": "Secondaires", "sous": ["Business France", "Trade Map", "Douane"]}, "Recouper 2 sources"]},
+    {"titre": "Diagnostic pays", "items": [{"t": "PESTEL", "sous": ["Politique", "Économique", "Légal"]}, {"t": "Risque pays", "sous": ["Politique", "Commercial", "Change"]}]},
+    {"titre": "Étude de marché", "items": [{"t": "Documentaire", "sous": ["Rapide", "Peu coûteuse"]}, {"t": "Terrain", "sous": ["Qualitatif", "Quantitatif"]}, "Part de marché"]},
+    {"titre": "Choix des marchés", "items": [{"t": "Critères éliminatoires", "sous": []}, {"t": "Grille pondérée", "sous": ["Σ note × coef.", "Moyenne"]}, "Analyse de sensibilité"]},
+    {"titre": "Présenter", "items": [{"t": "Rapport", "sous": ["Synthèse", "Résultats", "Recommandations"]}, "Orienté décision"]}
+  ]},
+  "redaction": [
+    {
+      "titre": "Exercice 1 : choisir un marché cible",
+      "enonce": "La **SAS Savonnerie du Mistral** (Marseille, savons naturels, 4 M€ de CA) veut exporter. Trois pays sont pré-sélectionnés. Notes de 1 à 5 :\n\n| Critère | Coef. | Pologne | Maroc | Vietnam |\n|---|---|---|---|---|\n| Potentiel de marché | 4 | 4 | 3 | 5 |\n| Croissance | 3 | 3 | 4 | 4 |\n| Accessibilité douanière | 3 | 5 | 4 | 2 |\n| Risque pays | 2 | 4 | 3 | 2 |\n| Intensité concurrentielle (5 = faible) | 3 | 2 | 3 | 2 |\n\n1. Calcule le total pondéré et la moyenne de chaque pays.\n2. Classe les pays et recommande un marché.\n3. Le coefficient du risque pays passe à 4. Refais le calcul et conclus.",
+      "attendus": ["Total pondéré par pays", "Division par la somme des coefficients (15)", "Classement et recommandation", "Analyse de sensibilité (somme des coefficients 17)"],
+      "corrige": "**1. Totaux** (somme des coefficients = 4 + 3 + 3 + 2 + 3 = 15)\n\n- Pologne : 4×4 + 3×3 + 3×5 + 2×4 + 3×2 = 16 + 9 + 15 + 8 + 6 = **54**, soit 54/15 = **3,60**.\n- Maroc : 4×3 + 3×4 + 3×4 + 2×3 + 3×3 = 12 + 12 + 12 + 6 + 9 = **51**, soit **3,40**.\n- Vietnam : 4×5 + 3×4 + 3×2 + 2×2 + 3×2 = 20 + 12 + 6 + 4 + 6 = **48**, soit **3,20**.\n\n**2. Classement** : 1. Pologne (3,60) ; 2. Maroc (3,40) ; 3. Vietnam (3,20). Recommandation : la Pologne, marché proche, accessible (UE, pas de droits) et peu risqué ; le Maroc en second choix.\n\n**3. Sensibilité** (coefficient du risque = 4, somme = 17)\n\n- Pologne : 54 + 2×4 = **62**, soit 3,65.\n- Maroc : 51 + 2×3 = **57**, soit 3,35.\n- Vietnam : 48 + 2×2 = **52**, soit 3,06.\n\nLe classement ne change pas : le choix de la Pologne est **robuste**."
+    },
+    {
+      "titre": "Exercice 2 : quantifier le marché",
+      "enonce": "La société **Aroma Bio** (cosmétiques bio) étudie le marché allemand. Données documentaires (Eurostat, étude Business France) : importations de cosmétiques bio : **120 M€** cette année, croissance annuelle **6 %**. Objectif : **2 %** de part de marché dans 3 ans. Le principal concurrent vend 9 M€ actuellement.\n\n1. Calcule le marché dans 3 ans.\n2. Calcule le chiffre d'affaires visé.\n3. Quelle est la part de marché actuelle du concurrent ?\n4. Cet objectif est-il réaliste pour une PME ? Argumente.",
+      "attendus": ["Intérêts composés (1,06³)", "Ventes visées = marché futur × 2 %", "Part du concurrent = 9/120", "Argumentation prudente avec limites"],
+      "corrige": "**1.** Marché futur = 120 × 1,06³ = 120 × 1,191016 = **142,92 M€**.\n\n**2.** CA visé = 142,92 × 2 % = **2,86 M€**.\n\n**3.** Part du concurrent = 9 / 120 × 100 = **7,5 %**.\n\n**4.** Objectif cohérent : 2 % représente moins du tiers de la part du leader ; mais la PME doit financer la distribution, les normes (étiquetage, certification bio) et la promotion ; l'objectif suppose des distributeurs identifiés. Recommandation : tester le marché avec un ou deux distributeurs avant d'engager davantage."
+    },
+    {
+      "titre": "Exercice 3 : budgéter une étude de terrain",
+      "enonce": "La société **Aroma Bio** décide de compléter l'étude par une enquête en ligne auprès de **300 distributeurs et consommateurs** allemands. Le taux de réponse attendu est de **20 %**. Le coût est de **8 €** par réponse exploitable, plus **1 200 €** de pilotage fixe.\n\n1. Combien de questionnaires envoyer ?\n2. Calcule le coût total et le coût par répondant.\n3. Estime la marge d'erreur de l'échantillon (p = 50 %, seuil de 95 %).\n4. Cite deux limites de cette enquête.",
+      "attendus": ["300 / 0,20 = 1 500", "Coût total 3 600 €", "Coût par répondant 12 €", "Marge ± 5,7 points", "Deux limites argumentées"],
+      "corrige": "**1.** Envois = 300 / 0,20 = **1 500 questionnaires**.\n\n**2.** Coût variable = 300 × 8 = 2 400 € ; coût total = 2 400 + 1 200 = **3 600 €** ; coût par répondant = 3 600 / 300 = **12 €**.\n\n**3.** Marge = 1,96 × √(0,5 × 0,5 / 300) = 1,96 × 0,02887 = 0,0566, soit **± 5,7 points** (approximation 1/√300 ≈ 5,8 points).\n\n**4.** Limites : biais d'auto-sélection (seuls les motivés répondent), langue et traduction du questionnaire, échantillon non représentatif si la base d'adresses est mal choisie."
+    }
+  ]
+}
