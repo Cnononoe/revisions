@@ -94,5 +94,21 @@
   "resume": "Politique budgétaire, politique monétaire, chômage, inflation et arbitrages du policy-mix.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "eco-s3-mondialisation-20261130",
+  "matiere": "eco-s3",
+  "titre": "Mondialisation et commerce international",
+  "resume": "Échanges internationaux, théories du commerce, balance des paiements, taux de change et Union européenne.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "fin-s3-sig-caf-20261130",
+  "matiere": "fin-s3",
+  "titre": "Soldes intermédiaires de gestion et CAF",
+  "resume": "Les SIG, leurs retraitements, la capacité d'autofinancement (méthodes additive et soustractive) et l'autofinancement.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]

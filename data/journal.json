@@ -88,5 +88,15 @@
   "date": "2026-11-30",
   "action": "demande",
   "detail": "Droit du travail (Environnement juridique) : nouvelle série « Chiffres, délais et pièges (n° 1) », 10 questions"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "Mondialisation et commerce international (Économie) : 6 chapitres, 30 questions"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière) : 6 chapitres, 30 questions"
  }
 ]
