@@ -320,6 +320,121 @@
      "explication": "2,5 jours par mois de travail effectif : 5 × 2,5 = 12,5, arrondi au nombre supérieur, soit 13 jours."
     }
    ]
+  },
+  {
+   "titre": "Mini cas pratiques (n° 2)",
+   "questions": [
+    {
+     "q": "Un salarié à temps partiel travaille 25 h par semaine, selon un contrat écrit. Sans accord particulier, l'employeur peut-il lui imposer 4 h complémentaires dans la semaine ?",
+     "options": [
+      "Oui, sans limite",
+      "Non : le plafond est de 10 % de la durée contractuelle, soit 2,5 h",
+      "Oui, dans la limite de 8 h",
+      "Non : le temps partiel interdit toute heure complémentaire"
+     ],
+     "bonne": 1,
+     "explication": "Les heures complémentaires sont limitées à 10 % de la durée contractuelle (1/3 si un accord le prévoit). 10 % de 25 h donne 2,5 h ; les heures au-delà sont des heures supplémentaires."
+    },
+    {
+     "q": "Un salarié constate une fuite de gaz grave et imminente dans l'atelier. Il quitte son poste sans attendre l'accord de son employeur. Quelle est la qualification ?",
+     "options": [
+      "Faute grave : il a quitté son poste sans autorisation",
+      "Absence injustifiée : il doit obtenir l'accord de l'employeur",
+      "Exercice du droit de retrait : il doit seulement informer l'employeur sans délai",
+      "Congé exceptionnel à déduire des congés payés"
+     ],
+     "bonne": 2,
+     "explication": "Le droit de retrait est ouvert en cas de danger grave et imminent. Le salarié doit informer l'employeur sans délai, mais il n'a pas besoin de son accord."
+    },
+    {
+     "q": "Le 1er décembre 2026, une salariée réclame des salaires impayés dus depuis octobre 2022. Que peut-elle obtenir ?",
+     "options": [
+      "Seulement les sommes dues depuis décembre 2023 environ : les plus anciennes sont prescrites",
+      "Toutes les sommes depuis octobre 2022, car le délai est de 5 ans",
+      "Toutes les sommes, car la prescription ne joue pas pour les salaires",
+      "Seulement les sommes de l'année 2026"
+     ],
+     "bonne": 0,
+     "explication": "L'action en paiement des salaires se prescrit par 3 ans. En décembre 2026, seuls les salaires dus après décembre 2023 peuvent encore être réclamés."
+    },
+    {
+     "q": "Un salarié signe un reçu pour solde de tout compte le 1er mars 2026, sans réserve. Jusqu'à quand peut-il contester les sommes reçues ?",
+     "options": [
+      "15 jours après la signature",
+      "Il ne peut plus jamais les contester",
+      "Jusqu'au 1er mars 2026 uniquement",
+      "Pendant 6 mois après la signature"
+     ],
+     "bonne": 3,
+     "explication": "Le reçu pour solde de tout compte n'est libératoire qu'après 6 mois : pendant ce délai, le salarié peut contester les sommes versées."
+    },
+    {
+     "q": "Un salarié en arrêt de travail pour maladie démissionne le 10 avril avec un préavis d'un mois. Son préavis est-il suspendu par l'arrêt ?",
+     "options": [
+      "Oui, il est suspendu jusqu'à la reprise du travail",
+      "Non : la maladie ne suspend pas le préavis de démission, qui court pendant l'arrêt",
+      "Non préavis : pendant un arrêt, la démission prend effet immédiatement",
+      "Oui, mais seulement après 30 jours d'arrêt"
+     ],
+     "bonne": 1,
+     "explication": "La démission est un acte du salarié : le préavis, prévu par le contrat, la convention ou les usages, n'est pas suspendu par la maladie."
+    },
+    {
+     "q": "Une salariée a acquis 25 jours ouvrables de congés payés. Elle les prend entre le 1er mai et le 31 octobre. Combien de jours doivent être pris d'affilée au minimum ?",
+     "options": [
+      "6 jours",
+      "10 jours",
+      "12 jours",
+      "24 jours"
+     ],
+     "bonne": 2,
+     "explication": "Pour les congés pris entre le 1er mai et le 31 octobre, au moins 12 jours doivent être pris de manière continue. Les dates sont fixées par l'employeur après avis du CSE."
+    },
+    {
+     "q": "Une rupture conventionnelle est signée le 2 mars. Quelle autorité homologue la convention, et dans quel délai ?",
+     "options": [
+      "La DREETS, dans 15 jours",
+      "Le conseil de prud'hommes, dans 1 mois",
+      "L'inspecteur du travail, immédiatement",
+      "Le CSE, dans 8 jours"
+     ],
+     "bonne": 0,
+     "explication": "Après le délai de rétractation de 15 jours calendaires, la DREETS dispose de 15 jours pour homologuer la convention. Le juge n'intervient qu'en cas de contestation."
+    },
+    {
+     "q": "Une entreprise supprime 3 postes pour sauvegarder sa compétitivité, sans faute des salariés concernés. Quelle est la qualification de ces licenciements ?",
+     "options": [
+      "Licenciements pour motif personnel fondés sur une insuffisance professionnelle",
+      "Licenciements pour faute grave",
+      "Licenciements économiques : motif non inhérent à la personne, réorganisation pour sauvegarder la compétitivité",
+      "Licenciements nuls, car l'entreprise n'a pas de difficultés financières"
+     ],
+     "bonne": 2,
+     "explication": "Le licenciement économique repose sur un motif non inhérent à la personne : difficultés économiques, mutations technologiques, réorganisation pour sauvegarder la compétitivité ou cessation d'activité. Il n'exige pas de difficultés financières."
+    },
+    {
+     "q": "Une entreprise de travail temporaire met un intérimaire à disposition d'une entreprise utilisatrice. Quels contrats sont conclus ?",
+     "options": [
+      "Un seul contrat de travail avec l'entreprise utilisatrice",
+      "Un contrat de mise à disposition entre l'ETT et l'utilisatrice, et un contrat de mission entre l'ETT et l'intérimaire",
+      "Un CDI conclu directement avec l'entreprise utilisatrice",
+      "Un contrat d'apprentissage entre l'ETT et l'intérimaire"
+     ],
+     "bonne": 1,
+     "explication": "Le CTT repose sur deux contrats : le contrat de mise à disposition (ETT et utilisatrice) et le contrat de mission (ETT et salarié). Le contrat de mission suit les règles du CDD."
+    },
+    {
+     "q": "Un salarié finit son service à 23 h et doit reprendre à 7 h le lendemain. L'employeur peut-il organiser ce planning ?",
+     "options": [
+      "Oui, 8 h de repos suffisent",
+      "Non : il faut 11 h de repos consécutif entre deux journées de travail",
+      "Oui, si le salarié l'accepte par écrit",
+      "Non : il faut 24 h de repos entre deux journées"
+     ],
+     "bonne": 1,
+     "explication": "Le repos quotidien minimum est de 11 h consécutives entre deux journées de travail. Ici, 8 h seulement sont respectées : le planning est irrégulier, même avec l'accord du salarié."
+    }
+   ]
   }
  ],
  "cartes": [
@@ -395,5 +510,5 @@
    "corrigeHtml": "<ol><li><b>Faute grave</b> : son maintien est impossible, et elle part sans préavis ni indemnité. Pas de faute lourde, car aucune intention de nuire n'est prouvée.</li><li>Agir dans les <b>2 mois</b> ; mise à pied conservatoire possible. Convocation en LRAR, puis <b>5 jours ouvrables</b> minimum avant l'entretien.</li><li>Lettre en <b>LRAR</b> envoyée entre <b>2 jours ouvrables et 1 mois</b> après l'entretien, avec des motifs précis.</li><li>Si les délais ne sont pas respectés : licenciement irrégulier, <b>1 mois</b> de salaire maximum. Si la faute est prescrite : licenciement injustifié, <b>0,5 à 20 mois</b> de salaire.</li></ol>"
   }
  ],
- "enrichi": "2026-11-29"
+ "enrichi": "2026-11-30"
 }
