@@ -194,13 +194,13 @@ function etatNote(full){const e=S.etat;if(!e)return '';if(e.ok===false)return `<
 /* ---------- accueil ---------- */
 let semF=null;
 function vHome(){
- const sems=[...new Set(S.matieres.map(m=>m.sem))];if(!sems.includes(semF))semF=sems[0];
+ const sems=[...new Set(S.matieres.map(m=>m.sem))];if(!sems.includes(semF))semF=LS.get('rev_sem')||sems[0];if(!sems.includes(semF))semF=sems[0];
  const ms=S.matieres.filter(m=>m.sem===semF);
  app.innerHTML=`<h1>Mes matières</h1>${etatNote()}<a class="card crow" href="#jour" style="text-decoration:none;color:inherit"><div><h3>Séance du jour${streak()?` · 🔥 ${streak()} jour${streak()>1?'s':''} d’affilée`:''}</h3><span class="meta">20 questions mélangées : tes erreurs, tes « à revoir », puis les cours les moins maîtrisés et ceux dont l’éval approche.</span></div><span class="btn pri">Lancer →</span></a><p class="lead">BUT GEA, parcours GC2F, 2e année en alternance. Dépose les photos d’un cours dans ton dépôt privé : l’agent École crée la fiche, le cours, les quiz et les sujets, et ils apparaissent ici.</p>
  <div class="chips">${sems.map(s=>`<button class="chip${s===semF?' on':''}" data-sem="${esc(s)}">${esc(s)}</button>`).join('')}</div>
  <div class="grid">${ms.map(m=>{const cs=S.catalogue.filter(c=>c.matiere===m.id);const mm=cs.length?Math.round(cs.reduce((a,c)=>a+masteryOf(getProg(c.id)),0)/cs.length):0;
   return `<a class="mcard" href="#m/${esc(m.id)}" style="--c:${COL[m.c]||'#16171b'}"><span class="meta">${esc(m.sem)}</span><h3>${esc(m.nom)}</h3><span class="meta">${cs.length?cs.length+' cours · maîtrise '+mm+' %':'Aucun cours pour l’instant'}</span>${evalBadge(m.id)?'<div style="margin-top:6px">'+evalBadge(m.id)+'</div>':''}<div class="gauge"><i style="width:${mm}%"></i></div></a>`}).join('')}</div>`;
- app.querySelectorAll('[data-sem]').forEach(b=>b.onclick=()=>{semF=b.dataset.sem;vHome()});
+ app.querySelectorAll('[data-sem]').forEach(b=>b.onclick=()=>{semF=b.dataset.sem;LS.set('rev_sem',semF);vHome()});
 }
 function vMatiere(id){
  const m=mat(id);const cs=S.catalogue.filter(c=>c.matiere===id);
@@ -430,7 +430,8 @@ function planHtml(cs,progs,ev){
 /* ---------- séance du jour ---------- */
 async function vJour(){
  app.innerHTML='<h1>Séance du jour</h1><p class="lead">Je prépare ta séance…</p>';
- const cs=(await Promise.all(S.catalogue.map(e=>getCourse(e.id)))).filter(Boolean);
+ const ci=LS.get('rev_sem')==='BTS CI';
+ const cs=(await Promise.all(S.catalogue.filter(e=>String(e.matiere).startsWith('ci-')===ci).map(e=>getCourse(e.id)))).filter(Boolean);
  const ev=getEvals();const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
  const N=20,out=[],seen=new Set();
  const add=(c,k)=>{const id=c.id+':'+k;if(seen.has(id)||out.length>=N)return;const [sk,qi]=k.split('-');const s=(c.quiz||[])[+String(sk).slice(1)];const q=s&&s.questions[+qi];if(!q)return;seen.add(id);out.push({...q,k,cid:c.id,ctitre:c.titre})};
@@ -602,7 +603,7 @@ function route(){
  document.querySelectorAll('header .nv').forEach(n=>n.classList.toggle('on',n.dataset.n===a||((a==='m'||a==='c')&&n.dataset.n==='home')));
  app.style.removeProperty('--c');if(a!=='c'||(S.play&&S.play.c.id!==b))S.play=null;
  const done=r=>Promise.resolve(r).catch(()=>{app.innerHTML='<p class="empty">Un problème est survenu.</p><a class="btn" href="#home">Retour</a>'});
- if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='jour')done(vJour());else if(a==='r')done(vSearch(b));else if(a==='add')vAdd();else vHome();
+ if(a==='m'&&b)vMatiere(b);else if(a==='c'&&b)done(vCourse(b,cc||'fiche'));else if(a==='suivi')vSuivi();else if(a==='jour')done(vJour());else if(a==='ci'){LS.set('rev_sem','BTS CI');semF='BTS CI';location.hash='#home';return}else if(a==='r')done(vSearch(b));else if(a==='add')vAdd();else vHome();
  window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',route);

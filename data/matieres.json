@@ -94,5 +94,41 @@
   "nom": "Anglais",
   "sem": "S4",
   "c": "b"
+ },
+ {
+  "id": "ci-operations",
+  "nom": "Opérations internationales",
+  "sem": "BTS CI",
+  "c": "b"
+ },
+ {
+  "id": "ci-developpement",
+  "nom": "Développement commercial international",
+  "sem": "BTS CI",
+  "c": "g"
+ },
+ {
+  "id": "ci-relation",
+  "nom": "Relation commerciale interculturelle",
+  "sem": "BTS CI",
+  "c": "o"
+ },
+ {
+  "id": "ci-cejm",
+  "nom": "Culture économique, juridique et managériale (CEJM)",
+  "sem": "BTS CI",
+  "c": "v"
+ },
+ {
+  "id": "ci-cg",
+  "nom": "Culture générale et expression",
+  "sem": "BTS CI",
+  "c": "k"
+ },
+ {
+  "id": "ci-langues",
+  "nom": "Langues vivantes",
+  "sem": "BTS CI",
+  "c": "t"
  }
 ]
