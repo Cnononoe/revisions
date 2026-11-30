@@ -113,5 +113,15 @@
   "date": "2026-11-30",
   "action": "nouveau cours",
   "detail": "Analyse financière : exercices corrigés (Analyse financière) : 4 chapitres, 30 questions, 6 exercices chiffrés vérifiés"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "La TVA : principes et champ d'application (Fiscalité) : 6 chapitres, 30 questions, 3 exercices chiffrés"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "La TVA : déductions et déclarations (Fiscalité) : 5 chapitres, 30 questions, 3 exercices chiffrés"
  }
 ]

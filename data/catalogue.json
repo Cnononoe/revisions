@@ -134,5 +134,21 @@
   "resume": "Six exercices chiffrés corrigés pas à pas (SIG, CAF, bilan fonctionnel, ratios, diagnostic, effet de levier), le formulaire complet et les pièges de l'éval.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "fisca-s3-tva-principes-20261130",
+  "matiere": "fisca-s3",
+  "titre": "La TVA : principes et champ d'application",
+  "resume": "Principe de la TVA, opérations imposables, exonérations, territorialité, fait générateur, exigibilité, base d'imposition et taux.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "fisca-s3-tva-declarations-20261130",
+  "matiere": "fisca-s3",
+  "titre": "La TVA : déductions et déclarations",
+  "resume": "TVA déductible, exclusions, coefficient de déduction, régimes d'imposition, CA3 et calcul de la TVA à payer.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
