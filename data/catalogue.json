@@ -261,5 +261,21 @@
   "resume": "Risques commerciaux, politiques, de transport et de change ; assurance-crédit, Bpifrance Assurance Export, change à terme, options, avance en devises.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-douane-20261130",
+  "matiere": "ci-operations",
+  "titre": "Le dédouanement et la réglementation douanière",
+  "resume": "Espèce tarifaire (SH/NC/TARIC), origine, valeur en douane, DAU, droits et taxes, régimes douaniers, OEA, TVA à l'importation et autoliquidation.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-transport-logistique-20261130",
+  "matiere": "ci-operations",
+  "titre": "Le transport et la logistique internationale",
+  "resume": "Modes de transport, documents (connaissement, LTA, CMR), conteneurs, commissionnaire de transport, assurance transport, calcul de fret et cotation.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
