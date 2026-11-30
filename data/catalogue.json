@@ -277,5 +277,21 @@
   "resume": "Modes de transport, documents (connaissement, LTA, CMR), conteneurs, commissionnaire de transport, assurance transport, calcul de fret et cotation.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-tva-internationale-20261130",
+  "matiere": "ci-operations",
+  "titre": "La TVA dans les échanges internationaux",
+  "resume": "Livraisons et acquisitions intracommunautaires, exportations, importations, prestations de services, mentions sur facture, preuves, état récapitulatif et calculs de TVA.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-langues-anglais-commercial-20261130",
+  "matiere": "ci-langues",
+  "titre": "Anglais commercial international",
+  "resume": "Vocabulaire du commerce international, correspondance commerciale, négociation, téléphone et faux amis.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]

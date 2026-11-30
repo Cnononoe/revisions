@@ -1,0 +1,150 @@
+{
+  "id": "ci-langues-anglais-commercial-20261130",
+  "matiere": "ci-langues",
+  "titre": "Anglais commercial international",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "Vocabulaire du commerce international (Incoterms, paiement, transport, douane), correspondance commerciale, négociation, téléphone et faux amis.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. Vocabulaire : Incoterms, vente et prix",
+      "contenu": "### Les acteurs\n| English | Français |\n|---|---|\n| **seller / supplier / exporter** | vendeur / fournisseur / exportateur |\n| **buyer / customer / importer** | acheteur / client / importateur |\n| **freight forwarder** | commissionnaire de transport |\n| **carrier** | transporteur |\n| **shipper / consignor** | expéditeur |\n| **consignee** | destinataire |\n| **customs broker** | commissionnaire en douane |\n\n### Le prix et la vente\n- **quotation / quote** : devis, cotation ; **price list** : tarif ; **pro forma invoice** : facture pro forma.\n- **discount** : remise ; **rebate** : ristourne ; **VAT-exclusive / excluding VAT** : hors taxes.\n- **lead time** : délai de livraison ; **delivery date** : date de livraison ; **minimum order quantity (MOQ)** : quantité minimale de commande.\n- **terms and conditions** : conditions générales ; **warranty** : garantie.\n\n### Les Incoterms en anglais\nIncoterm = *International Commercial Term*. Exemples : **EXW** *Ex Works*, **FCA** *Free Carrier*, **CPT** *Carriage Paid To*, **CIP** *Carriage and Insurance Paid to*, **DAP** *Delivered at Place*, **DPU** *Delivered at Place Unloaded*, **DDP** *Delivered Duty Paid*, **FAS** *Free Alongside Ship*, **FOB** *Free On Board*, **CFR** *Cost and Freight*, **CIF** *Cost, Insurance and Freight*.\n\nPhrases utiles : « The price is quoted **FOB Le Havre** » ; « Risk passes to the buyer **once the goods are loaded on board** » ; « Under **DDP**, the seller bears all costs, including **import duties** »."
+    },
+    {
+      "titre": "2. Vocabulaire : paiement, transport et douane",
+      "contenu": "### Paiement\n| English | Français |\n|---|---|\n| **letter of credit (L/C)** | crédit documentaire |\n| **irrevocable / confirmed L/C** | irrévocable / confirmé |\n| **issuing bank** | banque émettrice |\n| **advising / confirming bank** | banque notificatrice / confirmante |\n| **applicant** | donneur d'ordre (acheteur) |\n| **beneficiary** | bénéficiaire (vendeur) |\n| **documentary collection** | remise documentaire |\n| **open account** | compte ouvert |\n| **advance payment / down payment** | paiement d'avance / acompte |\n| **bank transfer / wire transfer** | virement |\n| **bill of exchange / draft** | lettre de change, traite |\n| **outstanding / overdue** | impayé / en retard |\n| **remittance** | règlement, remise de fonds |\n\n### Transport\n- **bill of lading (B/L)** : connaissement ; **air waybill (AWB)** : lettre de transport aérien ; **CMR** : lettre de voiture routière ; **packing list** : liste de colisage.\n- **container** : conteneur ; **FCL** *full container load* ; **LCL** *less than container load* ; **pallet** : palette ; **freight** : fret ; **shipment** : expédition ; **to ship / to dispatch** : expédier ; **tracking** : suivi.\n\n### Douane\n- **customs clearance** : dédouanement ; **customs duty** : droit de douane ; **customs declaration** : déclaration en douane ; **tariff** : tarif douanier ; **certificate of origin** : certificat d'origine ; **bonded warehouse** : entrepôt sous douane ; **import / export licence** : licence d'importation / exportation ; **embargo**, **quota**.\n\n### Phrases utiles\n- « Payment will be made by **irrevocable letter of credit** payable at sight. »\n- « The goods are **held at customs** pending the certificate of origin. »\n- « Please find the **packing list** and the **bill of lading** attached. »"
+    },
+    {
+      "titre": "3. La correspondance commerciale : structure et registre",
+      "contenu": "### Structure d'une lettre ou d'un e-mail\n1. **Objet** (*Subject: Enquiry about …*) ;\n2. **Salutation** : *Dear Sir or Madam* ou *Dear Mr / Ms Smith* ;\n3. **Introduction** : motif et référence (*Further to your email of 12 May…*) ;\n4. **Corps** : un paragraphe par idée ;\n5. **Conclusion** et action attendue ;\n6. **Formule de politesse** et signature.\n\n### Formules finales\n| Salutation | Fin (britannique) | Fin (américain) |\n|---|---|---|\n| *Dear Sir or Madam* | **Yours faithfully** | Sincerely |\n| *Dear Mr Brown* | **Yours sincerely** | Sincerely |\n\nFormules informelles entre habitués : *Best regards*, *Kind regards*.\n\n### Registre\n- Courtois, clair, concis ; voix active ; pas de contractions dans un courrier formel (*we are* plutôt que *we're*).\n- Politesse par le **conditionnel et les modaux** : *Could you…?*, *We would be grateful if you could…*, *I was wondering whether…*.\n- Dates : *12 May 2027* (GB) ou *May 12, 2027* (US) ; montants : *€ 12,500.00*.\n\n### Phrases d'ouverture utiles\n- *We are writing to enquire about…* ; *Further to our phone conversation…* ; *With reference to your advertisement…* ; *Thank you for your letter of…*.\n\n### Phrases de clôture\n- *We look forward to hearing from you.* ; *Please do not hesitate to contact us.* ; *We would appreciate a prompt reply.*"
+    },
+    {
+      "titre": "4. Les cinq courriers : inquiry, offer, order, complaint, reminder",
+      "contenu": "### 1. Inquiry (demande de renseignements)\nContenu : qui je suis, ce que je veux, quelles informations.\n- *We are a French importer of organic cosmetics and would like to know your **prices**, **minimum order**, **lead time** and **terms of payment**.*\n\n### 2. Offer / quotation (offre)\nRépond point par point, précise validité et conditions.\n- *Thank you for your inquiry of 3 June. We are pleased to quote **EUR 18.50 per unit, FCA Lyon**, for orders of 1,000 units or more. This offer is **valid until 30 June**. **Payment**: 30% in advance, balance by **irrevocable L/C**.*\n\n### 3. Order (commande)\nRéférences, quantités, prix, livraison, paiement.\n- *We **are pleased to place an order** for 2,000 units, ref. AX-45, at EUR 18.50 each. **Delivery** is required by 15 September at the latest. Please **confirm** by return.*\n\n### 4. Complaint (réclamation)\nFaits, conséquences, solution demandée, ton ferme mais poli.\n- *We **regret to inform you** that the goods delivered on 2 October were **damaged** / **do not correspond to** our order. We would be grateful if you could **send replacements** or **issue a credit note**.*\n- Réponse à une réclamation : *We **sincerely apologise for the inconvenience** and will **replace** the goods free of charge.*\n\n### 5. Reminder (relance de paiement)\nTrois niveaux : rappel aimable, rappel ferme, mise en demeure.\n- *We would like to **remind you** that invoice no. 2045 of EUR 12,000 is **now overdue**. We would appreciate your **prompt settlement**.*\n- Ferme : *Unless we receive payment **within 8 days**, we will be obliged to take **legal action**.*\n\n### Mots de liaison\n*Firstly / Secondly / Finally* ; *however* ; *therefore* ; *in addition* ; *as a result*."
+    },
+    {
+      "titre": "5. Négociation et appel téléphonique",
+      "contenu": "### Négocier\n| Fonction | Expressions |\n|---|---|\n| Proposer | *We can offer you…* ; *What if we…?* |\n| Demander une concession | *Could you do better on the price?* ; *Would you consider a 5% discount?* |\n| Conditionner | *If you order 5,000 units, we can offer a 7% discount.* (**first conditional**) |\n| Refuser poliment | *I'm afraid we can't go below EUR 15.* |\n| Contre-proposer | *How about meeting halfway?* |\n| Conclure | *That sounds fair.* ; *We have a deal.* ; *Let's put that in writing.* |\n\n### Grammaire utile\n- **First conditional** : *If you pay within 10 days, we will grant a 2% discount.*\n- **Second conditional** (hypothèse, politesse) : *If you increased the volume, we could lower the price.*\n- **Modaux** : *could, would, might* adoucissent la demande.\n\n### Téléphone\n- Se présenter : *Good morning, this is Léa Martin from Vinéa. **Could I speak to** Mr Brown, please?*\n- Demander de patienter : *Could you **hold the line**?* ; *I'll put you through.*\n- Faire répéter : *Could you **repeat** that, please?* ; *Could you **spell** that for me?*\n- Laisser un message : *Could you **take a message**?* ; *Could you ask him to **call me back**?*\n- Confirmer : *Let me **sum up**.* ; *I'll **send you a confirmation by email**.*\n- Conclure : *Thank you for your help. Goodbye.*\n\nÉpeler : A = Alpha, B = Bravo… ; nombres : *15* (fifteen) / *50* (fifty), à bien distinguer à l'oral."
+    },
+    {
+      "titre": "6. Faux amis et erreurs fréquentes",
+      "contenu": "### Faux amis à connaître\n| Mot anglais | Sens réel | À ne pas confondre avec |\n|---|---|---|\n| **actually** | en fait | actuellement = **currently** |\n| **eventually** | finalement | éventuellement = **possibly** |\n| **sensible** | raisonnable | sensible = **sensitive** |\n| **to attend** | assister à | attendre = **to wait for** |\n| **library** | bibliothèque | librairie = **bookshop** |\n| **demand** | demande (marché) | demander = **to ask** |\n| **to pretend** | faire semblant | prétendre = **to claim** |\n| **lecture** | cours magistral | lecture = **reading** |\n| **location** | emplacement | location = **rental / hire** |\n| **delay** | retard | délai = **lead time / deadline** |\n| **to assist** | aider | assister à = **to attend** |\n| **fabric** | tissu | fabrique = **factory** |\n| **commodity** | matière première, produit de base | commodité = **convenience** |\n| **to support** | soutenir | supporter = **to bear / put up with** |\n| **agenda** | ordre du jour | agenda = **diary** |\n| **conference** | congrès, conférence | |\n\n### Erreurs fréquentes\n- *I am agree* → **I agree**.\n- *We have a meeting the Monday* → **on Monday**.\n- *Informations* → **information** (indénombrable) ; *advices* → **advice** ; *a staff* → **staff**.\n- *Since 3 years* → **for 3 years** (durée) / **since 2024** (point de départ).\n- *The goods are* (pluriel) mais *the equipment is* (indénombrable).\n- *Economic* (relatif à l'économie) vs *economical* (économique, bon marché).\n- *Please send me **informations about**…* → *information on / about*.\n- Registre : *I want* → *We would like* ; *Tell me* → *Could you let us know*."
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Lire la **consigne** : destinataire, but, ton", "**Plan** : objet, intro, corps, conclusion", "Registre **formel**, pas de contractions", "Relire : accords, **information** invariable"]},
+    {"titre": "Les acteurs", "couleur": "b", "points": ["**consignee** = destinataire", "**shipper** = expéditeur", "**freight forwarder** = commissionnaire", "**carrier** = transporteur"]},
+    {"titre": "Prix et vente", "couleur": "b", "points": ["**quotation** = devis", "**discount** = remise ; **rebate** = ristourne", "**lead time** = délai de livraison", "**MOQ** = quantité minimale"]},
+    {"titre": "Incoterms", "couleur": "g", "points": ["**FOB** Free On Board", "**CIF** Cost, Insurance and Freight", "**DAP** Delivered at Place", "**DDP** Delivered Duty Paid", "**EXW** Ex Works"]},
+    {"titre": "Paiement", "couleur": "g", "points": ["**L/C** = crédit documentaire", "**applicant** = acheteur ; **beneficiary** = vendeur", "**bank transfer** = virement", "**overdue** = en retard"]},
+    {"titre": "Transport", "couleur": "o", "points": ["**bill of lading** = connaissement", "**air waybill** = LTA", "**packing list** = colisage", "**FCL / LCL**"]},
+    {"titre": "Douane", "couleur": "o", "points": ["**customs clearance** = dédouanement", "**duty** = droit", "**certificate of origin**", "**bonded warehouse**"]},
+    {"titre": "Formules de courrier", "couleur": "v", "points": ["**Dear Sir or Madam** → **Yours faithfully**", "**Dear Mr Brown** → **Yours sincerely**", "*We are writing to enquire about…*", "*We look forward to hearing from you.*"]},
+    {"titre": "Les 5 courriers", "couleur": "v", "points": ["**Inquiry** : demander", "**Offer** : proposer + validité", "**Order** : commander", "**Complaint** : réclamer", "**Reminder** : relancer"]},
+    {"titre": "Négociation", "couleur": "r", "points": ["*If you order…, we will…*", "*Could you do better on…?*", "*I'm afraid we can't…*", "*We have a deal.*"]},
+    {"titre": "Téléphone", "couleur": "r", "points": ["*Could I speak to…?*", "*Hold the line*", "*Could you repeat / spell that?*", "*Take a message*"]},
+    {"titre": "Faux amis", "couleur": "t", "points": ["**actually** = en fait", "**eventually** = finalement", "**sensible** = raisonnable", "**to attend** = assister à", "**delay** = retard"]}
+  ],
+  "quiz": [
+    {
+      "titre": "Les essentiels",
+      "questions": [
+        {"q": "What is a « bill of lading » ?", "options": ["Un connaissement", "Une facture pro forma", "Un certificat d'origine", "Une lettre de change"], "bonne": 0, "explication": "Le bill of lading est le connaissement, document de transport maritime."},
+        {"q": "The « consignee » is…", "options": ["the person who receives the goods", "the person who ships the goods", "the bank issuing the L/C", "the customs officer"], "bonne": 0, "explication": "Consignee = destinataire ; consignor / shipper = expéditeur."},
+        {"q": "« Lead time » means…", "options": ["délai de livraison", "marge commerciale", "remise", "retard de paiement"], "bonne": 0, "explication": "Lead time = délai entre la commande et la livraison."},
+        {"q": "Which closing matches « Dear Sir or Madam » ?", "options": ["Yours faithfully", "Yours sincerely", "Best wishes", "See you"], "bonne": 0, "explication": "En anglais britannique : Dear Sir or Madam → Yours faithfully ; Dear Mr Brown → Yours sincerely."},
+        {"q": "« DDP » stands for…", "options": ["Delivered Duty Paid", "Delivered at Destination Port", "Direct Delivery Payment", "Duty Delay Paid"], "bonne": 0, "explication": "DDP = Delivered Duty Paid : le vendeur supporte aussi les droits d'importation."},
+        {"q": "The buyer in a letter of credit is called…", "options": ["the applicant", "the beneficiary", "the advising bank", "the carrier"], "bonne": 0, "explication": "Applicant = donneur d'ordre (acheteur) ; beneficiary = vendeur."},
+        {"q": "Which sentence is correct ?", "options": ["We would be grateful if you could send us your catalogue.", "We want your catalogue now.", "Send us you catalogue.", "We are agree to receive your catalogue."], "bonne": 0, "explication": "Registre formel : conditionnel et modal « could » ; les autres sont trop directes ou incorrectes."},
+        {"q": "« Customs clearance » means…", "options": ["dédouanement", "entrepôt", "droit de douane", "fret"], "bonne": 0, "explication": "Customs clearance = dédouanement ; duty = droit."},
+        {"q": "A « reminder » is sent to…", "options": ["ask for payment of an overdue invoice", "place an order", "make an offer", "ask for information"], "bonne": 0, "explication": "Reminder = relance de paiement."},
+        {"q": "Which word is uncountable ?", "options": ["information", "invoice", "order", "customer"], "bonne": 0, "explication": "Information est indénombrable : pas de « s ». On dit « a piece of information »."}
+      ]
+    },
+    {
+      "titre": "Chiffres, délais et pièges",
+      "questions": [
+        {"q": "« Actually » means…", "options": ["en fait", "actuellement", "finalement", "éventuellement"], "bonne": 0, "explication": "Actually = en fait. Actuellement = currently."},
+        {"q": "« Eventually » means…", "options": ["finalement", "éventuellement", "rapidement", "rarement"], "bonne": 0, "explication": "Eventually = finalement, à la fin. Éventuellement = possibly."},
+        {"q": "How do you translate « délai de livraison » ?", "options": ["lead time", "delay", "deadline of the postman", "time-lag"], "bonne": 0, "explication": "Delay = retard. Le délai de livraison = lead time / delivery time."},
+        {"q": "Complete : « We have been working with them ___ 2019. »", "options": ["since", "for", "from", "during"], "bonne": 0, "explication": "Since + point de départ (2019) ; for + durée (for 7 years)."},
+        {"q": "Which payment term means « payable at sight » ?", "options": ["Payment on presentation of documents", "Payment 30 days after invoice", "Payment in advance", "Payment on delivery date + 60 days"], "bonne": 0, "explication": "At sight = à vue, dès présentation des documents."},
+        {"q": "« A 2% discount for payment within 10 days, net 30 » means…", "options": ["Full payment due in 30 days, with 2% off if paid within 10", "2% added after 10 days", "Payment due in 10 days only", "30% discount"], "bonne": 0, "explication": "Net 30 = règlement net à 30 jours ; 2/10 = escompte de 2 % si payé sous 10 jours."},
+        {"q": "Which is the correct first conditional ?", "options": ["If you order 500 units, we will deliver free of charge.", "If you will order 500 units, we deliver free.", "If you ordered 500 units, we will deliver.", "If you order 500 units, we would deliver."], "bonne": 0, "explication": "First conditional : if + présent simple, will + base verbale."},
+        {"q": "« To attend a meeting » means…", "options": ["assister à une réunion", "attendre une réunion", "organiser une réunion", "annuler une réunion"], "bonne": 0, "explication": "To attend = assister à ; attendre = to wait for."},
+        {"q": "« A sensible price » is…", "options": ["a reasonable price", "a high price", "a sensitive price", "a secret price"], "bonne": 0, "explication": "Sensible = raisonnable ; sensible = sensitive."},
+        {"q": "Which sentence is incorrect ?", "options": ["Please send us more informations.", "Please send us more information.", "We need some advice.", "The equipment is ready."], "bonne": 0, "explication": "Information, advice, equipment sont indénombrables : pas de pluriel."}
+      ]
+    },
+    {
+      "titre": "Mises en situation",
+      "questions": [
+        {"q": "You receive damaged goods. Which sentence opens a complaint ?", "options": ["We regret to inform you that the goods arrived damaged.", "Your goods are bad, so pay us.", "We are pleased to place an order.", "Thank you for your inquiry."], "bonne": 0, "explication": "« We regret to inform you » ouvre poliment une réclamation."},
+        {"q": "A supplier says : « I'm afraid we can't go below EUR 15 ». Your best reply is…", "options": ["How about meeting halfway at EUR 16 for 2,000 units ?", "We buy nothing.", "I am agree.", "No discussion."], "bonne": 0, "explication": "Contre-proposition polie avec compromis chiffré, typique d'une négociation."},
+        {"q": "On the phone, you did not catch a name. You say…", "options": ["Could you spell that for me, please ?", "What?", "Repeat now!", "I don't listen."], "bonne": 0, "explication": "Could you spell… est la formule polie pour faire épeler."},
+        {"q": "You want to place an order. Which sentence works ?", "options": ["We are pleased to place an order for 2,000 units, ref. AX-45.", "We have an inquiry for 2,000 units.", "We remind you of invoice 2045.", "We complain about 2,000 units."], "bonne": 0, "explication": "« We are pleased to place an order » est la formule classique de commande."},
+        {"q": "A customer pays late. Which firm reminder is appropriate ?", "options": ["Unless we receive payment within 8 days, we will take legal action.", "We love you, pay when you want.", "Please send brochure.", "We offer a discount."], "bonne": 0, "explication": "Rappel ferme avec délai et conséquence ; le ton reste formel."},
+        {"q": "Your offer must remain open until 30 June. You write…", "options": ["This offer is valid until 30 June.", "This offer is available since 30 June.", "This offer was valid on 30 June.", "This offer valid at 30 June."], "bonne": 0, "explication": "Valid until + date = valable jusqu'au."},
+        {"q": "Under « FOB Le Havre », the buyer bears the risk…", "options": ["once the goods are on board the vessel", "when the goods arrive at the buyer's warehouse", "at the seller's factory", "after customs clearance in the buyer's country"], "bonne": 0, "explication": "FOB : le risque passe à l'acheteur quand la marchandise est chargée à bord au port d'embarquement."},
+        {"q": "You write to Ms Clark whom you know by name. Which closing is correct ?", "options": ["Yours sincerely", "Yours faithfully", "Yours truly sir", "Cheers dear"], "bonne": 0, "explication": "Dear Ms Clark → Yours sincerely."},
+        {"q": "The client wants to cut delivery time. Which sentence expresses a polite request ?", "options": ["Would it be possible to shorten the lead time to three weeks ?", "Shorten now.", "We shorten the lead time.", "Lead time three weeks."], "bonne": 0, "explication": "Would it be possible… est une formule polie et indirecte."},
+        {"q": "In the sentence « The meeting was cancelled eventually », the translation is…", "options": ["La réunion a finalement été annulée.", "La réunion a éventuellement été annulée.", "La réunion est annulée actuellement.", "La réunion est sensible."], "bonne": 0, "explication": "Eventually = finalement, pas éventuellement."}
+      ]
+    }
+  ],
+  "cartes": [
+    {"q": "Connaissement en anglais ?", "r": "Bill of lading (B/L)."},
+    {"q": "LTA en anglais ?", "r": "Air waybill (AWB)."},
+    {"q": "Crédit documentaire en anglais ?", "r": "Letter of credit (L/C)."},
+    {"q": "Donneur d'ordre / bénéficiaire ?", "r": "Applicant / beneficiary."},
+    {"q": "Délai de livraison ?", "r": "Lead time."},
+    {"q": "Devis ?", "r": "Quotation / quote."},
+    {"q": "Remise ?", "r": "Discount."},
+    {"q": "Dédouanement ?", "r": "Customs clearance."},
+    {"q": "Commissionnaire de transport ?", "r": "Freight forwarder."},
+    {"q": "Destinataire / expéditeur ?", "r": "Consignee / shipper (consignor)."},
+    {"q": "Liste de colisage ?", "r": "Packing list."},
+    {"q": "Impayé, en retard ?", "r": "Overdue / outstanding."},
+    {"q": "Fin de lettre après « Dear Sir or Madam » ?", "r": "Yours faithfully."},
+    {"q": "Fin de lettre après « Dear Mr Brown » ?", "r": "Yours sincerely."},
+    {"q": "Formule : « Nous vous écrivons pour nous renseigner sur… » ?", "r": "We are writing to enquire about…"},
+    {"q": "Formule de relance ?", "r": "We would like to remind you that invoice no. … is now overdue."},
+    {"q": "Actually ?", "r": "En fait (≠ actuellement = currently)."},
+    {"q": "Eventually ?", "r": "Finalement (≠ éventuellement = possibly)."},
+    {"q": "To attend ?", "r": "Assister à (≠ attendre = to wait for)."},
+    {"q": "First conditional ?", "r": "If + présent, will + base verbale."}
+  ],
+  "carteMentale": {
+    "centre": "Anglais commercial",
+    "branches": [
+      {"titre": "Vente et Incoterms", "items": [{"t": "Prix", "sous": ["quotation", "discount", "lead time"]}, "FOB, CIF, DAP, DDP", "Acteurs : buyer, seller"]},
+      {"titre": "Paiement", "items": [{"t": "Crédit documentaire", "sous": ["applicant", "beneficiary", "issuing bank"]}, "Bank transfer", "Overdue"]},
+      {"titre": "Transport et douane", "items": ["Bill of lading", "Air waybill", "Customs clearance", "Certificate of origin"]},
+      {"titre": "Correspondance", "items": [{"t": "Cinq courriers", "sous": ["Inquiry", "Offer", "Order", "Complaint", "Reminder"]}, "Dear Sir → faithfully", "Dear Mr → sincerely"]},
+      {"titre": "Négociation et téléphone", "items": ["First conditional", "Could you do better ?", "Hold the line", "Take a message"]},
+      {"titre": "Faux amis", "items": ["actually, eventually", "sensible, attend", "delay, lecture", "information invariable"]}
+    ]
+  },
+  "redaction": [
+    {
+      "titre": "Rédiger une demande de renseignements (inquiry)",
+      "enonce": "Vous travaillez pour **Biovia**, importateur français de cosmétiques bio. Vous avez vu l'annonce de **GreenSkin Ltd** (Manchester) sur un salon. Rédigez en anglais un e-mail d'environ 120 mots.\n\n**Consignes**\n1. Vous vous présentez et expliquez comment vous avez connu GreenSkin.\n2. Vous demandez : catalogue et prix, quantité minimale, délai de livraison, conditions de paiement.\n3. Vous demandez les Incoterms proposés.\n4. Formule de clôture adaptée.",
+      "attendus": ["Objet clair", "Salutation et clôture cohérentes", "Quatre informations demandées", "Registre formel avec could / would", "Aucune faute sur information"],
+      "corrige": "**Subject: Enquiry about your organic skincare range**\n\nDear Sir or Madam,\n\nWe are Biovia, a French importer of organic cosmetics based in Lyon. We met your representative at the Cosmetic Fair in Paris last week and were very interested in your range of face creams.\n\nWe would be grateful if you could send us your latest **catalogue** and **price list**. We would also like to know:\n- your **minimum order quantity**;\n- your usual **lead time** for deliveries to France;\n- your **terms of payment**;\n- the **Incoterms** you can offer (for instance FCA or DAP).\n\nWe plan to place a first order in the coming months if your conditions suit us.\n\nWe look forward to hearing from you.\n\nYours faithfully,\nMarie Durand\nPurchasing Manager, Biovia"
+    },
+    {
+      "titre": "Répondre à une réclamation",
+      "enonce": "**GreenSkin Ltd** reçoit un e-mail de Biovia : sur une commande de 2 000 pots (ref. GS-45), 300 pots sont arrivés cassés ; la livraison a eu lieu le 2 octobre avec deux jours de retard. Biovia demande un remplacement. Rédigez en anglais la réponse de GreenSkin (environ 120 mots) : excuses, explication, solution (remplacement + geste commercial de 5 %), délai.\n",
+      "attendus": ["Excuses formelles", "Mention des 300 pots et de la référence", "Solution précise et délai", "Geste commercial de 5 %", "Registre formel"],
+      "corrige": "**Subject: Your complaint – order GS-45**\n\nDear Ms Durand,\n\nThank you for your email of 4 October. We **sincerely apologise for the inconvenience** caused by the delay and by the 300 damaged jars in your delivery of 2 October.\n\nAfter checking with our carrier, the damage was caused by insufficient packaging on the pallets. We will therefore **replace the 300 jars free of charge**; they will be dispatched on **12 October** and should arrive within five working days. In addition, we would like to grant you a **5% discount** on your next order.\n\nPlease let us know if you require any further information.\n\nYours sincerely,\nJames Clark\nCustomer Service Manager, GreenSkin Ltd"
+    },
+    {
+      "titre": "Négociation par e-mail et relance de paiement",
+      "enonce": "Partie 1 : **GreenSkin** propose 18,50 € l'unité pour 2 000 pots. Biovia veut 16,50 € et un paiement à 60 jours. Rédigez en anglais la contre-proposition de Biovia (environ 80 mots) : conditionnel, commande de 5 000 unités en échange d'une remise, paiement à 45 jours.\n\nPartie 2 : plus tard, la facture n° 2045 (12 000 €) de GreenSkin est impayée depuis 30 jours. Rédigez la relance ferme (environ 60 mots) avec un délai de 8 jours.",
+      "attendus": ["First ou second conditional correct", "Chiffres cohérents", "Contrepartie volume contre prix", "Relance avec délai de 8 jours", "Ton poli mais ferme"],
+      "corrige": "**Part 1**\n\nDear Mr Clark,\n\nThank you for your offer of EUR 18.50 per unit. I'm afraid this is above our budget. **If we ordered 5,000 units, would you consider** a price of EUR 16.50? In that case, we **could accept payment at 45 days** instead of 60. Please let us know whether this proposal is acceptable.\n\nKind regards,\nMarie Durand\n\n**Part 2**\n\nDear Sir or Madam,\n\nWe would like to **remind you** that invoice no. 2045 of EUR 12,000, due on 15 November, is **now overdue**. **Unless we receive payment within 8 days**, we will be obliged to **take legal action**.\n\nYours faithfully,\nAccounts Department, GreenSkin Ltd"
+    }
+  ]
+}
