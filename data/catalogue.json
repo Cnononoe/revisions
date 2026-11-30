@@ -62,5 +62,21 @@
   "resume": "Dépréciations des immobilisations, stocks et créances clients, provisions pour risques et charges, dotations et reprises.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "compta-s3-regularisations-20261130",
+  "matiere": "compta-s3",
+  "titre": "Les régularisations de fin d'exercice",
+  "resume": "Charges et produits constatés d'avance, charges à payer, produits à recevoir, factures non parvenues et extourne.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "compta-s3-cessions-emprunts-20261130",
+  "matiere": "compta-s3",
+  "titre": "Cessions d'immobilisations et emprunts",
+  "resume": "Cession d'une immobilisation, plus ou moins-value, TVA, emprunts, tableau d'amortissement et intérêts courus.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
