@@ -182,5 +182,21 @@
   "resume": "Types de veille, sources d'information, diagnostic PESTEL du pays, étude de marché documentaire et terrain, sélection des marchés par grille multicritère, présentation des résultats.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-cejm-contrat-20261130",
+  "matiere": "ci-cejm",
+  "titre": "Le contrat",
+  "resume": "Formation du contrat (validité, offre, acceptation, contrats à distance), vices du consentement, exécution, inexécution et sanctions, responsabilité contractuelle.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-cejm-concurrence-marche-20261130",
+  "matiere": "ci-cejm",
+  "titre": "L'entreprise et son marché, la concurrence",
+  "resume": "Fonctionnement du marché, structures de marché, analyse concurrentielle (Porter), stratégies, droit de la concurrence (ententes, abus de position dominante, pratiques restrictives, concurrence déloyale).",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
