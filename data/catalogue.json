@@ -245,5 +245,21 @@
   "resume": "Les 11 Incoterms 2020 : transfert des frais et des risques, obligations, choix, cotation, assurance et pièges.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-paiement-international-20261130",
+  "matiere": "ci-operations",
+  "titre": "Les techniques de paiement international",
+  "resume": "Virement SWIFT, chèque, effets ; paiement simple, remise documentaire, crédit documentaire, stand-by et garanties bancaires ; choix selon le risque, documents et calendrier.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-risques-change-20261130",
+  "matiere": "ci-operations",
+  "titre": "Les risques à l'international et le risque de change",
+  "resume": "Risques commerciaux, politiques, de transport et de change ; assurance-crédit, Bpifrance Assurance Export, change à terme, options, avance en devises.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
