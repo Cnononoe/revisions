@@ -1,0 +1,105 @@
+{
+ "id": "eco-s3-croissance-fluctuations-20261130",
+ "matiere": "eco-s3",
+ "titre": "Croissance et fluctuations économiques",
+ "source": "reference",
+ "createdAt": "2026-11-30",
+ "enrichi": null,
+ "resume": "PIB, croissance, facteurs de production, cycles, multiplicateur, chocs et indicateurs de conjoncture.",
+ "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+ "chapitres": [
+  {"titre": "1. Le PIB : définition et mesure", "contenu": "### Définition\nLe **produit intérieur brut (PIB)** mesure la **richesse produite** sur un territoire pendant une période (souvent l'année), par tous les agents résidents.\n\n### Trois approches (égales en comptabilité nationale)\n| Optique | Formule |\n|---|---|\n| **Production** | Somme des **valeurs ajoutées** + impôts sur les produits − subventions sur les produits |\n| **Demande** | **C + I + G + X − M** (consommation, investissement, dépenses publiques, exportations, importations) |\n| **Revenus** | Rémunération des salariés + excédent brut d'exploitation + impôts − subventions |\n\n### Valeur ajoutée\n**VA = production − consommations intermédiaires.** On ne compte que la VA pour éviter les **doubles comptes**.\n\n### PIB nominal et PIB réel\n- **PIB nominal (en valeur)** : prix de l'année en cours.\n- **PIB réel (en volume)** : prix d'une année de base ; il élimine l'inflation.\n- **Déflateur du PIB** = PIB nominal / PIB réel × 100.\n\n### Limites du PIB\n- Ne compte pas le **travail domestique**, le bénévolat, l'économie souterraine.\n- Ignore les **inégalités**, les dégâts environnementaux, le bien-être.\n- Alternatives : **IDH** (revenu, santé, éducation), empreinte écologique."},
+  {"titre": "2. La croissance économique", "contenu": "### Définition\nLa **croissance** est l'augmentation **durable** de la production de biens et services, mesurée par la variation du **PIB réel**.\n\n### Taux de croissance\n**Taux = (PIB_n − PIB_n-1) / PIB_n-1 × 100**\n\n*Exemple* : PIB réel de 2 000 puis 2 050 Md€ : (2 050 − 2 000) / 2 000 = **2,5 %**.\n\n### Taux de croissance moyen sur n années\n**TCAM = (valeur finale / valeur initiale)^(1/n) − 1**\n\n### Croissance et développement\n- **Croissance** : phénomène **quantitatif**.\n- **Développement** : changements **qualitatifs** (santé, éducation, structures sociales).\n\n### Croissance extensive et intensive\n- **Extensive** : on augmente la **quantité** de facteurs (plus de travail, plus de capital).\n- **Intensive** : on utilise **mieux** les facteurs (gains de **productivité**, progrès technique).\n\n### Effet cumulatif\nÀ 2 % par an, le PIB double en environ **35 ans** (règle des 70 : 70 / taux)."},
+  {"titre": "3. Les facteurs de production et les sources de la croissance", "contenu": "### Les facteurs\n- **Travail (L)** : quantité (population active, durée) et **qualité** (capital humain).\n- **Capital (K)** : capital **physique** (machines, bâtiments) et **public** (infrastructures).\n- **Progrès technique / productivité globale des facteurs (PGF)** : part de la croissance non expliquée par K et L (le « **résidu de Solow** »).\n\n### Productivité\n- **Productivité du travail = production / quantité de travail** (par personne ou par heure).\n- **Productivité du capital = production / capital**.\n- Les gains de productivité financent la hausse des **salaires** et des **profits**.\n\n### Rendements\n- **Rendements décroissants** : chaque unité de facteur ajoutée apporte moins que la précédente.\n- **Rendements d'échelle croissants** : produire plus fait baisser le coût unitaire.\n\n### Les théories\n| Théorie | Idée clé |\n|---|---|\n| **Solow** (néoclassique) | Croissance à long terme due au **progrès technique exogène** |\n| **Croissance endogène** (Romer, Lucas, Aghion) | Progrès technique **produit par** l'économie : **éducation**, **R&D**, infrastructures publiques |\n| **Schumpeter** | **Destruction créatrice** : les innovations remplacent les anciennes activités |"},
+  {"titre": "4. Les fluctuations et les cycles économiques", "contenu": "### Définitions\n- **Fluctuations** : alternance de périodes de croissance forte et faible.\n- **Cycle** : succession de phases autour d'une tendance.\n\n### Les quatre phases\n1. **Expansion** : production et emploi augmentent.\n2. **Crise / retournement** (« pic »).\n3. **Récession** : ralentissement. Convention : **deux trimestres consécutifs** de baisse du PIB.\n4. **Reprise** (creux puis relance).\n\n*Dépression* : récession très profonde et longue.\n\n### Types de cycles\n| Cycle | Durée | Cause |\n|---|---|---|\n| **Kitchin** | 3-5 ans | Stocks |\n| **Juglar** | 7-11 ans | Investissement |\n| **Kondratiev** | 40-60 ans | Innovations majeures |\n\n### Mécanismes\n- **Multiplicateur** : une hausse de la demande entraîne une hausse **plus que proportionnelle** du revenu. **k = 1 / (1 − c)** où **c** = propension marginale à consommer. *Si c = 0,8 : k = 5.*\n- **Accélérateur** : la variation de la demande entraîne une variation **plus forte** de l'investissement.\n\n### Écart de production\n**Écart = PIB effectif − PIB potentiel.** Négatif : sous-utilisation des capacités (chômage). Positif : surchauffe (inflation)."},
+  {"titre": "5. Chocs, indicateurs conjoncturels et mesure", "contenu": "### Conjoncture et structure\n- **Conjoncture** : situation à court terme.\n- **Structure** : caractéristiques durables.\n\n### Chocs\n| Type | Exemple | Effet |\n|---|---|---|\n| Choc d'**offre** | Hausse du prix du pétrole | Coûts ↑, production ↓, prix ↑ |\n| Choc de **demande** | Baisse de confiance des ménages | Production et emploi varient |\n| Choc **financier** | Crise de 2008 | Crédit ↓, investissement ↓ |\n\n### Indicateurs de conjoncture\n- Croissance du **PIB trimestriel**, **climat des affaires**, **confiance des ménages**.\n- **Taux d'utilisation des capacités**, **production industrielle**, **commandes**.\n- Producteurs : **INSEE** (France), **Eurostat** (UE), **OCDE**, **FMI**.\n\n### Contribution à la croissance\nElle se calcule en **points** : variation de chaque composante (consommation, investissement, solde extérieur, stocks) rapportée au PIB. *La somme des contributions = taux de croissance du PIB.*\n\n### Croissance et soutenabilité\nDébat sur la **croissance verte**, la **décroissance** et le **découplage** entre PIB et émissions."}
+ ],
+ "fiche": [
+  {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Lire : **valeur** ou **volume** ?", "Écrire la **formule** avant de calculer", "Interpréter le résultat en **une phrase**", "Distinguer **court terme / long terme**"]},
+  {"titre": "Le PIB", "couleur": "b", "points": ["Richesse produite sur une période", "3 optiques : **production, demande, revenus**", "**C + I + G + X − M**"]},
+  {"titre": "Valeur ajoutée", "couleur": "b", "points": ["**VA = production − CI**", "Évite les doubles comptes", "Somme des VA = PIB (hors impôts)"]},
+  {"titre": "Nominal / réel", "couleur": "g", "points": ["Nominal : prix courants", "Réel : prix constants", "**Déflateur = nominal / réel × 100**"]},
+  {"titre": "Taux de croissance", "couleur": "g", "points": ["**(Vn − Vn-1) / Vn-1**", "TCAM : **(Vf/Vi)^(1/n) − 1**", "Règle des **70**"]},
+  {"titre": "Limites du PIB", "couleur": "o", "points": ["Travail domestique, bénévolat exclus", "Inégalités, environnement ignorés", "Alternative : **IDH**"]},
+  {"titre": "Sources de croissance", "couleur": "v", "points": ["Travail, capital, **PGF**", "Extensive vs **intensive**", "Productivité = production / facteur"]},
+  {"titre": "Théories", "couleur": "v", "points": ["**Solow** : progrès technique exogène", "**Endogène** : éducation, R&D", "**Schumpeter** : destruction créatrice"]},
+  {"titre": "Phases du cycle", "couleur": "r", "points": ["Expansion, crise, récession, reprise", "Récession : **2 trimestres** de baisse"]},
+  {"titre": "Types de cycles", "couleur": "r", "points": ["Kitchin **3-5 ans**", "Juglar **7-11 ans**", "Kondratiev **40-60 ans**"]},
+  {"titre": "Multiplicateur", "couleur": "t", "points": ["**k = 1 / (1 − c)**", "c = 0,8 donc **k = 5**", "Accélérateur : investissement ↔ Δ demande"]},
+  {"titre": "Écart de production", "couleur": "p", "points": ["**Effectif − potentiel**", "Négatif : chômage", "Positif : inflation"]},
+  {"titre": "Chocs", "couleur": "o", "points": ["Offre : coûts ↑, prix ↑", "Demande : confiance, consommation", "Financier : crédit ↓"]}
+ ],
+ "quiz": [
+  {"titre": "Les essentiels", "questions": [
+   {"q": "Le PIB mesure :", "options": ["Le patrimoine d'un pays", "La richesse produite sur un territoire sur une période", "Le revenu des seuls ménages", "La dette publique"], "bonne": 1, "explication": "Le PIB est un flux de production (richesse créée) sur une période, pas un stock de patrimoine."},
+   {"q": "Selon l'optique demande, le PIB est égal à :", "options": ["C + I + G − X + M", "C − I + G + X + M", "C + I + G + X − M", "C + G + M − X"], "bonne": 2, "explication": "PIB = consommation + investissement + dépenses publiques + exportations − importations."},
+   {"q": "La valeur ajoutée est égale à :", "options": ["Production + consommations intermédiaires", "Chiffre d'affaires − salaires", "Profit + impôts", "Production − consommations intermédiaires"], "bonne": 3, "explication": "VA = production − CI ; elle évite les doubles comptes."},
+   {"q": "Le PIB réel est :", "options": ["Calculé à prix constants, hors inflation", "Calculé aux prix courants", "Égal au PIB nominal", "Le PIB par habitant"], "bonne": 0, "explication": "Le PIB en volume est mesuré aux prix d'une année de base."},
+   {"q": "La croissance se mesure par :", "options": ["La variation du PIB nominal", "La variation du PIB réel", "Le niveau du PIB", "L'indice des prix"], "bonne": 1, "explication": "On suit le taux de variation du PIB en volume, pour éliminer l'effet des prix."},
+   {"q": "Une croissance intensive repose sur :", "options": ["L'augmentation du nombre de travailleurs", "Plus de machines identiques", "Les gains de productivité", "L'inflation"], "bonne": 2, "explication": "Intensive : mieux utiliser les facteurs ; extensive : en augmenter la quantité."},
+   {"q": "Le « résidu de Solow » correspond :", "options": ["Au capital physique", "Au travail", "Aux importations", "Au progrès technique (PGF)"], "bonne": 3, "explication": "La part de la croissance non expliquée par K et L est attribuée au progrès technique."},
+   {"q": "Qui parle de « destruction créatrice » ?", "options": ["Schumpeter", "Keynes", "Solow", "Friedman"], "bonne": 0, "explication": "Schumpeter : l'innovation détruit d'anciennes activités et en crée de nouvelles."},
+   {"q": "La croissance endogène insiste sur :", "options": ["Un progrès technique tombé du ciel", "Éducation, R&D et infrastructures", "La baisse des salaires", "Le seul capital physique"], "bonne": 1, "explication": "Chez Romer ou Lucas, le progrès technique est produit par l'économie."},
+   {"q": "Quel indicateur alternatif combine revenu, santé et éducation ?", "options": ["Le CAC 40", "Le déflateur", "L'IDH", "Le taux de marge"], "bonne": 2, "explication": "L'indicateur de développement humain complète le PIB."}
+  ]},
+  {"titre": "Chiffres, délais et pièges", "questions": [
+   {"q": "PIB réel de 2 000 puis 2 050 Md€ : le taux de croissance est :", "options": ["2,05 %", "5 %", "0,25 %", "2,5 %"], "bonne": 3, "explication": "(2 050 − 2 000) / 2 000 = 2,5 %."},
+   {"q": "À 2 % de croissance par an, le PIB double en environ :", "options": ["35 ans", "10 ans", "70 ans", "20 ans"], "bonne": 0, "explication": "Règle des 70 : 70 / 2 = 35 ans."},
+   {"q": "Une récession correspond conventionnellement à :", "options": ["Un trimestre de baisse du PIB", "Deux trimestres consécutifs de baisse du PIB", "Une baisse de 5 % en un an", "Une hausse du chômage"], "bonne": 1, "explication": "Convention usuelle : deux trimestres consécutifs de recul du PIB."},
+   {"q": "Propension marginale à consommer c = 0,8. Le multiplicateur vaut :", "options": ["1,25", "0,8", "5", "8"], "bonne": 2, "explication": "k = 1 / (1 − 0,8) = 5."},
+   {"q": "Le cycle de Juglar dure environ :", "options": ["3 à 5 ans", "40 à 60 ans", "1 an", "7 à 11 ans"], "bonne": 3, "explication": "Juglar : cycle de l'investissement, 7-11 ans. Kitchin 3-5 ; Kondratiev 40-60."},
+   {"q": "Le cycle de Kondratiev est lié :", "options": ["Aux innovations majeures", "Aux stocks", "Au crédit bancaire", "Aux élections"], "bonne": 0, "explication": "Ondes longues de 40 à 60 ans, portées par de grandes innovations."},
+   {"q": "PIB nominal 2 200, PIB réel 2 000 : le déflateur est :", "options": ["90,9", "110", "200", "1,1 %"], "bonne": 1, "explication": "2 200 / 2 000 × 100 = 110 : les prix ont augmenté de 10 % depuis l'année de base."},
+   {"q": "Piège : le travail domestique est-il compté dans le PIB ?", "options": ["Oui, intégralement", "Oui, au SMIC", "Non", "Seulement s'il est déclaré en ligne"], "bonne": 2, "explication": "Les activités non marchandes non rémunérées sont hors PIB."},
+   {"q": "Un écart de production positif signifie :", "options": ["PIB effectif inférieur au potentiel", "Chômage élevé", "Déflation certaine", "PIB effectif supérieur au PIB potentiel"], "bonne": 3, "explication": "Écart = effectif − potentiel ; positif : surchauffe, tensions inflationnistes."},
+   {"q": "Piège : le PIB nominal augmente de 3 % et les prix de 3 %. La croissance réelle est :", "options": ["Environ nulle", "3 %", "6 %", "Négative de 3 %"], "bonne": 0, "explication": "En volume, la hausse en valeur est absorbée par l'inflation : environ 0 %."}
+  ]},
+  {"titre": "Mises en situation", "questions": [
+   {"q": "Une boulangerie achète 400 € de farine et vend 1 000 € de pain. Sa valeur ajoutée est :", "options": ["1 400 €", "600 €", "400 €", "1 000 €"], "bonne": 1, "explication": "VA = 1 000 − 400 = 600 €."},
+   {"q": "L'État augmente ses dépenses de 10 Md€ avec c = 0,75. Le PIB peut augmenter de :", "options": ["7,5 Md€", "10 Md€", "40 Md€", "13,3 Md€"], "bonne": 2, "explication": "k = 1/(1 − 0,75) = 4 ; 10 × 4 = 40 Md€."},
+   {"q": "Le prix du pétrole double, la production recule et les prix montent. C'est :", "options": ["Un choc de demande positif", "Une reprise", "Un effet d'accélérateur", "Un choc d'offre négatif"], "bonne": 3, "explication": "Les coûts augmentent : offre ↓ et prix ↑ (stagflation possible)."},
+   {"q": "Une entreprise investit plus car la demande de ses produits accélère. Il s'agit :", "options": ["De l'effet d'accélérateur", "Du multiplicateur", "D'un effet de seuil", "De la destruction créatrice"], "bonne": 0, "explication": "L'investissement réagit à la variation de la demande."},
+   {"q": "Le PIB passe de 100 à 121 en 2 ans. Le taux moyen annuel est :", "options": ["11 %", "10 %", "9,5 %", "21 %"], "bonne": 1, "explication": "(121/100)^(1/2) − 1 = 1,1 − 1 = 10 %."},
+   {"q": "Les ménages perdent confiance, épargnent plus et consomment moins. Le PIB :", "options": ["Augmente forcément", "Reste identique", "Tend à diminuer (choc de demande)", "Voit le déflateur chuter à 0"], "bonne": 2, "explication": "C baisse, donc la demande globale et, via le multiplicateur, le PIB."},
+   {"q": "Gains de productivité de 4 %, salaires +2 %. Le coût unitaire du travail :", "options": ["Augmente", "Reste identique", "Double", "Diminue"], "bonne": 3, "explication": "Salaire +2 % pour une production par salarié +4 % : coût unitaire ≈ −2 %."},
+   {"q": "Pays A : croissance 3 % mais fortes inégalités et pollution. Quel indicateur ajouter ?", "options": ["IDH ou empreinte écologique", "Le déflateur", "Le CAC 40", "Le taux d'intérêt"], "bonne": 0, "explication": "Le PIB ne reflète ni inégalités ni environnement."},
+   {"q": "Contributions à la croissance : consommation 1,2 pt, investissement 0,5, solde extérieur −0,3, stocks 0,1. La croissance est :", "options": ["2,1 %", "1,5 %", "1,3 %", "0,9 %"], "bonne": 1, "explication": "1,2 + 0,5 − 0,3 + 0,1 = 1,5 point."},
+   {"q": "Une innovation (smartphone) fait disparaître l'appareil photo compact. C'est :", "options": ["Le multiplicateur", "Une récession", "La destruction créatrice", "Un déflateur"], "bonne": 2, "explication": "Concept de Schumpeter."}
+  ]}
+ ],
+ "cartes": [
+  {"q": "PIB ?", "r": "Richesse produite sur un territoire sur une période"},
+  {"q": "PIB (optique demande)", "r": "C + I + G + X − M"},
+  {"q": "Valeur ajoutée", "r": "Production − consommations intermédiaires"},
+  {"q": "PIB réel", "r": "À prix constants (hors inflation)"},
+  {"q": "Déflateur du PIB", "r": "PIB nominal / PIB réel × 100"},
+  {"q": "Taux de croissance", "r": "(PIB n − PIB n-1) / PIB n-1 × 100"},
+  {"q": "Croissance extensive", "r": "Plus de facteurs (travail, capital)"},
+  {"q": "Croissance intensive", "r": "Gains de productivité, progrès technique"},
+  {"q": "Résidu de Solow", "r": "Progrès technique (PGF)"},
+  {"q": "Croissance endogène", "r": "Progrès technique produit par éducation, R&D"},
+  {"q": "Destruction créatrice", "r": "Schumpeter : l'innovation remplace l'ancien"},
+  {"q": "Récession", "r": "2 trimestres consécutifs de baisse du PIB"},
+  {"q": "Kitchin", "r": "Cycle de 3 à 5 ans (stocks)"},
+  {"q": "Juglar", "r": "Cycle de 7 à 11 ans (investissement)"},
+  {"q": "Kondratiev", "r": "Cycle de 40 à 60 ans (innovations)"},
+  {"q": "Multiplicateur", "r": "k = 1 / (1 − c)"},
+  {"q": "Accélérateur", "r": "L'investissement dépend de la variation de la demande"},
+  {"q": "Écart de production", "r": "PIB effectif − PIB potentiel"},
+  {"q": "IDH", "r": "Revenu, santé, éducation"},
+  {"q": "Règle des 70", "r": "Années pour doubler = 70 / taux"}
+ ],
+ "carteMentale": {"centre": "Croissance et fluctuations", "branches": [
+  {"titre": "PIB", "items": [{"t": "Trois optiques", "sous": ["Production", "Demande : C+I+G+X−M", "Revenus"]}, {"t": "Valeur ajoutée", "sous": ["Production − CI"]}, "Nominal / réel"]},
+  {"titre": "Croissance", "items": [{"t": "Taux de croissance", "sous": ["(Vn − Vn-1)/Vn-1", "Règle des 70"]}, "Extensive / intensive", "Croissance et développement"]},
+  {"titre": "Facteurs", "items": [{"t": "Travail et capital", "sous": ["Capital humain"]}, {"t": "Progrès technique", "sous": ["Résidu de Solow"]}, "Productivité"]},
+  {"titre": "Théories", "items": ["Solow", "Croissance endogène", "Schumpeter"]},
+  {"titre": "Cycles", "items": [{"t": "Phases", "sous": ["Expansion", "Récession : 2 trimestres"]}, {"t": "Types", "sous": ["Kitchin 3-5 ans", "Juglar 7-11 ans", "Kondratiev 40-60 ans"]}, {"t": "Multiplicateur", "sous": ["k = 1/(1−c)"]}]},
+  {"titre": "Chocs et mesure", "items": ["Choc d'offre", "Choc de demande", "Écart de production", "Indicateurs de conjoncture"]}
+ ]},
+ "redaction": [
+  {"titre": "Calculs : PIB et croissance", "enonce": "Un pays a un PIB nominal de 2 640 Md€ en N et un déflateur de 110 (base 100). En N-1, le PIB réel était de 2 300 Md€.\n\n1. Calculez le PIB réel de N.\n2. Calculez le taux de croissance.\n3. Commentez les limites de cet indicateur.", "attendus": ["PIB réel = nominal / déflateur × 100", "Taux de croissance", "Limites du PIB"], "corrige": "**1.** PIB réel N = 2 640 / 110 × 100 = **2 400 Md€**.\n\n**2.** Croissance = (2 400 − 2 300) / 2 300 = **4,35 %**.\n\n**3.** Le PIB ignore le travail domestique, l'économie souterraine, les inégalités et les dommages environnementaux ; on le complète par l'IDH."},
+  {"titre": "Multiplicateur et politique de relance", "enonce": "Dans une économie, la propension marginale à consommer est de 0,75. Les pouvoirs publics augmentent l'investissement public de 8 Md€.\n\n1. Calculez le multiplicateur.\n2. Quel est l'effet total sur le revenu ?\n3. Que se passe-t-il si une partie de la demande part en importations ?", "attendus": ["k = 1/(1−c)", "Effet total = k × variation", "Fuites : importations, épargne"], "corrige": "**1.** k = 1 / (1 − 0,75) = **4**.\n\n**2.** Effet = 4 × 8 = **32 Md€**.\n\n**3.** Les importations sont une **fuite** : une partie de la hausse de revenu profite à l'étranger. Le multiplicateur réel est **inférieur** à 4."},
+  {"titre": "Question de synthèse : cycles et croissance", "enonce": "« La croissance économique est-elle régulière ? » Rédigez une réponse structurée de 15 lignes environ, en citant les phases du cycle, deux types de cycles et deux facteurs de croissance à long terme.", "attendus": ["Phases du cycle", "Juglar/Kitchin/Kondratiev", "Facteurs : travail, capital, progrès technique"], "corrige": "La croissance n'est **pas régulière** : elle fluctue autour d'une tendance. Le cycle alterne **expansion, crise, récession** (deux trimestres de baisse du PIB) et **reprise**. Le cycle de **Juglar** (7-11 ans) est lié à l'investissement, celui de **Kitchin** (3-5 ans) aux stocks, et **Kondratiev** (40-60 ans) aux innovations. À long terme, la croissance dépend du **travail**, du **capital** et du **progrès technique** (résidu de Solow) ; la croissance endogène ajoute l'éducation et la R&D. Les politiques conjoncturelles visent à lisser ces fluctuations."}
+ ]
+}

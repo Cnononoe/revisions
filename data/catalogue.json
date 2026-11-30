@@ -78,5 +78,21 @@
   "resume": "Cession d'une immobilisation, plus ou moins-value, TVA, emprunts, tableau d'amortissement et intérêts courus.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "eco-s3-croissance-fluctuations-20261130",
+  "matiere": "eco-s3",
+  "titre": "Croissance et fluctuations économiques",
+  "resume": "PIB, croissance, facteurs de production, cycles, multiplicateur, chocs et indicateurs de conjoncture.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "eco-s3-politiques-economiques-20261130",
+  "matiere": "eco-s3",
+  "titre": "Les politiques économiques",
+  "resume": "Politique budgétaire, politique monétaire, chômage, inflation et arbitrages du policy-mix.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
