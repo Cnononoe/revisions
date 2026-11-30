@@ -126,5 +126,13 @@
   "resume": "Reclassements du bilan, FRNG, BFR (exploitation et hors exploitation), trésorerie nette et diagnostic de l'équilibre financier.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "fin-s3-exercices-20261130",
+  "matiere": "fin-s3",
+  "titre": "Analyse financière : exercices corrigés",
+  "resume": "Six exercices chiffrés corrigés pas à pas (SIG, CAF, bilan fonctionnel, ratios, diagnostic, effet de levier), le formulaire complet et les pièges de l'éval.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]

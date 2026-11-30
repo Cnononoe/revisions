@@ -1,0 +1,748 @@
+{
+ "id": "fin-s3-exercices-20261130",
+ "matiere": "fin-s3",
+ "titre": "Analyse financière : exercices corrigés",
+ "source": "reference",
+ "createdAt": "2026-11-30",
+ "enrichi": null,
+ "relu": "2026-11-30",
+ "resume": "Six exercices chiffrés corrigés pas à pas (SIG, CAF, bilan fonctionnel, ratios, diagnostic, effet de levier), le formulaire complet et les pièges de l'éval.",
+ "divergences": [
+  "[À vérifier] Exercices rédigés sans ton cours : vérifie les conventions de ta prof (année de 360 jours, définition de l'actif économique, CAF avec ou sans participation)."
+ ],
+ "chapitres": [
+  {
+   "titre": "1. Méthode pour réussir l'éval",
+   "contenu": "### Avant de calculer\n- **Lis toutes les questions** : elles s'enchaînent presque toujours (SIG → CAF → bilan fonctionnel → ratios → commentaire).\n- **Repère les pièges dans les données** : variations de stock (signe), effets escomptés non échus, concours bancaires courants, ICNE, cessions d'immobilisations, quote-part de subvention.\n\n### Pendant le calcul\n- Présente chaque calcul **dans un tableau** (comme le tableau des SIG) : le correcteur suit ta démarche et donne des points même si le résultat final est faux.\n- Écris **la formule, puis les chiffres, puis le résultat** avec l'unité (€, jours, %).\n- **Contrôle** dès que possible :\n  - CAF soustractive = CAF additive ;\n  - total des emplois = total des ressources (bilan fonctionnel) ;\n  - **FRNG − BFR = trésorerie nette**.\n\n### Le commentaire (souvent 25 à 40 % des points)\n1. **Constat chiffré** : « Le FRNG baisse de 140 000 € à 108 000 € (−23 %). »\n2. **Explication** : « car l'entreprise a investi sans emprunter… »\n3. **Conséquence** : « la trésorerie devient négative : dépendance au découvert. »\n4. **Préconisation** : « renforcer les ressources stables (emprunt à long terme, augmentation de capital). »\n\n### Gestion du temps\nGarde **15 minutes** pour le commentaire et la relecture des unités."
+  },
+  {
+   "titre": "2. Le formulaire complet",
+   "contenu": "### Soldes intermédiaires de gestion\n| Solde | Calcul |\n|---|---|\n| **Marge commerciale** | Ventes de marchandises − coût d'achat des marchandises vendues (achats ± variation de stock) |\n| **Production de l'exercice** | Production vendue + production stockée (± ) + production immobilisée |\n| **Valeur ajoutée** | Marge commerciale + production − consommations en provenance des tiers |\n| **EBE** | VA + subventions d'exploitation − impôts et taxes − charges de personnel |\n| **Résultat d'exploitation** | EBE + reprises et transferts + autres produits − dotations − autres charges |\n| **RCAI** | Résultat d'exploitation + produits financiers − charges financières |\n| **Résultat exceptionnel** | Produits exceptionnels − charges exceptionnelles |\n| **Résultat net** | RCAI + résultat exceptionnel − participation − impôt sur les bénéfices |\n\n**Variation de stock** : stock initial − stock final. Une **diminution** de stock (déstockage) **augmente** le coût d'achat ; une augmentation le **diminue**.\n\n### CAF\n- **Soustractive** : EBE + autres produits − autres charges + produits financiers − charges financières (hors dotations et reprises) + produits exceptionnels − charges exceptionnelles (hors cessions, dotations, reprises, quote-part de subvention) − participation − IS.\n- **Additive** : résultat net + dotations − reprises + **VNC des actifs cédés** − **produits de cession** − **quote-part de subvention virée au résultat**.\n- **Autofinancement** = CAF − dividendes versés.\n\n### Bilan fonctionnel\n- **FRNG** = ressources stables − emplois stables.\n- **BFRE** = actif circulant d'exploitation − dettes d'exploitation ; **BFRHE** = actif circulant hors exploitation − dettes hors exploitation.\n- **Trésorerie nette** = trésorerie active − trésorerie passive = **FRNG − BFR**.\n\n### Ratios (année de 360 jours)\n| Ratio | Formule |\n|---|---|\n| Délai clients | (Clients + EENE) TTC / CA TTC × 360 |\n| Délai fournisseurs | Fournisseurs TTC / achats TTC × 360 |\n| Rotation des stocks | Stock moyen / coût d'achat (ou consommation) × 360 |\n| Autonomie financière | Capitaux propres / total du passif |\n| Endettement | Dettes financières / capitaux propres (< 1 souhaité) |\n| Capacité de remboursement | Dettes financières / CAF (< 3 à 4 ans) |\n| Rentabilité économique | Résultat d'exploitation / actif économique (immobilisations + BFRE) |\n| Rentabilité financière | Résultat net / capitaux propres |\n| Taux de marge d'EBE | EBE / CA HT |"
+  },
+  {
+   "titre": "3. Les pièges classiques",
+   "contenu": "1. **Variation de stock** : un déstockage s'**ajoute** aux achats (coût d'achat plus élevé), un stockage se **retranche**.\n2. **Production stockée négative** : elle **diminue** la production de l'exercice.\n3. **CAF** : on n'enlève jamais les dotations dans la méthode soustractive, puisqu'on part de l'**EBE**, qui est avant dotations.\n4. **Cession** : le **produit de cession** et la **VNC** sortent de la CAF, mais pas les pénalités ni les amendes, qui sont décaissées.\n5. **Quote-part de subvention virée au résultat** : produit **non encaissable**, à retrancher dans la méthode additive.\n6. **Concours bancaires courants** : retirés des emprunts, ils vont en **trésorerie passive**.\n7. **ICNE** : retirés des dettes financières, ils vont en **dettes hors exploitation**.\n8. **Effets escomptés non échus** : + créances clients **et** + trésorerie passive (le total reste équilibré).\n9. **Valeurs brutes** à l'actif ; **amortissements et dépréciations** en ressources stables.\n10. **Impôt sur les bénéfices à payer** et **dettes sur immobilisations** : **hors exploitation**.\n11. **Délais** : compare des montants **TTC** entre eux (créances et dettes sont TTC, le CA est HT : multiplie par 1,2).\n12. **Unités** : FRNG, BFR, TN en **€** ; délais en **jours** ; rentabilités en **%** ; capacité de remboursement en **années**."
+  },
+  {
+   "titre": "4. Rédiger un diagnostic",
+   "contenu": "### Plan type (4 paragraphes)\n1. **Activité et rentabilité** : évolution du CA, de la VA, de l'EBE (taux de marge), du résultat net.\n2. **Équilibre financier** : FRNG, BFR, trésorerie et leurs évolutions, avec la cause.\n3. **Structure et solvabilité** : autonomie, endettement, capacité de remboursement.\n4. **Conclusion et préconisations** : 2 ou 3 actions concrètes.\n\n### Phrases utiles\n- « Le FRNG est positif : les ressources stables financent la totalité des emplois stables et dégagent une marge de X €. »\n- « Le BFR augmente plus vite que le CA : la gestion du poste clients se dégrade (délai porté de 38 à 45 jours). »\n- « La trésorerie nette devient négative : l'entreprise dépend du découvert bancaire, ce qui est coûteux et risqué. »\n- « La capacité de remboursement de 2,4 ans reste inférieure au seuil de 3 à 4 ans : l'entreprise peut encore emprunter. »\n- « L'effet de levier est positif, car la rentabilité économique (9,8 %) dépasse le coût de la dette (5,2 %). »\n\n### Préconisations classiques\n- **FRNG insuffisant** : emprunt à long terme, augmentation de capital, mise en réserve des bénéfices.\n- **BFR trop lourd** : réduire les délais clients (relances, escompte pour paiement anticipé, affacturage), négocier les délais fournisseurs, réduire les stocks.\n- **Rentabilité faible** : maîtriser les charges externes et de personnel, revoir les prix."
+  }
+ ],
+ "fiche": [
+  {
+   "titre": "Méthode pour l'éval",
+   "couleur": "k",
+   "points": [
+    "Lis tout : SIG → CAF → bilan fonctionnel → ratios → commentaire",
+    "**Formule → chiffres → résultat + unité**",
+    "Contrôles : CAF additive = soustractive ; **FRNG − BFR = TN**",
+    "Garde **15 min** pour le commentaire"
+   ]
+  },
+  {
+   "titre": "SIG (1)",
+   "couleur": "r",
+   "points": [
+    "**Marge** = ventes march. − (achats ± var. stock)",
+    "**Production** = vendue + stockée ± + immobilisée",
+    "**VA** = marge + production − consommations"
+   ]
+  },
+  {
+   "titre": "SIG (2)",
+   "couleur": "r",
+   "points": [
+    "**EBE** = VA + subv. expl. − impôts et taxes − personnel",
+    "**RE** = EBE + reprises + autres produits − dotations − autres charges",
+    "**RCAI** = RE ± financier ; **RN** = RCAI ± exceptionnel − participation − IS"
+   ]
+  },
+  {
+   "titre": "CAF",
+   "couleur": "o",
+   "points": [
+    "Soustractive : depuis l'**EBE**, sans dotations ni reprises",
+    "Additive : RN + dot. − reprises + **VNC** − **prix de cession** − **QP subvention**",
+    "Autofinancement = CAF − dividendes"
+   ]
+  },
+  {
+   "titre": "Bilan fonctionnel",
+   "couleur": "b",
+   "points": [
+    "Actif en **brut**",
+    "Amort. et dépr. → **ressources stables**",
+    "CBC → trésorerie passive ; ICNE → dettes HE",
+    "EENE → + clients et + trésorerie passive"
+   ]
+  },
+  {
+   "titre": "FRNG, BFR, TN",
+   "couleur": "b",
+   "points": [
+    "**FRNG** = ressources stables − emplois stables",
+    "**BFR** = BFRE + BFRHE",
+    "**TN** = trésorerie active − passive = **FRNG − BFR**"
+   ]
+  },
+  {
+   "titre": "Délais (360 j)",
+   "couleur": "g",
+   "points": [
+    "Clients : **(clients + EENE) TTC / CA TTC**",
+    "Fournisseurs : **fournisseurs TTC / achats TTC**",
+    "Stocks : **stock moyen / coût d'achat**",
+    "CA HT × **1,2** pour passer en TTC"
+   ]
+  },
+  {
+   "titre": "Structure",
+   "couleur": "v",
+   "points": [
+    "Autonomie : **CP / total passif** (> 30 %)",
+    "Endettement : **dettes fin. / CP** (< 1)",
+    "Remboursement : **dettes fin. / CAF** (< 3 à 4 ans)"
+   ]
+  },
+  {
+   "titre": "Rentabilité",
+   "couleur": "v",
+   "points": [
+    "Économique : **RE / (immob. + BFRE)**",
+    "Financière : **RN / CP**",
+    "Levier positif si **RE > coût de la dette**",
+    "RF = RE + (RE − i) × D/CP"
+   ]
+  },
+  {
+   "titre": "Pièges",
+   "couleur": "r",
+   "points": [
+    "Déstockage = **+** coût d'achat",
+    "Production stockée négative = **−**",
+    "Pénalités : **décaissées**, restent dans la CAF",
+    "Unités : €, jours, %, années"
+   ]
+  },
+  {
+   "titre": "Commentaire",
+   "couleur": "k",
+   "points": [
+    "**Constat chiffré** (évolution en € et en %)",
+    "**Cause** → **conséquence** → **préconisation**",
+    "FRNG faible : emprunt LT, capital, réserves",
+    "BFR lourd : relances, escompte, affacturage, stocks"
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "titre": "Calculs express : SIG et CAF",
+   "questions": [
+    {
+     "q": "Ventes de marchandises 200 000 ; achats 120 000 ; stock initial 30 000, stock final 20 000. Marge commerciale ?",
+     "options": [
+      "70 000",
+      "90 000",
+      "80 000",
+      "60 000"
+     ],
+     "bonne": 0,
+     "explication": "Variation de stock = SI − SF = +10 000 (déstockage) ; coût d'achat = 130 000 ; marge = 200 000 − 130 000 = 70 000."
+    },
+    {
+     "q": "Production vendue 500 000 ; production stockée −20 000 ; production immobilisée 10 000. Production de l'exercice ?",
+     "options": [
+      "530 000",
+      "510 000",
+      "490 000",
+      "480 000"
+     ],
+     "bonne": 2,
+     "explication": "500 000 − 20 000 + 10 000 = 490 000 : la production stockée négative (déstockage) se retranche."
+    },
+    {
+     "q": "Marge 80 000 ; production 400 000 ; consommations en provenance des tiers 230 000. Valeur ajoutée ?",
+     "options": [
+      "250 000",
+      "710 000",
+      "170 000",
+      "330 000"
+     ],
+     "bonne": 0,
+     "explication": "VA = marge + production − consommations = 80 000 + 400 000 − 230 000 = 250 000."
+    },
+    {
+     "q": "VA 250 000 ; subventions d'exploitation 5 000 ; impôts et taxes 15 000 ; charges de personnel 180 000. EBE ?",
+     "options": [
+      "50 000",
+      "60 000",
+      "70 000",
+      "40 000"
+     ],
+     "bonne": 1,
+     "explication": "EBE = 250 000 + 5 000 − 15 000 − 180 000 = 60 000."
+    },
+    {
+     "q": "EBE 60 000 ; dotations 25 000 ; reprises 3 000 ; autres produits 2 000 ; autres charges 1 000. Résultat d'exploitation ?",
+     "options": [
+      "35 000",
+      "39 000",
+      "41 000",
+      "37 000"
+     ],
+     "bonne": 1,
+     "explication": "60 000 + 3 000 + 2 000 − 25 000 − 1 000 = 39 000."
+    },
+    {
+     "q": "Résultat net 40 000 ; dotations 30 000 ; reprises 5 000 ; VNC des actifs cédés 12 000 ; prix de cession 15 000. CAF ?",
+     "options": [
+      "62 000",
+      "68 000",
+      "65 000",
+      "77 000"
+     ],
+     "bonne": 0,
+     "explication": "Méthode additive : 40 000 + 30 000 − 5 000 + 12 000 − 15 000 = 62 000."
+    },
+    {
+     "q": "Dans la CAF soustractive, que fait-on des dotations aux amortissements d'exploitation ?",
+     "options": [
+      "On les retranche",
+      "On les ajoute",
+      "On ne les prend pas en compte, car l'EBE est déjà calculé avant dotations",
+      "On les ajoute seulement si elles sont exceptionnelles"
+     ],
+     "bonne": 2,
+     "explication": "L'EBE est un solde calculé avant dotations : elles n'interviennent pas dans la méthode soustractive."
+    },
+    {
+     "q": "La quote-part des subventions d'investissement virée au résultat (méthode additive) :",
+     "options": [
+      "s'ajoute au résultat net",
+      "se retranche du résultat net",
+      "s'ajoute seulement si elle est encaissée",
+      "n'a aucun effet"
+     ],
+     "bonne": 1,
+     "explication": "C'est un produit calculé, non encaissable : on le retranche du résultat net."
+    },
+    {
+     "q": "CAF 120 000 ; dividendes 35 000. Autofinancement ?",
+     "options": [
+      "155 000",
+      "120 000",
+      "85 000",
+      "35 000"
+     ],
+     "bonne": 2,
+     "explication": "Autofinancement = CAF − dividendes = 85 000."
+    },
+    {
+     "q": "Dettes financières 300 000 ; CAF 75 000. Capacité de remboursement ?",
+     "options": [
+      "4 ans : seuil d'alerte atteint",
+      "0,25 an",
+      "2,5 ans",
+      "4 % "
+     ],
+     "bonne": 0,
+     "explication": "300 000 / 75 000 = 4 ans : au niveau du seuil de 3 à 4 ans, la capacité d'endettement est saturée."
+    }
+   ]
+  },
+  {
+   "titre": "Bilan fonctionnel : FRNG, BFR, trésorerie",
+   "questions": [
+    {
+     "q": "Ressources stables 900 000 ; emplois stables 750 000. FRNG ?",
+     "options": [
+      "150 000",
+      "−150 000",
+      "1 650 000",
+      "1,2"
+     ],
+     "bonne": 0,
+     "explication": "FRNG = ressources stables − emplois stables = 150 000."
+    },
+    {
+     "q": "FRNG 150 000 ; BFR 180 000. Trésorerie nette ?",
+     "options": [
+      "330 000",
+      "30 000",
+      "−30 000",
+      "0"
+     ],
+     "bonne": 2,
+     "explication": "TN = FRNG − BFR = −30 000 : l'entreprise dépend du découvert."
+    },
+    {
+     "q": "Où classe-t-on les concours bancaires courants dans le bilan fonctionnel ?",
+     "options": [
+      "Ressources stables",
+      "Dettes d'exploitation",
+      "Trésorerie passive",
+      "Dettes hors exploitation"
+     ],
+     "bonne": 2,
+     "explication": "Le découvert est un financement de très court terme : trésorerie passive."
+    },
+    {
+     "q": "Effets escomptés non échus de 15 000 € : retraitement ?",
+     "options": [
+      "+15 000 aux clients et +15 000 en trésorerie passive",
+      "+15 000 en trésorerie active",
+      "−15 000 aux clients",
+      "Aucun retraitement"
+     ],
+     "bonne": 0,
+     "explication": "On les réintègre dans les créances clients et on constate un financement de trésorerie passive."
+    },
+    {
+     "q": "Les amortissements cumulés des immobilisations sont placés :",
+     "options": [
+      "en déduction des emplois stables",
+      "dans les ressources stables",
+      "dans les dettes d'exploitation",
+      "dans la trésorerie"
+     ],
+     "bonne": 1,
+     "explication": "L'actif est pris en brut ; les amortissements cumulés sont une ressource propre (ressources stables)."
+    },
+    {
+     "q": "Les intérêts courus non échus (ICNE) inclus dans les emprunts vont en :",
+     "options": [
+      "ressources stables",
+      "dettes d'exploitation",
+      "dettes hors exploitation",
+      "trésorerie passive"
+     ],
+     "bonne": 2,
+     "explication": "On les retire des dettes financières pour les classer en dettes hors exploitation."
+    },
+    {
+     "q": "Stocks 80 000 ; clients 120 000 ; fournisseurs 90 000 ; dettes fiscales et sociales 40 000. BFRE ?",
+     "options": [
+      "70 000",
+      "110 000",
+      "200 000",
+      "−70 000"
+     ],
+     "bonne": 0,
+     "explication": "(80 000 + 120 000) − (90 000 + 40 000) = 70 000."
+    },
+    {
+     "q": "Une dette sur immobilisations de 20 000 € est classée en :",
+     "options": [
+      "dettes d'exploitation",
+      "dettes hors exploitation",
+      "ressources stables",
+      "trésorerie passive"
+     ],
+     "bonne": 1,
+     "explication": "Elle ne vient pas du cycle d'exploitation : dettes hors exploitation (elle diminue le BFRHE)."
+    },
+    {
+     "q": "Capital 100 000, dont 20 000 souscrits non appelés ; réserves 50 000 ; résultat 30 000. Capitaux propres fonctionnels ?",
+     "options": [
+      "180 000",
+      "160 000",
+      "200 000",
+      "130 000"
+     ],
+     "bonne": 1,
+     "explication": "On retranche le capital souscrit non appelé : 100 000 − 20 000 + 50 000 + 30 000 = 160 000."
+    },
+    {
+     "q": "FRNG positif, BFR positif plus élevé que le FRNG. Situation ?",
+     "options": [
+      "Trésorerie positive, équilibre parfait",
+      "Trésorerie négative : le FRNG ne couvre pas tout le BFR",
+      "FRNG négatif",
+      "Impossible"
+     ],
+     "bonne": 1,
+     "explication": "TN = FRNG − BFR < 0 : l'entreprise finance une partie de son BFR par du découvert."
+    }
+   ]
+  },
+  {
+   "titre": "Ratios et pièges de calcul",
+   "questions": [
+    {
+     "q": "Clients TTC 90 000 ; CA HT 900 000 ; TVA 20 %. Délai clients ?",
+     "options": [
+      "36 jours",
+      "30 jours",
+      "25 jours",
+      "43 jours"
+     ],
+     "bonne": 1,
+     "explication": "CA TTC = 1 080 000 ; 90 000 / 1 080 000 × 360 = 30 jours. Piège : diviser par le CA HT donne 36 jours."
+    },
+    {
+     "q": "Fournisseurs TTC 72 000 ; achats HT 480 000 ; TVA 20 %. Délai fournisseurs ?",
+     "options": [
+      "54 jours",
+      "45 jours",
+      "60 jours",
+      "40 jours"
+     ],
+     "bonne": 1,
+     "explication": "Achats TTC = 576 000 ; 72 000 / 576 000 × 360 = 45 jours."
+    },
+    {
+     "q": "Stock initial 40 000 ; stock final 60 000 ; coût d'achat des marchandises vendues 600 000. Rotation des stocks ?",
+     "options": [
+      "30 jours",
+      "36 jours",
+      "24 jours",
+      "15 jours"
+     ],
+     "bonne": 0,
+     "explication": "Stock moyen 50 000 ; 50 000 / 600 000 × 360 = 30 jours."
+    },
+    {
+     "q": "Capitaux propres 400 000 ; total du bilan 1 000 000. Autonomie financière ?",
+     "options": [
+      "2,5",
+      "40 %",
+      "60 %",
+      "0,4 an"
+     ],
+     "bonne": 1,
+     "explication": "400 000 / 1 000 000 = 40 % : au-dessus du seuil de 30 %."
+    },
+    {
+     "q": "Dettes financières 500 000 ; capitaux propres 400 000. Endettement ?",
+     "options": [
+      "0,8",
+      "1,25 : au-dessus de 1, les dettes dépassent les fonds propres",
+      "1,25 : situation idéale",
+      "0,44"
+     ],
+     "bonne": 1,
+     "explication": "500 000 / 400 000 = 1,25 > 1 : les banques deviennent réticentes."
+    },
+    {
+     "q": "Résultat net 60 000 ; capitaux propres 400 000. Rentabilité financière ?",
+     "options": [
+      "15 %",
+      "6,7 %",
+      "66,7 %",
+      "1,5 %"
+     ],
+     "bonne": 0,
+     "explication": "60 000 / 400 000 = 15 %."
+    },
+    {
+     "q": "Résultat d'exploitation 90 000 ; immobilisations 700 000 ; BFRE 200 000. Rentabilité économique ?",
+     "options": [
+      "12,9 %",
+      "10 %",
+      "45 %",
+      "7,8 %"
+     ],
+     "bonne": 1,
+     "explication": "Actif économique = 900 000 ; 90 000 / 900 000 = 10 %."
+    },
+    {
+     "q": "Rentabilité économique 8 %, coût de la dette 10 %. L'endettement :",
+     "options": [
+      "augmente la rentabilité financière",
+      "diminue la rentabilité financière (effet massue)",
+      "est sans effet",
+      "augmente la CAF"
+     ],
+     "bonne": 1,
+     "explication": "RE < i : l'effet de levier est négatif."
+    },
+    {
+     "q": "EBE 96 000 ; CA HT 800 000. Taux de marge d'EBE ?",
+     "options": [
+      "12 %",
+      "8,3 %",
+      "9,6 %",
+      "1,2 %"
+     ],
+     "bonne": 0,
+     "explication": "96 000 / 800 000 = 12 %."
+    },
+    {
+     "q": "Le délai clients passe de 40 à 55 jours avec un CA stable. Conséquence la plus directe ?",
+     "options": [
+      "Le FRNG augmente",
+      "Le BFR augmente et la trésorerie se dégrade",
+      "La CAF augmente",
+      "Les capitaux propres baissent"
+     ],
+     "bonne": 1,
+     "explication": "Des créances clients plus élevées augmentent le BFRE ; à FRNG constant, la trésorerie nette baisse."
+    }
+   ]
+  }
+ ],
+ "cartes": [
+  {
+   "q": "Marge commerciale ?",
+   "r": "Ventes de marchandises − (achats ± variation de stock)"
+  },
+  {
+   "q": "Variation de stock ?",
+   "r": "Stock initial − stock final (déstockage = + coût d'achat)"
+  },
+  {
+   "q": "Production de l'exercice ?",
+   "r": "Vendue + stockée (±) + immobilisée"
+  },
+  {
+   "q": "Valeur ajoutée ?",
+   "r": "Marge + production − consommations en provenance des tiers"
+  },
+  {
+   "q": "EBE ?",
+   "r": "VA + subventions d'exploitation − impôts et taxes − charges de personnel"
+  },
+  {
+   "q": "Résultat d'exploitation ?",
+   "r": "EBE + reprises + autres produits − dotations − autres charges"
+  },
+  {
+   "q": "CAF additive ?",
+   "r": "RN + dotations − reprises + VNC cédées − produits de cession − QP subvention"
+  },
+  {
+   "q": "CAF soustractive part de… ?",
+   "r": "L'EBE (les dotations n'interviennent pas)"
+  },
+  {
+   "q": "Autofinancement ?",
+   "r": "CAF − dividendes"
+  },
+  {
+   "q": "Capacité de remboursement ?",
+   "r": "Dettes financières / CAF, < 3 à 4 ans"
+  },
+  {
+   "q": "FRNG ?",
+   "r": "Ressources stables − emplois stables"
+  },
+  {
+   "q": "Trésorerie nette ?",
+   "r": "Trésorerie active − passive = FRNG − BFR"
+  },
+  {
+   "q": "Concours bancaires courants ?",
+   "r": "Trésorerie passive"
+  },
+  {
+   "q": "EENE ?",
+   "r": "+ clients et + trésorerie passive"
+  },
+  {
+   "q": "ICNE ?",
+   "r": "Retirés des emprunts → dettes hors exploitation"
+  },
+  {
+   "q": "Délai clients ?",
+   "r": "(Clients + EENE) TTC / CA TTC × 360"
+  },
+  {
+   "q": "Délai fournisseurs ?",
+   "r": "Fournisseurs TTC / achats TTC × 360"
+  },
+  {
+   "q": "Autonomie financière ?",
+   "r": "Capitaux propres / total du passif (> 30 %)"
+  },
+  {
+   "q": "Rentabilité financière ?",
+   "r": "Résultat net / capitaux propres"
+  },
+  {
+   "q": "Effet de levier positif si… ?",
+   "r": "Rentabilité économique > coût de la dette"
+  }
+ ],
+ "carteMentale": {
+  "centre": "Analyse financière",
+  "branches": [
+   {
+    "titre": "SIG",
+    "items": [
+     {
+      "t": "Marge commerciale",
+      "sous": [
+       "Ventes − coût d'achat"
+      ]
+     },
+     {
+      "t": "Valeur ajoutée",
+      "sous": [
+       "Marge + production − consommations"
+      ]
+     },
+     {
+      "t": "EBE",
+      "sous": [
+       "VA + subventions − impôts − personnel"
+      ]
+     },
+     "Résultat d'exploitation",
+     "Résultat net"
+    ]
+   },
+   {
+    "titre": "CAF",
+    "items": [
+     {
+      "t": "Soustractive",
+      "sous": [
+       "Depuis l'EBE"
+      ]
+     },
+     {
+      "t": "Additive",
+      "sous": [
+       "RN + dotations − reprises",
+       "+ VNC − prix de cession"
+      ]
+     },
+     "Autofinancement = CAF − dividendes"
+    ]
+   },
+   {
+    "titre": "Bilan fonctionnel",
+    "items": [
+     {
+      "t": "Retraitements",
+      "sous": [
+       "Actif en brut",
+       "CBC → trésorerie passive",
+       "EENE → clients + trésorerie"
+      ]
+     },
+     "FRNG = RS − ES",
+     {
+      "t": "BFR",
+      "sous": [
+       "BFRE + BFRHE"
+      ]
+     },
+     "TN = FRNG − BFR"
+    ]
+   },
+   {
+    "titre": "Ratios",
+    "items": [
+     {
+      "t": "Délais (360 j)",
+      "sous": [
+       "Clients TTC / CA TTC",
+       "Fournisseurs TTC / achats TTC"
+      ]
+     },
+     {
+      "t": "Structure",
+      "sous": [
+       "Autonomie > 30 %",
+       "Endettement < 1",
+       "Remboursement < 3-4 ans"
+      ]
+     },
+     {
+      "t": "Rentabilité",
+      "sous": [
+       "Économique",
+       "Financière",
+       "Effet de levier"
+      ]
+     }
+    ]
+   },
+   {
+    "titre": "Diagnostic",
+    "items": [
+     "Constat chiffré",
+     "Cause",
+     "Conséquence",
+     "Préconisations"
+    ]
+   }
+  ]
+ },
+ "redaction": [
+  {
+   "titre": "Exercice 1 : les SIG de l'Atelier Morel",
+   "enonce": "L'Atelier Morel SARL fabrique et revend du mobilier. Extrait du compte de résultat de l'exercice N (en €) :\n\n| Élément | Montant |\n|---|---|\n| Ventes de marchandises | 420 000 |\n| Achats de marchandises | 260 000 |\n| Variation de stock de marchandises (stock initial − stock final) | 15 000 |\n| Production vendue | 980 000 |\n| Production stockée | −12 000 |\n| Production immobilisée | 8 000 |\n| Achats de matières premières | 310 000 |\n| Variation de stock de matières premières | −10 000 |\n| Autres achats et charges externes | 185 000 |\n| Subventions d'exploitation | 12 000 |\n| Impôts et taxes | 28 000 |\n| Salaires | 325 000 |\n| Charges sociales | 130 000 |\n| Reprises sur amortissements et provisions (exploitation) | 6 000 |\n| Autres produits de gestion courante | 3 000 |\n| Dotations aux amortissements et provisions (exploitation) | 62 000 |\n| Autres charges de gestion courante | 4 000 |\n| Produits financiers | 4 000 |\n| Charges financières (intérêts) | 19 000 |\n| Produits des cessions d'immobilisations | 25 000 |\n| Quote-part des subventions d'investissement virée au résultat | 5 000 |\n| Valeur nette comptable des immobilisations cédées | 18 000 |\n| Pénalités et amendes | 2 000 |\n\nL'impôt sur les bénéfices est de 25 % du résultat avant impôt. Il n'y a pas de participation des salariés.\n\n1. Présentez le tableau des SIG jusqu'au résultat net.\n2. Calculez le taux de marge commerciale et le taux de marge d'EBE (CA = ventes de marchandises + production vendue).\n3. Commentez en 3 lignes.",
+   "attendus": [
+    "Coût d'achat des marchandises vendues avec le déstockage ajouté",
+    "Production stockée négative retranchée",
+    "Consommations en provenance des tiers avec la variation de stock de MP",
+    "Tableau en cascade jusqu'au résultat net",
+    "Taux exprimés en %",
+    "Commentaire chiffré"
+   ],
+   "corrige": "**1. Tableau des SIG**\n\n| Solde | Calcul | Montant |\n|---|---|---|\n| Coût d'achat des marchandises vendues | 260 000 + 15 000 | 275 000 |\n| **Marge commerciale** | 420 000 − 275 000 | **145 000** |\n| **Production de l'exercice** | 980 000 −12 000 + 8 000 | **976 000** |\n| Consommations en provenance des tiers | 310 000 −10 000 + 185 000 | 485 000 |\n| **Valeur ajoutée** | 145 000 + 976 000 − 485 000 | **636 000** |\n| **EBE** | 636 000 + 12 000 − 28 000 − 455 000 | **165 000** |\n| **Résultat d'exploitation** | 165 000 + 6 000 + 3 000 − 62 000 − 4 000 | **108 000** |\n| **RCAI** | 108 000 + 4 000 − 19 000 | **93 000** |\n| **Résultat exceptionnel** | (25 000 + 5 000) − (18 000 + 2 000) | **10 000** |\n| Impôt sur les bénéfices | (93 000 + 10 000) × 25 % | 25 750 |\n| **Résultat net** | 93 000 + 10 000 − 25 750 | **77 250** |\n\n**2.** Taux de marge commerciale = 145 000 / 420 000 = **34.5 %**. CA = 420 000 + 980 000 = 1 400 000 ; taux de marge d'EBE = 165 000 / 1 400 000 = **11.8 %**.\n\n**3.** L'activité est rentable : l'EBE représente 11.8 % du CA. Les charges de personnel absorbent 72 % de la valeur ajoutée, ce qui pèse sur la marge. Le résultat net de 77 250 € reste confortable ; le résultat exceptionnel (10 000 €) est ponctuel et ne doit pas être pris en compte dans l'appréciation de la performance durable."
+  },
+  {
+   "titre": "Exercice 2 : la CAF de l'Atelier Morel par les deux méthodes",
+   "enonce": "Reprenez les données de l'exercice 1 (EBE = 165 000 €, résultat net = 77 250 €).\n\n1. Calculez la CAF par la méthode soustractive (à partir de l'EBE).\n2. Calculez la CAF par la méthode additive (à partir du résultat net) et vérifiez.\n3. Les associés se versent 30 000 € de dividendes. Calculez l'autofinancement.\n4. Les dettes financières s'élèvent à 300 000 €. Calculez la capacité de remboursement et concluez.",
+   "attendus": [
+    "Pénalités retranchées (décaissées), cessions et quote-part exclues",
+    "Dotations ajoutées, reprises retranchées, VNC ajoutée, produits de cession et quote-part retranchés",
+    "Même CAF par les deux méthodes",
+    "Autofinancement = CAF − dividendes",
+    "Capacité de remboursement en années, comparée au seuil de 3 à 4 ans"
+   ],
+   "corrige": "**1. Méthode soustractive**\n\n| Élément | Montant |\n|---|---|\n| EBE | 165 000 |\n| + autres produits de gestion courante | 3 000 |\n| − autres charges de gestion courante | −4 000 |\n| + produits financiers | 4 000 |\n| − charges financières | −19 000 |\n| − charges exceptionnelles décaissées (pénalités) | −2 000 |\n| − impôt sur les bénéfices | −25 750 |\n| **= CAF** | **121 250** |\n\nLes produits de cession, la VNC et la quote-part de subvention sont exclus : ce sont des opérations en capital ou des éléments non encaissables.\n\n**2. Méthode additive**\n\n| Élément | Montant |\n|---|---|\n| Résultat net | 77 250 |\n| + dotations | 62 000 |\n| − reprises | −6 000 |\n| + VNC des immobilisations cédées | 18 000 |\n| − produits des cessions | −25 000 |\n| − quote-part de subvention virée au résultat | −5 000 |\n| **= CAF** | **121 250** |\n\nLes deux méthodes donnent bien **121 250 €**.\n\n**3.** Autofinancement = 121 250 − 30 000 = **91 250 €**.\n\n**4.** Capacité de remboursement = 300 000 / 121 250 = **2.47 ans**, soit moins de 3 ans : l'entreprise pourrait rembourser ses dettes financières en moins de 2 ans et demi avec sa CAF. Sa capacité d'endettement n'est pas saturée."
+  },
+  {
+   "titre": "Exercice 3 : le bilan fonctionnel de Varenne SA",
+   "enonce": "Bilan comptable de Varenne SA au 31/12/N (en €) :\n\n**Actif**\n\n| Poste | Brut | Amort. / dépr. | Net |\n|---|---|---|---|\n| Immobilisations incorporelles | 40 000 | 10 000 | 30 000 |\n| Immobilisations corporelles | 620 000 | 230 000 | 390 000 |\n| Immobilisations financières | 30 000 | 0 | 30 000 |\n| Stocks | 95 000 | 5 000 | 90 000 |\n| Clients | 160 000 | 8 000 | 152 000 |\n| Autres créances d'exploitation | 12 000 |  | 12 000 |\n| Créances sur cessions d'immobilisations | 9 000 |  | 9 000 |\n| Valeurs mobilières de placement | 15 000 |  | 15 000 |\n| Disponibilités | 21 000 |  | 21 000 |\n| Charges constatées d'avance (exploitation) | 4 000 |  | 4 000 |\n| **Total** |  |  | **753 000** |\n\n**Passif**\n\n| Poste | Montant |\n|---|---|\n| Capital | 200 000 |\n| Réserves | 57 000 |\n| Résultat de l'exercice | 45 000 |\n| Provisions pour risques | 14 000 |\n| Emprunts et dettes auprès des établissements de crédit (1) | 250 000 |\n| Fournisseurs | 110 000 |\n| Dettes fiscales et sociales (exploitation) | 58 000 |\n| Dettes sur immobilisations | 12 000 |\n| Impôt sur les bénéfices à payer | 7 000 |\n| **Total** | **753 000** |\n\n(1) dont concours bancaires courants : 18 000 € et intérêts courus non échus : 3 000 €.\nEffets escomptés non échus : 20 000 €.\n\n1. Présentez le bilan fonctionnel condensé.\n2. Calculez le FRNG, le BFRE, le BFRHE, le BFR et la trésorerie nette.\n3. Vérifiez la relation fondamentale et commentez.",
+   "attendus": [
+    "Actif en valeurs brutes, amortissements et dépréciations en ressources stables",
+    "CBC et EENE en trésorerie passive, EENE ajoutés aux clients",
+    "ICNE en dettes hors exploitation",
+    "Totaux emplois = ressources",
+    "FRNG − BFR = TN",
+    "Commentaire sur la dépendance au découvert"
+   ],
+   "corrige": "**1. Bilan fonctionnel**\n\n| Emplois | Montant | Ressources | Montant |\n|---|---|---|---|\n| **Emplois stables** (immobilisations brutes : 40 000 + 620 000 + 30 000) | **690 000** | **Ressources stables** | **798 000** |\n|  |  | Capitaux propres (200 000 + 57 000 + 45 000) | 302 000 |\n|  |  | Amortissements et dépréciations (10 000 + 230 000 + 5 000 + 8 000) | 253 000 |\n|  |  | Provisions pour risques | 14 000 |\n|  |  | Dettes financières (250 000 − 18 000 − 3 000) | 229 000 |\n| **Actif circulant d'exploitation** (95 000 + 160 000 + 20 000 EENE + 12 000 + 4 000) | **291 000** | **Dettes d'exploitation** (110 000 + 58 000) | **168 000** |\n| **Actif circulant hors exploitation** (créances sur cessions) | **9 000** | **Dettes hors exploitation** (12 000 + 7 000 + 3 000 ICNE) | **22 000** |\n| **Trésorerie active** (15 000 + 21 000) | **36 000** | **Trésorerie passive** (18 000 CBC + 20 000 EENE) | **38 000** |\n| **Total** | **1 026 000** | **Total** | **1 026 000** |\n\n**2.**\n- **FRNG** = 798 000 − 690 000 = **108 000 €**\n- **BFRE** = 291 000 − 168 000 = **123 000 €**\n- **BFRHE** = 9 000 − 22 000 = **−13 000 €** (ressource)\n- **BFR** = 123 000 − 13 000 = **110 000 €**\n- **Trésorerie nette** = 36 000 − 38 000 = **−2 000 €**\n\n**3.** Vérification : FRNG − BFR = 108 000 − 110 000 = **−2 000 € = TN**.\n\nLe FRNG est positif : les ressources stables financent tous les investissements et dégagent 108 000 € de marge. Mais il ne couvre pas tout à fait le BFR (110 000 €) : la trésorerie est légèrement négative et l'entreprise dépend du découvert et de l'escompte. Il faut soit augmenter le FRNG (emprunt à long terme, mise en réserve des bénéfices), soit réduire le BFR (délais clients, stocks)."
+  },
+  {
+   "titre": "Exercice 4 : les ratios de Varenne SA",
+   "enonce": "Reprenez Varenne SA (exercice 3). Informations complémentaires pour N :\n- CA HT : 1 200 000 € ; achats HT : 540 000 € ; TVA à 20 % sur les ventes et les achats.\n- Stock au 1/1 : 90 000 € ; stock au 31/12 : 95 000 € (valeurs brutes) ; consommations de l'exercice : 555 000 €.\n- EBE : 150 000 € ; résultat d'exploitation : 80 000 € ; CAF : 95 000 € ; charges d'intérêts : 12 000 €.\n- Actif économique = emplois stables + BFRE.\n\nCalculez et interprétez :\n1. La durée de rotation des stocks, le délai clients (avec les EENE) et le délai fournisseurs.\n2. L'autonomie financière (capitaux propres / total du bilan comptable), le ratio d'endettement et la capacité de remboursement.\n3. La rentabilité économique, la rentabilité financière, le coût de la dette et le taux de marge d'EBE. L'effet de levier est-il positif ?",
+   "attendus": [
+    "Montants TTC pour les délais (× 1,2)",
+    "EENE ajoutés aux créances clients",
+    "Stock moyen",
+    "Unités : jours, %, années",
+    "Comparaison rentabilité économique / coût de la dette"
+   ],
+   "corrige": "**1. Rotation et délais**\n- Stock moyen = (90 000 + 95 000) / 2 = 92 500 € ; rotation = 92 500 / 555 000 × 360 = **60 jours**.\n- CA TTC = 1 200 000 × 1,2 = 1 440 000 € ; délai clients = (160 000 + 20 000) / 1 440 000 × 360 = **45 jours**.\n- Achats TTC = 540 000 × 1,2 = 648 000 € ; délai fournisseurs = 110 000 / 648 000 × 360 = **61 jours**.\n\nLes clients paient en 45 jours alors que l'entreprise paie ses fournisseurs en 61 jours : ce décalage favorable limite le BFR, mais les 60 jours de stock l'alourdissent.\n\n**2. Structure**\n- Autonomie financière = 302 000 / 753 000 = **40.1 %** (satisfaisant, au-dessus de 30 %).\n- Endettement = 229 000 / 302 000 = **0.76** (inférieur à 1 : l'entreprise peut encore emprunter).\n- Capacité de remboursement = 229 000 / 95 000 = **2.4 ans** (sous le seuil de 3 à 4 ans).\n\n**3. Rentabilité**\n- Actif économique = 690 000 + 123 000 = 813 000 € ; rentabilité économique = 80 000 / 813 000 = **9.8 %**.\n- Rentabilité financière = 45 000 / 302 000 = **14.9 %**.\n- Coût de la dette = 12 000 / 229 000 = **5.2 %**.\n- Taux de marge d'EBE = 150 000 / 1 200 000 = **12.5 %**.\n\nLa rentabilité économique (9.8 %) dépasse le coût de la dette (5.2 %) : **l'effet de levier est positif**, l'endettement améliore la rentabilité des capitaux propres (14.9 %)."
+  },
+  {
+   "titre": "Exercice 5 : diagnostic sur deux exercices",
+   "enonce": "Voici les indicateurs de Varenne SA sur deux exercices :\n\n| Indicateur | N−1 | N |\n|---|---|---|\n| Chiffre d'affaires HT | 1 100 000 | 1 200 000 |\n| EBE | 160 000 | 150 000 |\n| CAF | 110 000 | 95 000 |\n| FRNG | 140 000 | 108 000 |\n| BFR | 90 000 | 110 000 |\n| Trésorerie nette | 50 000 | −2 000 |\n| Délai clients (jours) | 38 | 45 |\n| Rotation des stocks (jours) | 52 | 60 |\n| Endettement (dettes financières / CP) | 0,55 | 0,76 |\n\nEntre les deux exercices, l'entreprise a acheté une machine de 120 000 € payée sur sa trésorerie et a contracté un emprunt de 40 000 €.\n\nRédigez un diagnostic financier structuré (activité et rentabilité, équilibre financier, structure, préconisations).",
+   "attendus": [
+    "Constats chiffrés avec évolutions en € et en %",
+    "Lien investissement autofinancé → baisse du FRNG",
+    "Hausse du BFR plus rapide que le CA (délais clients, stocks)",
+    "Trésorerie devenue négative",
+    "Au moins 3 préconisations concrètes"
+   ],
+   "corrige": "**1. Activité et rentabilité.** Le CA progresse de 9,1 % (1 100 000 € → 1 200 000 €), mais l'EBE recule de 6,3 % (160 000 € → 150 000 €) : le taux de marge d'EBE passe de 14,5 % à 12,5 %. La croissance se fait au détriment de la rentabilité (charges qui augmentent plus vite que l'activité). La CAF baisse de 13,6 % (110 000 € → 95 000 €).\n\n**2. Équilibre financier.** Le FRNG chute de 140 000 € à 108 000 € (−22,9 %) : la machine de 120 000 € a été financée en grande partie par la trésorerie, et l'emprunt de 40 000 € ne couvre qu'un tiers de l'investissement. Dans le même temps, le BFR augmente de 22,2 % (90 000 € → 110 000 €), plus vite que le CA : le délai clients s'allonge de 7 jours (38 → 45) et les stocks de 8 jours (52 → 60). Conséquence : la trésorerie nette passe de +50 000 € à −2 000 € ; l'entreprise dépend désormais du découvert.\n\n**3. Structure.** L'endettement augmente (0,55 → 0,76) mais reste inférieur à 1 : l'entreprise conserve une capacité d'emprunt.\n\n**4. Préconisations.**\n- Financer les investissements par des **ressources stables** : emprunt à moyen terme complémentaire (la capacité de remboursement de 2,4 ans le permet), ou mise en réserve des bénéfices.\n- **Réduire le délai clients** : relances systématiques, escompte pour paiement anticipé, voire affacturage.\n- **Réduire les stocks** : revoir les quantités commandées et le stock de sécurité.\n- Analyser la baisse du taux de marge d'EBE (prix de vente, charges externes, charges de personnel)."
+  },
+  {
+   "titre": "Exercice 6 : effet de levier (express)",
+   "enonce": "Une entreprise a une rentabilité économique de 12 %, un coût de la dette de 6 % et un ratio dettes / capitaux propres de 1,5 (raisonnement avant impôt).\n\n1. Calculez la rentabilité financière avec la formule de l'effet de levier.\n2. Même question si la rentabilité économique tombe à 5 %.\n3. Que concluez-vous sur le risque lié à l'endettement ?",
+   "attendus": [
+    "RF = RE + (RE − i) × D/CP",
+    "Calcul positif puis négatif",
+    "Notion d'effet massue"
+   ],
+   "corrige": "**1.** RF = 12 % + (12 % − 6 %) × 1,5 = 12 % + 9 % = **21 %**. L'effet de levier est positif : l'endettement augmente la rentabilité des associés.\n\n**2.** RF = 5 % + (5 % − 6 %) × 1,5 = 5 % − 1,5 % = **3,5 %**. La rentabilité économique est inférieure au coût de la dette : l'effet de levier devient négatif (**effet massue**).\n\n**3.** L'endettement amplifie les résultats dans les deux sens : il est intéressant tant que la rentabilité économique reste nettement supérieure au taux d'intérêt, mais il devient dangereux si l'activité ralentit. Plus le ratio D/CP est élevé, plus le risque financier est fort."
+  }
+ ]
+}
