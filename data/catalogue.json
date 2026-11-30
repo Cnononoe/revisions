@@ -150,5 +150,21 @@
   "resume": "TVA déductible, exclusions, coefficient de déduction, régimes d'imposition, CA3 et calcul de la TVA à payer.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "fisca-s3-impot-societes-20261130",
+  "matiere": "fisca-s3",
+  "titre": "L'impôt sur les sociétés",
+  "resume": "Résultat fiscal, réintégrations et déductions extra-comptables, taux normal et réduit, déficits, acomptes, solde et liquidation de l'IS.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "sid-s3-tableur-avance-20261130",
+  "matiere": "sid-s3",
+  "titre": "Le tableur avancé pour la gestion",
+  "resume": "Références, SI imbriqués, RECHERCHEX, SOMME.SI.ENS, tableaux croisés dynamiques et graphiques pour analyser des données de gestion.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
