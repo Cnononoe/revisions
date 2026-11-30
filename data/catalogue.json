@@ -309,5 +309,21 @@
   "resume": "Culture et dimensions culturelles (Hofstede, Hall : contexte, temps, espace), stéréotypes, adaptation de la communication, étiquette des affaires selon les zones.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-relation-negociation-20261130",
+  "matiere": "ci-relation",
+  "titre": "La négociation commerciale internationale",
+  "resume": "Préparation, phases, techniques, objections, concessions, négociation interculturelle et conclusion du contrat de vente international (CVIM).",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "grh-s3-bulletin-de-paie-20261130",
+  "matiere": "grh-s3",
+  "titre": "Le bulletin de paie",
+  "resume": "Du salaire brut au net à payer : heures supplémentaires, absences, cotisations salariales et patronales, CSG/CRDS, net imposable et coût employeur.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
