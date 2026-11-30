@@ -341,5 +341,21 @@
   "resume": "ERP, bases de données, processus, sécurité des données et RGPD.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "audit-s4-controle-interne-20261130",
+  "matiere": "audit-s4",
+  "titre": "Le contrôle interne",
+  "resume": "Objectifs, composantes (COSO), procédures de contrôle et séparation des tâches.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "audit-s4-audit-legal-cac-20261130",
+  "matiere": "audit-s4",
+  "titre": "L'audit légal et le commissaire aux comptes",
+  "resume": "Rôle, nomination, missions, opinion et normes du commissaire aux comptes.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
