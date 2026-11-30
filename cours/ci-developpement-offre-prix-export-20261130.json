@@ -1,0 +1,138 @@
+{
+  "id": "ci-developpement-offre-prix-export-20261130",
+  "matiere": "ci-developpement",
+  "titre": "L'offre commerciale et le prix à l'export",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "Adaptation de l'offre (produit, normes), calcul du prix export et cotation selon l'Incoterm, marge, structure du prix, conditions de vente et de paiement, offre écrite.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. Adapter l'offre au marché étranger",
+      "contenu": "### Standardisation ou adaptation\n\n| Stratégie | Principe | Avantage | Limite |\n|---|---|---|---|\n| **Standardisation** | même offre partout | économies d'échelle | peut mal répondre aux attentes locales |\n| **Adaptation** | offre modifiée par pays | meilleure acceptation | coûts de développement |\n\n### Ce que l'on peut adapter\n\n- **Produit** : composition, taille, format, couleur, goût, design ;\n- **Normes et réglementation** : normes techniques (ex. marquage **CE** dans l'UE), étiquetage, langue de la notice, règles sanitaires, tensions électriques et prises ;\n- **Emballage** : protection pour le transport, symboles, langue ;\n- **Services** : garantie, service après-vente, formation, délais de livraison ;\n- **Marque** et nom (vérifier qu'ils ne sont pas pris, ni mal perçus localement).\n\n### Démarche\n\nÉtude du marché et de la réglementation → écart entre l'offre actuelle et les exigences → décision d'adapter ou non, en comparant **coût d'adaptation** et **gain attendu**.\n\n### Pièges\n\n- Ignorer les **certifications** obligatoires (produit bloqué en douane) ;\n- Négliger les **unités de mesure** (pouces, livres) ;\n- Un nom de marque ou un slogan mal traduit."
+    },
+    {
+      "titre": "2. La structure du prix export et la cotation",
+      "contenu": "### Du coût de revient au prix de vente\n\n**Coût de revient (CR)** = coûts de production, de distribution et d'administration. On y ajoute la **marge** pour obtenir le **prix de vente EXW** (départ usine), puis les **frais** jusqu'au point défini par l'Incoterm.\n\n### Taux de marge et taux de marque\n\n- **Taux de marge** = marge / coût de revient ;\n- **Taux de marque** = marge / prix de vente.\n\nPrix de vente = CR × (1 + taux de marge) = CR / (1 − taux de marque).\n\nExemple : CR = 60 €, taux de marque 25 % → PV = 60 / 0,75 = **80 €** (marge 20 €, soit 33,33 % du coût).\n\n### La cotation : « le prix selon l'Incoterm »\n\nChaque Incoterm définit **jusqu'où** le vendeur supporte les frais. Le prix **s'accroît** à mesure que l'on avance dans le transport :\n\n| Incoterm | Composition du prix |\n|---|---|\n| **EXW** | prix usine |\n| **FCA** | EXW + pré-acheminement + formalités export |\n| **FOB** (maritime) | FCA/EXW + frais jusqu'à bord du navire au port d'embarquement |\n| **CFR** | FOB + fret principal |\n| **CIF** | CFR + assurance (110 % de la valeur) |\n| **CIP** | FCA + fret + assurance (couverture étendue) |\n| **DAP** | + transport jusqu'au lieu de destination (sans déchargement ni droits d'import) |\n| **DDP** | DAP + droits et taxes d'importation |\n\nÀ retenir : les **risques** se transfèrent à un point précis, les **frais** s'arrêtent au lieu convenu ; CIF et CIP incluent une **assurance**.\n\n### Calculer le prix\n\n1. Partir du prix EXW unitaire ou total ;\n2. Ajouter, ligne par ligne, les frais pris en charge par le vendeur ;\n3. Convertir en **devise** si besoin (prix en devise = prix en € × cours) ;\n4. Calculer le **prix unitaire** (prix total / quantité)."
+    },
+    {
+      "titre": "3. Les frais à intégrer et la TVA",
+      "contenu": "### Les frais du vendeur selon la cotation\n\n- **Emballage** export et palettisation ;\n- **Pré-acheminement** : transport de l'usine au point de départ ;\n- **Formalités export** : déclaration en douane, certificats ;\n- **Manutention** et frais de terminal ;\n- **Fret** principal (maritime, aérien, routier) ;\n- **Assurance** transport ;\n- **Frais bancaires** et de garantie (selon le mode de paiement) ;\n- **Frais financiers** (délai de paiement accordé) ;\n- **Commission** d'agent ou de distributeur.\n\n### La TVA à l'export\n\n- **Livraison hors UE** : **exonérée de TVA** (preuve : document douanier de sortie) ;\n- **Livraison intracommunautaire B2B** vers une entreprise de l'UE : **exonérée** si l'acheteur a un **numéro de TVA intracommunautaire** valide ; le client autoliquide la TVA dans son pays ;\n- **Droits de douane** : payés à l'importation par l'importateur (sauf DDP), calculés sur la **valeur en douane** (valeur CIF, c'est-à-dire coût + assurance + fret jusqu'à la frontière de l'UE pour une importation dans l'UE).\n\n### Le prix hors taxe\n\nLe prix de l'offre est donc un prix **HT** sans TVA française pour un client hors UE.\n\n### Le prix de revient export\n\nIl faut y ajouter les frais spécifiques à l'export (emballage, formalités, risques de change, frais de recouvrement), souvent oubliés par la PME qui découvre l'export."
+    },
+    {
+      "titre": "4. Fixer le prix : méthodes et facteurs",
+      "contenu": "### Trois grandes méthodes\n\n| Méthode | Principe | Limite |\n|---|---|---|\n| **Par les coûts** | CR + marge | ignore la concurrence et la demande |\n| **Par la demande** | prix que le client est prêt à payer | exige une étude de marché |\n| **Par la concurrence** | alignement sur les prix du marché | peut éroder la marge |\n\n### Les facteurs d'influence\n\n- **Pouvoir d'achat** local, sensibilité au prix ;\n- **Positionnement** (haut de gamme, milieu, entrée de gamme) ;\n- **Concurrence** et prix du marché ;\n- **Droits de douane**, taxes locales ;\n- **Taux de change** : une monnaie locale qui baisse renchérit le prix pour le client ;\n- **Circuit de distribution** : chaque intermédiaire prend une marge (**escalade des prix**) : le prix consommateur peut être plusieurs fois le prix départ usine.\n\n### Prix de pénétration et d'écrémage\n\n- **Pénétration** : prix bas pour gagner vite des parts de marché ;\n- **Écrémage** : prix élevé au lancement pour une clientèle aisée.\n\n### Facturer en euros ou en devise ?\n\n- **En euros** : l'entreprise ne supporte pas de risque de change, mais le client le supporte (peut freiner la vente) ;\n- **En devise** : plus attractif, mais **risque de change** pour l'exportateur (couvert par un contrat à terme, par exemple).\n\n### Marge de manœuvre\n\nCalculer le **prix plancher** (coûts totaux, marge minimale) et le **prix plafond** (prix de marché) : la négociation se fait **entre les deux**."
+    },
+    {
+      "titre": "5. Les conditions de vente et de paiement",
+      "contenu": "### Les conditions générales de vente (CGV)\n\nEn B2B, les CGV s'appliquent si elles sont **acceptées** par l'acheteur. Elles précisent : prix, Incoterm, délais, paiement, pénalités, réserve de propriété, loi applicable et juridiction compétente.\n\n### Les éléments de l'offre\n\n- **Produit** (référence, quantité, qualité) ;\n- **Prix** (unitaire et total, devise, HT) ;\n- **Incoterm 2020** + **lieu** (ex. *FCA Lyon, Incoterms 2020*) ;\n- **Délai de livraison** ;\n- **Conditions de paiement** : mode, délai, échéance ;\n- **Durée de validité** de l'offre ;\n- **Documents** fournis (facture, packing list, certificat d'origine, etc.).\n\n### Le choix du paiement selon le risque\n\n| Situation | Mode de paiement adapté |\n|---|---|\n| Client nouveau, pays risqué | **crédit documentaire confirmé** ou paiement à l'avance |\n| Client connu, pays stable | **remise documentaire** ou virement à terme |\n| Client de confiance, UE | **virement** (SEPA) à échéance |\n\nPlus le risque est élevé, plus on exige de **garanties**. Le délai accordé constitue un **coût** (frais financiers), à intégrer au prix.\n\n### Délais de paiement en B2B\n\nEn France, le délai maximal convenu est de **60 jours** après la date d'émission de la facture (ou **45 jours fin de mois**) pour les ventes en France ; à l'export, les usages varient mais l'entreprise doit s'adapter au marché."
+    },
+    {
+      "titre": "6. L'offre commerciale écrite",
+      "contenu": "### Le devis ou la proforma\n\nL'offre est formalisée dans un **devis export** ou une **facture proforma**. La proforma est un document **non comptable** qui sert à : obtenir une licence d'importation, ouvrir un crédit documentaire, déclarer en douane, ou valider la commande.\n\n### Structure d'une offre écrite\n\n1. **En-tête** : coordonnées complètes, numéro de TVA intracommunautaire, date, référence ;\n2. **Destinataire** et personne contactée ;\n3. **Objet** de l'offre ;\n4. **Désignation** des produits, quantités, prix unitaires et totaux, devise ;\n5. **Incoterm** et lieu ;\n6. **Conditions** : délais, paiement, validité, garanties ;\n7. **Documents** et formalités ;\n8. **Formule de politesse** adaptée à la culture ; **signature**.\n\n### Qualités de l'offre\n\n- **Claire et précise** (aucune ambiguïté sur les frais) ;\n- **Personnalisée** (besoins du client) ;\n- **Dans la langue** du client ou en anglais ;\n- **Argumentée** : avantages concurrentiels, références ;\n- **Rapide** : une réponse tardive fait perdre l'affaire.\n\n### Le suivi\n\n**Relancer** à une date prévue, répondre aux objections, **négocier** dans la fourchette (plancher/plafond) en contrepartie d'engagements (volume, durée, paiement).\n\n### Les points juridiques\n\nUne offre ferme et précise, acceptée, forme un **contrat** : mentionner la **durée de validité**, la **loi applicable** et, pour une vente internationale de marchandises, la **Convention de Vienne** (CVIM) peut s'appliquer sauf exclusion."
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Un prix export : **prix EXW + frais, ligne par ligne**", "Lire l'**Incoterm** : jusqu'où paie le vendeur ?", "Conclure avec **unité** (€, USD) et prix unitaire", "Vérifier : le prix **augmente** à chaque étape"]},
+    {"titre": "Adapter l'offre", "couleur": "b", "points": ["**Standardisation** ou **adaptation**", "Produit, normes, emballage, services, marque", "**Marquage CE** dans l'UE", "Comparer coût d'adaptation et gain"]},
+    {"titre": "Marge", "couleur": "g", "points": ["Taux de marge = **marge / coût de revient**", "Taux de marque = **marge / prix de vente**", "PV = CR / (1 − taux de marque)", "CR 60 €, marque 25 % : PV **80 €**"]},
+    {"titre": "Cotation : l'escalier", "couleur": "o", "points": ["**EXW** < FCA < FOB < CFR < CIF < DAP < DDP", "FOB : jusqu'à bord du navire", "CFR = FOB + **fret**", "CIF = CFR + **assurance 110 %**"]},
+    {"titre": "DAP et DDP", "couleur": "v", "points": ["**DAP** : livré à destination, sans droits d'import", "**DDP** : DAP + **droits et taxes** d'import", "DDP : obligation maximale du vendeur", "Piège : formalités import dans le pays"]},
+    {"titre": "Frais à intégrer", "couleur": "r", "points": ["Emballage, pré-acheminement, formalités", "Fret, assurance, manutention", "Frais bancaires, financiers", "Commission d'agent"]},
+    {"titre": "TVA", "couleur": "p", "points": ["Hors UE : **exonérée**", "Intracom B2B : exonérée + **n° de TVA valide**", "Droits de douane : payés par l'importateur (sauf DDP)", "Prix en **HT**"]},
+    {"titre": "Méthodes de prix", "couleur": "t", "points": ["Par les **coûts**, la **demande**, la **concurrence**", "**Pénétration** : prix bas", "**Écrémage** : prix haut", "Négocier entre **plancher et plafond**"]},
+    {"titre": "Devise", "couleur": "b", "points": ["Facturer en **€** : risque au client", "En **devise** : risque pour l'exportateur", "Prix en devise = prix en € × cours", "Couverture : contrat à terme"]},
+    {"titre": "Conditions de paiement", "couleur": "g", "points": ["Risque fort : **crédit documentaire confirmé**", "Risque moyen : **remise documentaire**", "UE de confiance : **virement**", "Délai accordé = **coût financier**"]},
+    {"titre": "Offre écrite", "couleur": "o", "points": ["**Devis** ou **proforma**", "Incoterm + lieu + date de validité", "Délai, paiement, documents", "Langue du client"]},
+    {"titre": "Délais B2B France", "couleur": "v", "points": ["**60 jours** après émission", "Ou **45 jours fin de mois**", "À l'export : usages locaux", "CGV acceptées par l'acheteur"]}
+  ],
+  "quiz": [
+    {"titre": "Les essentiels", "questions": [
+      {"q": "Quelle stratégie consiste à proposer la même offre dans tous les pays ?", "options": ["L'adaptation", "La standardisation", "L'écrémage", "La pénétration"], "bonne": 1, "explication": "La standardisation vise des économies d'échelle ; l'adaptation modifie l'offre par pays."},
+      {"q": "Le marquage obligatoire pour de nombreux produits vendus dans l'UE est :", "options": ["Le marquage CE", "Le label bio uniquement", "Le code postal", "Le code barres"], "bonne": 0, "explication": "Le marquage CE atteste la conformité aux exigences européennes."},
+      {"q": "Le taux de marque se calcule :", "options": ["Marge / coût de revient", "Marge / prix de vente", "Prix de vente / marge", "Coût / marge"], "bonne": 1, "explication": "Taux de marque = marge / prix de vente ; taux de marge = marge / coût."},
+      {"q": "Quel Incoterm correspond au prix départ usine ?", "options": ["DDP", "CIF", "EXW", "DAP"], "bonne": 2, "explication": "EXW (Ex Works) : le vendeur met la marchandise à disposition dans ses locaux."},
+      {"q": "CIF = CFR +", "options": ["Droits de douane", "Assurance", "TVA", "Commission d'agent"], "bonne": 1, "explication": "CIF = coût, assurance et fret : CFR plus l'assurance."},
+      {"q": "Une livraison hors UE est, en TVA française :", "options": ["Taxée à 20 %", "Exonérée", "Taxée à 5,5 %", "Interdite"], "bonne": 1, "explication": "Les exportations hors UE sont exonérées de TVA, sur preuve de sortie."},
+      {"q": "La facture proforma est :", "options": ["Un document comptable obligatoire", "Un document non comptable servant de justificatif", "Une quittance", "Un chèque"], "bonne": 1, "explication": "La proforma n'est pas une facture comptable ; elle sert pour la licence, le crédit documentaire ou la douane."},
+      {"q": "Pour un client nouveau dans un pays à risque, le paiement le plus sûr est :", "options": ["Un virement à 90 jours", "Un crédit documentaire confirmé", "Un chèque à réception", "Aucun paiement"], "bonne": 1, "explication": "Le crédit documentaire confirmé offre l'engagement de banques, donc la meilleure sécurité."},
+      {"q": "Le prix plancher est calculé à partir :", "options": ["Des coûts et de la marge minimale", "Du prix du concurrent", "Du taux de TVA", "Du PIB du pays"], "bonne": 0, "explication": "Plancher = coûts totaux + marge minimale ; plafond = prix de marché."},
+      {"q": "Dans un DDP, qui paie les droits de douane à l'importation ?", "options": ["Le vendeur", "L'acheteur", "La banque", "Le transporteur"], "bonne": 0, "explication": "DDP : le vendeur supporte les droits et taxes d'importation, obligations maximales."}
+    ]},
+    {"titre": "Chiffres, délais et pièges", "questions": [
+      {"q": "Coût de revient 60 €, taux de marque 25 %. Prix de vente ?", "options": ["75 €", "80 €", "85 €", "90 €"], "bonne": 1, "explication": "PV = 60 / (1 − 0,25) = 60 / 0,75 = 80 €. Piège : 60 × 1,25 = 75 € est un taux de marge."},
+      {"q": "Coût de revient 60 €, taux de marge 25 %. Prix de vente ?", "options": ["75 €", "80 €", "85 €", "45 €"], "bonne": 0, "explication": "PV = 60 × 1,25 = 75 €."},
+      {"q": "PV 80 €, CR 60 €. Taux de marge ?", "options": ["25 %", "33,33 %", "20 %", "75 %"], "bonne": 1, "explication": "Marge 20 / CR 60 = 33,33 % ; le taux de marque serait 20 / 80 = 25 %."},
+      {"q": "Prix EXW 10 000 € ; pré-acheminement 400 € ; formalités export 150 €. Prix FCA ?", "options": ["10 400 €", "10 550 €", "10 150 €", "10 950 €"], "bonne": 1, "explication": "10 000 + 400 + 150 = 10 550 €."},
+      {"q": "Prix CFR 20 000 €, assurance 110 % × 0,5 % sur CFR. Prime ?", "options": ["100 €", "110 €", "1 100 €", "22 €"], "bonne": 1, "explication": "20 000 × 1,10 = 22 000 ; × 0,5 % = 110 €."},
+      {"q": "Prix de 5 000 € à convertir en dollars au cours 1 € = 1,10 USD. Prix en USD ?", "options": ["4 545 USD", "5 500 USD", "5 000 USD", "550 USD"], "bonne": 1, "explication": "5 000 × 1,10 = 5 500 USD. Piège : diviser donnerait 4 545."},
+      {"q": "Un prix de 8 800 USD au cours 1 € = 1,10 USD vaut :", "options": ["9 680 €", "8 000 €", "7 200 €", "8 800 €"], "bonne": 1, "explication": "8 800 / 1,10 = 8 000 €."},
+      {"q": "Délai de paiement légal maximum convenu entre professionnels en France :", "options": ["30 jours", "60 jours", "90 jours", "120 jours"], "bonne": 1, "explication": "60 jours après la date d'émission de la facture (ou 45 jours fin de mois)."},
+      {"q": "L'assurance d'un CIF est classiquement calculée sur :", "options": ["100 % de la valeur", "110 % de la valeur", "50 % de la valeur", "200 % de la valeur"], "bonne": 1, "explication": "Convention : 110 % de la valeur de la marchandise."},
+      {"q": "Le prix augmente selon la cotation dans l'ordre :", "options": ["DDP, DAP, CIF, EXW", "EXW, FCA, CFR, CIF, DAP, DDP", "CIF, EXW, DDP, FCA", "DAP, EXW, CIF, DDP"], "bonne": 1, "explication": "Plus le vendeur supporte de frais, plus le prix est élevé : EXW est le plus bas, DDP le plus haut."}
+    ]},
+    {"titre": "Mises en situation", "questions": [
+      {"q": "Un importateur indien demande un prix livré chez lui, droits payés. Quel Incoterm ?", "options": ["EXW", "FOB", "DDP", "CPT"], "bonne": 2, "explication": "DDP : le vendeur livre, droits et taxes d'importation acquittés."},
+      {"q": "Prix EXW 50 000 € ; transport 1 500 € ; formalités 500 € ; fret 4 000 € ; assurance 300 €. Prix CIF ?", "options": ["52 000 €", "56 300 €", "56 000 €", "54 000 €"], "bonne": 1, "explication": "50 000 + 1 500 + 500 + 4 000 + 300 = 56 300 €."},
+      {"q": "Marge unitaire de 12 € pour un CR de 48 €. Taux de marque ?", "options": ["20 %", "25 %", "80 %", "12 %"], "bonne": 0, "explication": "PV = 60 ; marque = 12 / 60 = 20 % (le taux de marge serait 25 %)."},
+      {"q": "100 articles, prix total FOB 7 300 €. Prix unitaire ?", "options": ["73 €", "7,30 €", "730 €", "7 300 €"], "bonne": 0, "explication": "7 300 / 100 = 73 € par article."},
+      {"q": "Une PME vend à un client allemand (B2B) avec un n° de TVA intracommunautaire valide. La facture :", "options": ["Comporte 20 % de TVA française", "Est exonérée de TVA, avec mention du régime", "Est taxée à 5,5 %", "N'est pas nécessaire"], "bonne": 1, "explication": "Livraison intracommunautaire B2B : exonération, le client autoliquide la TVA."},
+      {"q": "Un client étranger exige de payer en devise. L'exportateur court un risque :", "options": ["De change", "De changement de langue", "De saisie", "D'inflation française"], "bonne": 0, "explication": "Facturer en devise expose l'exportateur à la variation du cours."},
+      {"q": "Le concurrent vend 120 € ; notre coût total est 90 € ; marge minimale visée 15 €. La négociation se situe :", "options": ["Entre 105 € et 120 €", "Entre 90 € et 100 €", "Au-dessus de 120 €", "En dessous de 90 €"], "bonne": 0, "explication": "Plancher = 90 + 15 = 105 € ; plafond = 120 € (prix de marché)."},
+      {"q": "Une entreprise accorde 60 jours de crédit à un client. Ce délai :", "options": ["N'a aucun coût", "Représente un coût financier à intégrer", "Réduit la TVA", "Annule le risque"], "bonne": 1, "explication": "Le crédit client immobilise de la trésorerie : frais financiers à répercuter."},
+      {"q": "Un produit électrique exporté dans un pays aux prises différentes nécessite :", "options": ["Aucune adaptation", "Une adaptation (prises, tension, normes)", "Un autre Incoterm", "Une baisse de TVA"], "bonne": 1, "explication": "Normes et prises sont des adaptations de produit classiques."},
+      {"q": "L'offre mentionne « FCA Lyon, Incoterms 2020 ». Que faut-il toujours préciser ?", "options": ["Le lieu et la version des Incoterms", "Le nom du transporteur uniquement", "Le numéro de téléphone", "Rien"], "bonne": 0, "explication": "Un Incoterm doit être suivi du lieu nommé et de la version (2020)."}
+    ]}
+  ],
+  "cartes": [
+    {"q": "Standardisation", "r": "Même offre dans tous les pays (économies d'échelle)."},
+    {"q": "Adaptation", "r": "Offre modifiée selon le pays (produit, normes, emballage)."},
+    {"q": "Taux de marge", "r": "Marge / coût de revient."},
+    {"q": "Taux de marque", "r": "Marge / prix de vente."},
+    {"q": "PV avec taux de marque", "r": "CR / (1 − taux de marque)."},
+    {"q": "FCA = ?", "r": "EXW + pré-acheminement + formalités export."},
+    {"q": "CFR = ?", "r": "FOB + fret principal."},
+    {"q": "CIF = ?", "r": "CFR + assurance (110 %)."},
+    {"q": "DAP", "r": "Livré à destination, sans droits d'import."},
+    {"q": "DDP", "r": "DAP + droits et taxes d'importation."},
+    {"q": "TVA hors UE", "r": "Exonérée (preuve de sortie)."},
+    {"q": "TVA intracom B2B", "r": "Exonérée si n° de TVA valide ; autoliquidation."},
+    {"q": "Prix plancher", "r": "Coûts + marge minimale."},
+    {"q": "Prix plafond", "r": "Prix du marché."},
+    {"q": "Pénétration vs écrémage", "r": "Prix bas pour gagner des parts / prix haut pour une clientèle aisée."},
+    {"q": "Prix en devise", "r": "Prix en € × cours."},
+    {"q": "Facture proforma", "r": "Document non comptable, pour licence, crédit documentaire, douane."},
+    {"q": "Mentions de l'Incoterm", "r": "Sigle + lieu + version (Incoterms 2020)."},
+    {"q": "Délai de paiement B2B maximum", "r": "60 jours (ou 45 jours fin de mois)."},
+    {"q": "Paiement le plus sûr", "r": "Crédit documentaire confirmé."}
+  ],
+  "carteMentale": {"centre": "Offre et prix à l'export", "branches": [
+    {"titre": "Adapter l'offre", "items": ["Standardisation / adaptation", {"t": "Ce qu'on adapte", "sous": ["Produit", "Normes (CE)", "Emballage", "Services"]}]},
+    {"titre": "Structure du prix", "items": ["Coût de revient + marge", {"t": "Taux", "sous": ["Marge / coût", "Marque / prix de vente"]}, "Frais export"]},
+    {"titre": "Cotation Incoterm", "items": [{"t": "EXW à DDP", "sous": ["FCA", "CFR", "CIF = assurance 110 %", "DAP", "DDP"]}, "Prix croissant"]},
+    {"titre": "TVA et douane", "items": ["Hors UE exonéré", "Intracom B2B exonéré", "Droits payés à l'import"]},
+    {"titre": "Fixer le prix", "items": [{"t": "Méthodes", "sous": ["Coûts", "Demande", "Concurrence"]}, "Plancher et plafond", "Devise et change"]},
+    {"titre": "Offre écrite", "items": ["Devis, proforma", "Conditions de paiement", {"t": "Paiement selon risque", "sous": ["Crédit documentaire", "Remise documentaire", "Virement"]}]}
+  ]},
+  "redaction": [
+    {
+      "titre": "Exercice chiffré : cotation CIF",
+      "enonce": "**Maison Delcour** (Lille, mobilier de jardin) répond à une demande d'un importateur de **Casablanca** pour **1 000 chaises**. Données :\n\n| Poste | Montant (€) |\n|---|---|\n| Prix EXW du lot | 45 000 |\n| Transport usine → port du Havre | 1 200 |\n| Formalités et manutention export | 800 |\n| Fret maritime Le Havre → Casablanca | 3 500 |\n\nAssurance : taux de **0,4 %** appliqué à **110 %** du prix CFR (simplification).\nCours : **1 € = 10,8 MAD** (dirhams).\n\n1. Calculez le prix FOB Le Havre puis CFR Casablanca.\n2. Calculez la prime d'assurance et le prix CIF.\n3. Calculez le prix unitaire CIF en euros et en MAD.\n4. La TVA française s'applique-t-elle ? Justifiez.",
+      "attendus": ["FOB = 47 000", "CFR = 50 500", "Prime 222,20 et CIF 50 722,20", "Prix unitaire en € et en MAD", "Exonération export hors UE"],
+      "corrige": "**1. FOB** = 45 000 + 1 200 + 800 = **47 000 €**. **CFR** = 47 000 + 3 500 = **50 500 €**.\n\n**2. Assurance** : 50 500 × 110 % = 55 550 ; × 0,4 % = **222,20 €**. **CIF** = 50 500 + 222,20 = **50 722,20 €**.\n\n**3. Prix unitaire** : 50 722,20 / 1 000 = **50,72 €** (arrondi) ; en MAD : 50 722,20 × 10,8 = 547 799,76 MAD pour le lot, soit **547,80 MAD** par chaise.\n\n**4. TVA** : non. Le Maroc est hors UE : la livraison est **exonérée de TVA** (art. 262 I du CGI) sur preuve de sortie (déclaration d'exportation). Les droits de douane marocains seront dus par l'importateur, sauf DDP."
+    },
+    {
+      "titre": "Exercice chiffré : du coût de revient à la cotation DAP",
+      "enonce": "**Cosméa** (cosmétiques, Grasse) vend **2 000 coffrets** à un distributeur de **Milan** (Italie).\n\n- Coût de revient unitaire : **12 €** ;\n- Taux de marque visé : **25 %** ;\n- Transport usine → Milan (DAP) : **1 440 € pour le lot** ;\n- Emballage export : **0,30 € par coffret**.\n\n1. Calculez le prix de vente unitaire EXW (marge incluse).\n2. Ajoutez l'emballage export puis calculez le prix total EXW du lot.\n3. Calculez le prix DAP du lot et unitaire.\n4. Le client italien a un numéro de TVA valide : quel régime de TVA ?",
+      "attendus": ["PV EXW = 16", "Ajout emballage et total", "DAP total et unitaire", "Exonération intracom"],
+      "corrige": "**1.** PV = 12 / (1 − 0,25) = 12 / 0,75 = **16 €** (marge 4 €).\n\n**2.** Emballage : 0,30 € → 16,30 € par coffret. Lot EXW : 16,30 × 2 000 = **32 600 €**.\n\n**3.** DAP = 32 600 + 1 440 = **34 040 €** ; unitaire = 34 040 / 2 000 = **17,02 €**.\n\n**4.** Livraison intracommunautaire B2B : **exonérée de TVA** car l'acheteur est un assujetti identifié (n° de TVA valide), l'Italie étant dans l'UE ; l'acheteur autoliquide la TVA. Mentions obligatoires : « Exonération de TVA, art. 262 ter I du CGI » et le n° de TVA du client."
+    },
+    {
+      "titre": "Exercice chiffré : fixer un prix entre plancher et plafond",
+      "enonce": "**Optic Rivière** (Jura) exporte des lunettes aux États-Unis. Coût de revient total : **38 €** la paire ; marge minimale exigée : **7 €** ; frais export par paire (emballage, formalités, frais bancaires) : **2 €**. Le prix de marché FCA des concurrents est de **58 €**. L'entreprise vise un volume de 5 000 paires. Cours : **1 € = 1,10 USD**.\n\n1. Calculez le prix plancher FCA par paire.\n2. Quelle est la marge de manœuvre de négociation ?\n3. Le client propose 50 € la paire pour 5 000 paires. Calculez la marge totale et concluez.\n4. Convertissez le prix plafond en USD.",
+      "attendus": ["Plancher 47", "Fourchette 47-58", "Marge à 50 € : (50 − 40) × 5 000 = 50 000", "Plafond en USD 63,80"],
+      "corrige": "**1. Plancher** : 38 + 2 + 7 = **47 €**.\n\n**2. Marge de manœuvre** : entre **47 €** (plancher) et **58 €** (plafond) : 11 € de latitude.\n\n**3. À 50 €** : marge unitaire = 50 − (38 + 2) = **10 €** ; marge totale = 10 × 5 000 = **50 000 €**. 50 € est supérieur au plancher (47 €) : l'offre est acceptable, surtout si le client s'engage sur un volume ou un paiement rapide ; on peut contre-proposer environ 54 € en contrepartie d'engagements.\n\n**4. Plafond en USD** : 58 × 1,10 = **63,80 USD**."
+    }
+  ]
+}

@@ -213,5 +213,21 @@
   "resume": "Exportation directe, indirecte et concertée, agent commercial, importateur-distributeur, bureau, succursale, filiale, franchise, licence, joint-venture : avantages, inconvénients et critères de choix.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-developpement-prospection-20261130",
+  "matiere": "ci-developpement",
+  "titre": "La prospection à l'international",
+  "resume": "Plan de prospection, ciblage, fichier prospects, salons, missions, outils numériques et réseaux sociaux, appui de Business France et Team France Export, budget et suivi.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-developpement-offre-prix-export-20261130",
+  "matiere": "ci-developpement",
+  "titre": "L'offre commerciale et le prix à l'export",
+  "resume": "Adaptation de l'offre, calcul du prix export et cotation selon l'Incoterm, marge, conditions de vente et de paiement, offre écrite.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
