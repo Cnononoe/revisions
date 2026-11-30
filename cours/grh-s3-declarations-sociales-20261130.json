@@ -1,0 +1,138 @@
+{
+  "id": "grh-s3-declarations-sociales-20261130",
+  "matiere": "grh-s3",
+  "titre": "Les déclarations sociales",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "La DSN (déclaration sociale nominative), les organismes destinataires, le prélèvement à la source de l'impôt sur le revenu et les obligations de l'employeur.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. La DSN : principe et contenu",
+      "contenu": "### Définition\nLa **déclaration sociale nominative (DSN)** est une déclaration **mensuelle, dématérialisée et unique** : l'employeur transmet, à partir des données de paie, les informations nécessaires à tous les organismes de protection sociale et à l'administration fiscale.\n\nElle remplace la plupart des anciennes déclarations papier (DUE, attestation employeur, bordereaux de cotisations, DADS...). Elle est **obligatoire pour tous les employeurs** du secteur privé.\n\n### Principe « dites-le nous une fois »\n- Les données sont **issues de la paie** : une seule saisie, plusieurs destinataires.\n- Elle est **nominative** : une ligne par salarié (identité, contrat, rémunération, cotisations, temps de travail).\n- Elle est transmise par le **logiciel de paie** ou via le portail **net-entreprises**.\n\n### Deux types de déclarations\n| Type | Contenu | Quand |\n|---|---|---|\n| **DSN mensuelle** | Rémunérations, cotisations, PAS, effectifs | Chaque mois, pour le mois de paie M |\n| **Signalements d'événements** | Arrêt de travail, fin de contrat, reprise après arrêt | Au moment de l'événement |\n\n### Les signalements d'événements\n- **Arrêt de travail** : permet à la CPAM de calculer les indemnités journalières (attestation de salaire).\n- **Fin du contrat de travail** : remplace l'attestation employeur destinée à France Travail (ouverture des droits au chômage).\n- **Reprise** après arrêt de travail.\nIls doivent être transmis **rapidement** (en principe dans les **5 jours calendaires** suivant l'événement ou la connaissance de l'arrêt).\n\n### DSN néant et rectificative\n- **DSN « néant »** : aucune rémunération versée dans le mois (à déposer si l'entreprise a déjà des salariés déclarés ou a eu une activité).\n- **DSN rectificative** : annule et remplace une déclaration erronée.",
+      "id": null
+    },
+    {
+      "titre": "2. Les échéances et le paiement des cotisations",
+      "contenu": "### Dates limites (DSN mensuelle de paie du mois M)\n| Effectif de l'entreprise | Date limite de dépôt | Paiement des cotisations URSSAF |\n|---|---|---|\n| **50 salariés et plus** | **5 du mois M+1** | **5 du mois M+1** |\n| **Moins de 50 salariés** | **15 du mois M+1** | **15 du mois M+1** |\n\nSi le jour tombe un samedi, dimanche ou jour férié, l'échéance n'est pas toujours reportée : il faut vérifier le calendrier de l'URSSAF.\n\n### Paiement trimestriel (option)\nLes **employeurs de moins de 11 salariés** peuvent opter pour un paiement **trimestriel** des cotisations (échéance le 15 du mois suivant le trimestre). La DSN reste **mensuelle**.\n\n### Moyens de paiement\n- **Prélèvement SEPA** (mode courant), ordonné à partir de la DSN ;\n- virement.\nLe montant à payer est **calculé à partir de la DSN** : la déclaration vaut donc ordre de paiement.\n\n### Exemple\nL'entreprise Boulanger SAS (12 salariés) verse la paie de novembre le 30 novembre. Sa DSN de novembre doit être déposée au plus tard le **15 décembre**, date à laquelle les cotisations sont aussi prélevées.\n\n### Sanctions\nDéfaut ou retard de DSN, ou DSN erronée : **pénalités** et majorations de retard, redressement possible lors d'un contrôle. Le non-paiement des cotisations entraîne des **majorations de retard**.",
+      "id": null
+    },
+    {
+      "titre": "3. Les organismes destinataires",
+      "contenu": "La DSN est transmise une seule fois mais **répartie entre plusieurs destinataires**.\n\n| Organisme | Rôle | Ce qu'il reçoit |\n|---|---|---|\n| **URSSAF** | Collecte des cotisations du régime général, CSG/CRDS | Cotisations maladie, vieillesse, allocations familiales, AT-MP, CSG/CRDS |\n| **CPAM / Assurance maladie** | Prestations maladie, maternité, accidents du travail | Signalements d'arrêts, attestations de salaire |\n| **France Travail** | Assurance chômage | Cotisations chômage, fin de contrat (droits au chômage) |\n| **Agirc-Arrco** | Retraite complémentaire | Cotisations de retraite complémentaire |\n| **CNAV (Assurance retraite)** | Retraite de base | Carrière du salarié |\n| **Organismes de prévoyance et mutuelles** | Santé et prévoyance complémentaires | Cotisations et bénéficiaires |\n| **DGFiP** (administration fiscale) | Impôt sur le revenu | Montants du **prélèvement à la source** |\n| **Caisses de congés payés, DREETS...** | Selon l'activité | Données spécifiques |\n\n### Précision\nL'employeur ne paie en pratique qu'**un seul prélèvement** à l'URSSAF pour une grande partie des cotisations ; la répartition entre organismes se fait ensuite en interne. Seules certaines cotisations (prévoyance, mutuelle, caisses spécifiques) peuvent être réglées à part.",
+      "id": null
+    },
+    {
+      "titre": "4. Le prélèvement à la source (PAS)",
+      "contenu": "### Principe\nDepuis le **1er janvier 2019**, l'impôt sur le revenu est prélevé **à la source** : l'employeur retient l'impôt sur le salaire et le reverse à la DGFiP, via la DSN. Le salarié ne gère rien : l'impôt est payé au fur et à mesure.\n\n### Calcul\n**PAS = assiette × taux**\n- **Assiette** : le **net imposable** du mois (et non le net à payer).\n- **Taux** : transmis par la DGFiP à l'employeur via la DSN (retour d'information), à chaque mise à jour.\n\n### Les trois taux\n| Taux | Quand | Particularité |\n|---|---|---|\n| **Taux personnalisé** | Cas général | Calculé par l'administration d'après la dernière déclaration de revenus du foyer |\n| **Taux individualisé** | Sur option du salarié (couples) | Répartit l'impôt selon les revenus de chacun |\n| **Taux non personnalisé (neutre)** | Option du salarié (confidentialité) ou taux inconnu (nouvelle embauche) | Barème fixé par la loi selon le salaire et le lieu de résidence |\n\nL'employeur **n'a pas à connaître** la composition du foyer. Il applique le taux reçu. Il doit **garder confidentiel** ce taux : sa divulgation est sanctionnée pénalement.\n\n### Exemple chiffré\nNet imposable : **2 400 €** ; taux personnalisé : **7,5 %** ; net à payer avant impôt : **1 950 €**.\n- PAS = 2 400 × 7,5 % = **180 €**\n- Net à payer = 1 950 − 180 = **1 770 €**\n\n### Rôle de l'employeur\n- appliquer le taux reçu **à partir du mois suivant** sa réception ;\n- afficher sur le bulletin : assiette, taux, montant du PAS et net après impôt ;\n- **reverser** à la DGFiP via la DSN, sous peine de sanctions.\n\n### Cas particuliers\nLes revenus des **indépendants** ne sont pas concernés par la retenue employeur (acomptes prélevés par l'administration). Les **crédits et réductions d'impôt** sont versés ou régularisés selon des règles propres.",
+      "id": null
+    },
+    {
+      "titre": "5. Les obligations de l'employeur",
+      "contenu": "### Avant et à l'embauche\n- **Déclaration préalable à l'embauche (DPAE)** auprès de l'URSSAF, au plus tôt **8 jours** avant et au plus tard **avant la prise de poste**.\n- Inscription au registre unique du personnel.\n\n### Pendant le contrat\n- Établir un **bulletin de paie** chaque mois (version papier ou électronique, sauf opposition du salarié) ; le conserver **5 ans** (double côté employeur).\n- Transmettre la **DSN mensuelle** et payer les cotisations aux **échéances**.\n- Signaler les **arrêts de travail** et les reprises.\n- Appliquer le **taux de PAS** reçu.\n\n### En fin de contrat\n- Signalement de **fin de contrat** par la DSN (qui remplace l'attestation employeur).\n- Remettre au salarié : **certificat de travail**, **solde de tout compte**, **attestation France Travail** (désormais via la DSN).\n\n### Responsabilités et contrôles\n- L'URSSAF peut contrôler les déclarations sur **3 ans** (+ l'année en cours) ; un **redressement** est possible.\n- Sanctions : majorations de retard, pénalités, voire sanctions pénales en cas de travail dissimulé.\n- La **confidentialité** des données (RGPD) doit être respectée : seules les personnes habilitées accèdent aux données de paie.\n\n### Méthode\nAvant de déclarer : **contrôler la cohérence** (effectif, bases, taux, PAS) ; le logiciel de paie signale les anomalies, mais le responsable reste l'employeur.",
+      "id": null
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Identifier **qui** déclare, **quoi**, **à qui**, **quand**", "Citer l'échéance selon l'effectif (**5** ou **15**)", "Poser le calcul du PAS : **net imposable × taux**", "Conclure sur la sanction ou l'obligation"]},
+    {"titre": "DSN : définition", "couleur": "b", "points": ["Déclaration **sociale nominative**", "**Mensuelle**, dématérialisée, unique", "Issue des données de **paie**", "Obligatoire pour **tous** les employeurs"]},
+    {"titre": "Deux types de DSN", "couleur": "b", "points": ["**Mensuelle** : paie du mois M", "**Signalements** : arrêt, fin de contrat, reprise", "Signalement sous **5 jours calendaires**", "DSN **néant** si aucune paie"]},
+    {"titre": "Échéances", "couleur": "r", "points": ["**≥ 50 salariés** : le **5** de M+1", "**< 50 salariés** : le **15** de M+1", "Paiement = même date que le dépôt", "Option **trimestrielle** si **< 11 salariés**"]},
+    {"titre": "Paiement", "couleur": "r", "points": ["**Prélèvement SEPA** ou virement", "La DSN vaut **ordre de paiement**", "Retard : **majorations**"]},
+    {"titre": "URSSAF et CPAM", "couleur": "g", "points": ["**URSSAF** : cotisations, CSG/CRDS", "**CPAM** : indemnités, arrêts, attestation de salaire"]},
+    {"titre": "Chômage et retraite", "couleur": "g", "points": ["**France Travail** : cotisations chômage, fin de contrat", "**Agirc-Arrco** : retraite complémentaire", "**CNAV** : retraite de base"]},
+    {"titre": "Prévoyance et DGFiP", "couleur": "g", "points": ["**Prévoyance/mutuelle** : cotisations, bénéficiaires", "**DGFiP** : reçoit le **PAS**"]},
+    {"titre": "PAS : calcul", "couleur": "o", "points": ["Assiette = **net imposable**", "**PAS = assiette × taux**", "Net à payer = net avant impôt − PAS", "Depuis le **1er janvier 2019**"]},
+    {"titre": "Les 3 taux de PAS", "couleur": "o", "points": ["**Personnalisé** : cas général", "**Individualisé** : couples, sur option", "**Neutre** : sur option ou taux inconnu"]},
+    {"titre": "Rôle de l'employeur dans le PAS", "couleur": "o", "points": ["Applique le taux **reçu** de la DGFiP", "**Reverse** via la DSN", "Taux **confidentiel**", "Mentions sur le bulletin"]},
+    {"titre": "Obligations employeur", "couleur": "v", "points": ["**DPAE** avant la prise de poste", "Bulletin conservé **5 ans**", "Fin de contrat : certificat, solde, attestation", "Contrôle URSSAF sur **3 ans**"]}
+  ],
+  "quiz": [
+    {"titre": "Les essentiels", "questions": [
+      {"q": "Que signifie DSN ?", "options": ["Déclaration salariale nationale", "Déclaration sociale nominative", "Document social normalisé", "Déclaration sécurisée numérique"], "bonne": 1, "explication": "DSN = déclaration sociale nominative : mensuelle, dématérialisée, issue de la paie."},
+      {"q": "Quelle est la périodicité de la DSN de paie ?", "options": ["Annuelle", "Trimestrielle", "Mensuelle", "Hebdomadaire"], "bonne": 2, "explication": "La DSN est mensuelle, même si certains petits employeurs peuvent payer leurs cotisations par trimestre."},
+      {"q": "D'où proviennent les données de la DSN ?", "options": ["De la comptabilité générale", "Des données de paie", "Du registre du personnel uniquement", "Des déclarations de TVA"], "bonne": 1, "explication": "La DSN est alimentée par la paie : saisie unique, plusieurs destinataires."},
+      {"q": "Quel organisme reçoit le prélèvement à la source collecté par l'employeur ?", "options": ["L'URSSAF seule", "La DGFiP", "France Travail", "L'Agirc-Arrco"], "bonne": 1, "explication": "Le PAS est un impôt sur le revenu : il est reversé à la DGFiP via la DSN."},
+      {"q": "Quelle est l'assiette du prélèvement à la source sur salaire ?", "options": ["Le salaire brut", "Le net à payer", "Le net imposable", "Le salaire de base"], "bonne": 2, "explication": "PAS = net imposable × taux."},
+      {"q": "Quel événement fait l'objet d'un signalement DSN ?", "options": ["Une augmentation de salaire", "Un arrêt de travail", "Un changement de logiciel de paie", "Un déménagement de l'entreprise"], "bonne": 1, "explication": "Les signalements concernent l'arrêt de travail, la fin de contrat et la reprise."},
+      {"q": "Quel organisme gère la retraite complémentaire des salariés du privé ?", "options": ["CNAV", "Agirc-Arrco", "CPAM", "DREETS"], "bonne": 1, "explication": "L'Agirc-Arrco collecte les cotisations de retraite complémentaire."},
+      {"q": "Que remplace le signalement de fin de contrat dans la DSN ?", "options": ["Le certificat de travail", "Le solde de tout compte", "L'attestation employeur destinée à France Travail", "Le bulletin de paie"], "bonne": 2, "explication": "La DSN transmet directement les informations pour les droits au chômage."},
+      {"q": "Qui choisit le taux de PAS appliqué par l'employeur ?", "options": ["L'employeur librement", "Le salarié au cas par cas", "L'administration fiscale, qui le transmet", "L'URSSAF"], "bonne": 2, "explication": "La DGFiP calcule et transmet le taux ; l'employeur l'applique."},
+      {"q": "Une DSN rectificative sert à :", "options": ["Déclarer un nouveau salarié", "Annuler et remplacer une déclaration erronée", "Reporter l'échéance", "Payer les cotisations"], "bonne": 1, "explication": "La DSN rectificative corrige une déclaration déjà transmise."}
+    ]},
+    {"titre": "Chiffres, délais et pièges", "questions": [
+      {"q": "Une entreprise de 80 salariés doit déposer sa DSN de novembre au plus tard le :", "options": ["5 décembre", "15 décembre", "30 novembre", "31 décembre"], "bonne": 0, "explication": "Effectif de 50 salariés et plus : le 5 du mois M+1."},
+      {"q": "Une entreprise de 20 salariés doit déposer sa DSN de mars au plus tard le :", "options": ["5 mars", "5 avril", "15 avril", "15 mars"], "bonne": 2, "explication": "Moins de 50 salariés : le 15 du mois suivant."},
+      {"q": "Net imposable 2 000 €, taux de PAS 10 %. Montant du PAS ?", "options": ["100 €", "200 €", "20 €", "1 800 €"], "bonne": 1, "explication": "2 000 × 10 % = 200 €. 1 800 € serait le net après impôt, si le net à payer valait le net imposable."},
+      {"q": "Net imposable 2 400 €, taux 7,5 %, net à payer avant impôt 1 950 €. Quel est le net payé au salarié ?", "options": ["1 770 €", "2 220 €", "1 950 €", "1 800 €"], "bonne": 0, "explication": "PAS = 2 400 × 7,5 % = 180 € ; 1 950 − 180 = 1 770 €. Piège : appliquer le taux au net à payer (146 €)."},
+      {"q": "Dans quel délai en principe signaler un arrêt de travail ?", "options": ["Dans les 5 jours calendaires", "Dans les 3 mois", "À la fin de l'année", "Avec la DSN de décembre"], "bonne": 0, "explication": "Le signalement d'événement doit être rapide : en principe 5 jours calendaires."},
+      {"q": "Un employeur de 8 salariés peut-il payer ses cotisations par trimestre ?", "options": ["Non, jamais", "Oui, sur option, mais la DSN reste mensuelle", "Oui, et la DSN devient trimestrielle", "Oui, seulement en janvier"], "bonne": 1, "explication": "L'option trimestrielle concerne les moins de 11 salariés et le paiement uniquement."},
+      {"q": "Pendant combien de temps l'employeur conserve-t-il le double du bulletin de paie ?", "options": ["1 an", "3 ans", "5 ans", "10 ans"], "bonne": 2, "explication": "Le double du bulletin se conserve 5 ans."},
+      {"q": "Quand la DPAE doit-elle être faite ?", "options": ["Dans les 30 jours après l'embauche", "Avant la prise de poste (au plus tôt 8 jours avant)", "Le 15 du mois suivant", "À la fin de la période d'essai"], "bonne": 1, "explication": "La déclaration préalable à l'embauche précède l'arrivée du salarié."},
+      {"q": "Le salarié choisit le taux neutre. Que sait l'employeur ?", "options": ["Le taux personnalisé réel", "Seulement le taux neutre applicable", "Les revenus du conjoint", "L'impôt total du foyer"], "bonne": 1, "explication": "Le taux neutre protège la confidentialité : l'employeur n'a pas accès au taux personnalisé."},
+      {"q": "Sur quelle durée l'URSSAF peut-elle contrôler en principe les cotisations ?", "options": ["1 an", "3 ans plus l'année en cours", "10 ans", "Sans limite"], "bonne": 1, "explication": "Le délai de prescription est de 3 ans (+ l'année en cours)."}
+    ]},
+    {"titre": "Mises en situation", "questions": [
+      {"q": "La société Lumière SARL (25 salariés) a versé la paie d'octobre le 31 octobre. Elle dépose la DSN le 14 novembre. Est-ce dans les délais ?", "options": ["Oui, échéance le 15 novembre", "Non, échéance le 5 novembre", "Non, échéance le 31 octobre", "Oui, échéance le 30 novembre"], "bonne": 0, "explication": "Moins de 50 salariés : dépôt au plus tard le 15 du mois suivant."},
+      {"q": "Un salarié de la société Kiwi est en arrêt maladie depuis le 4 mars. Quel organisme utilise le signalement pour calculer les indemnités ?", "options": ["France Travail", "La CPAM", "L'Agirc-Arrco", "La DGFiP"], "bonne": 1, "explication": "L'attestation de salaire transmise par signalement permet à la CPAM de calculer les indemnités journalières."},
+      {"q": "Un salarié quitte l'entreprise Delta. Pour qu'il puisse faire valoir ses droits au chômage, l'employeur doit :", "options": ["Envoyer un courrier à la CPAM", "Transmettre le signalement de fin de contrat dans la DSN", "Attendre la DSN annuelle", "Prévenir l'URSSAF par téléphone"], "bonne": 1, "explication": "La fin de contrat est signalée par la DSN ; France Travail récupère les informations."},
+      {"q": "Une salariée, embauchée il y a une semaine, n'a pas de taux de PAS transmis. Que fait l'employeur ?", "options": ["N'applique aucun prélèvement", "Applique le taux non personnalisé (neutre)", "Applique 20 %", "Demande le taux au salarié"], "bonne": 1, "explication": "À défaut de taux transmis, on applique le taux neutre de la grille officielle."},
+      {"q": "Le dirigeant de l'entreprise Omega révèle à un collègue le taux de PAS d'un salarié. Cette situation est :", "options": ["Autorisée", "Une atteinte à la confidentialité sanctionnée", "Obligatoire en cas de contrôle", "Une simple erreur sans conséquence"], "bonne": 1, "explication": "Le taux de PAS est confidentiel ; sa divulgation est sanctionnée pénalement."},
+      {"q": "Net imposable de 3 100 €, taux 12 %. Net à payer avant impôt : 2 500 €. Net après PAS ?", "options": ["2 128 €", "2 388 €", "2 872 €", "2 200 €"], "bonne": 0, "explication": "PAS = 3 100 × 12 % = 372 € ; 2 500 − 372 = 2 128 €."},
+      {"q": "Une entreprise n'a versé aucune rémunération en février mais a déjà des salariés déclarés. Que doit-elle déposer ?", "options": ["Rien", "Une DSN néant", "Une DSN rectificative", "Un signalement de reprise"], "bonne": 1, "explication": "En l'absence de paie, une DSN « néant » est déposée."},
+      {"q": "L'employeur a oublié de reverser le PAS retenu aux salariés. La conséquence est :", "options": ["Aucune, c'est le salarié qui paie", "Des pénalités et des sanctions à l'encontre de l'employeur", "Une exonération", "Un report à l'année suivante"], "bonne": 1, "explication": "L'employeur est responsable du reversement des sommes retenues."},
+      {"q": "Un salarié souhaite que son employeur ne connaisse pas son taux d'imposition. Que peut-il demander ?", "options": ["Le taux individualisé", "Le taux non personnalisé", "L'exonération de PAS", "Le paiement en espèces"], "bonne": 1, "explication": "Le taux neutre (non personnalisé) est applicable sur option pour préserver la confidentialité."},
+      {"q": "Une société de 60 salariés a une échéance au 5 décembre qui tombe un samedi. Que faire ?", "options": ["Attendre le lundi sans vérifier", "Vérifier le calendrier officiel de l'URSSAF et anticiper", "Payer en janvier", "Déposer le 15"], "bonne": 1, "explication": "Le report n'est pas toujours automatique : on vérifie et on anticipe pour éviter les majorations."}
+    ]}
+  ],
+  "cartes": [
+    {"q": "DSN : définition ?", "r": "Déclaration sociale nominative, mensuelle, dématérialisée, issue de la paie"},
+    {"q": "Date limite DSN, 50 salariés et plus ?", "r": "Le 5 du mois suivant"},
+    {"q": "Date limite DSN, moins de 50 salariés ?", "r": "Le 15 du mois suivant"},
+    {"q": "Qui peut payer ses cotisations par trimestre ?", "r": "Les employeurs de moins de 11 salariés, sur option"},
+    {"q": "Trois signalements d'événements ?", "r": "Arrêt de travail, fin de contrat, reprise"},
+    {"q": "Délai du signalement d'événement ?", "r": "En principe 5 jours calendaires"},
+    {"q": "DSN néant ?", "r": "Aucune rémunération versée dans le mois"},
+    {"q": "Rôle de l'URSSAF ?", "r": "Collecte les cotisations du régime général et la CSG/CRDS"},
+    {"q": "Rôle de la CPAM ?", "r": "Verse les indemnités journalières maladie/maternité/AT"},
+    {"q": "Rôle de France Travail ?", "r": "Assurance chômage : cotisations et droits"},
+    {"q": "Rôle de l'Agirc-Arrco ?", "r": "Retraite complémentaire des salariés du privé"},
+    {"q": "Assiette du PAS ?", "r": "Le net imposable"},
+    {"q": "Formule du PAS ?", "r": "PAS = net imposable × taux"},
+    {"q": "Date de mise en place du PAS ?", "r": "1er janvier 2019"},
+    {"q": "Les 3 taux de PAS ?", "r": "Personnalisé, individualisé, non personnalisé (neutre)"},
+    {"q": "Qui transmet le taux à l'employeur ?", "r": "La DGFiP, via la DSN"},
+    {"q": "Que remplace le signalement de fin de contrat ?", "r": "L'attestation employeur pour France Travail"},
+    {"q": "Durée de conservation du double du bulletin ?", "r": "5 ans"},
+    {"q": "DPAE : quand ?", "r": "Avant la prise de poste (au plus tôt 8 jours avant)"},
+    {"q": "Période de contrôle URSSAF ?", "r": "3 ans plus l'année en cours"}
+  ],
+  "carteMentale": {"centre": "Les déclarations sociales", "branches": [
+    {"titre": "La DSN", "items": [{"t": "Mensuelle et dématérialisée", "sous": ["Issue de la paie", "Via net-entreprises"]}, {"t": "Signalements", "sous": ["Arrêt de travail", "Fin de contrat", "Reprise"]}, "DSN néant", "DSN rectificative"]},
+    {"titre": "Échéances", "items": [{"t": "50 salariés et plus : le 5", "sous": []}, {"t": "Moins de 50 : le 15", "sous": []}, "Trimestriel si < 11 salariés", "Prélèvement SEPA"]},
+    {"titre": "Organismes", "items": ["URSSAF : cotisations", "CPAM : indemnités", "France Travail : chômage", "Agirc-Arrco : retraite", "DGFiP : PAS"]},
+    {"titre": "Prélèvement à la source", "items": [{"t": "PAS = net imposable × taux", "sous": ["Depuis 2019"]}, {"t": "Trois taux", "sous": ["Personnalisé", "Individualisé", "Neutre"]}, "Confidentialité du taux"]},
+    {"titre": "Obligations de l'employeur", "items": ["DPAE avant l'embauche", "Bulletin conservé 5 ans", "Documents de fin de contrat", "Contrôle URSSAF 3 ans"]}
+  ]},
+  "redaction": [
+    {
+      "titre": "Cas pratique : DSN et échéances",
+      "enonce": "La société **Pâtisserie Mirabelle SAS** emploie **42 salariés**. Le 30 novembre 2026, elle verse la paie du mois. Le 3 décembre, un salarié, M. Aubry, est placé en arrêt maladie. Le 20 décembre, un autre salarié, Mme Perrin, démissionne et son contrat prend fin le même jour.\n\n1. Quelle est la date limite de dépôt de la DSN de novembre ? Justifiez.\n2. Quels signalements doivent être faits et à quels organismes bénéficient-ils ?\n3. Quelles pièces de fin de contrat l'employeur doit-il remettre à Mme Perrin ?",
+      "attendus": ["Effectif inférieur à 50 : 15 décembre", "Signalement d'arrêt de travail (CPAM) dans les 5 jours", "Signalement de fin de contrat (France Travail)", "Certificat de travail, solde de tout compte, attestation"],
+      "corrige": "**1.** Effectif de 42 salariés (moins de 50) : la DSN de novembre doit être déposée et les cotisations payées au plus tard le **15 décembre 2026**.\n\n**2.** Arrêt de M. Aubry : signalement d'arrêt de travail, dans les 5 jours calendaires, utilisé par la **CPAM** pour calculer les indemnités journalières. Fin du contrat de Mme Perrin : signalement de fin de contrat, qui permet à **France Travail** d'étudier ses droits.\n\n**3.** L'employeur remet le **certificat de travail**, le **solde de tout compte** et l'**attestation destinée à France Travail** (transmise par la DSN). Le dernier bulletin de paie est établi."
+    },
+    {
+      "titre": "Cas pratique : le prélèvement à la source",
+      "enonce": "Mme Lopez, salariée de **Transports Ardent SA**, a un net imposable de **2 800 €** en janvier 2027 et un net à payer avant impôt de **2 250 €**. L'administration a transmis un taux personnalisé de **9,3 %**. En février, Mme Lopez opte pour le taux neutre.\n\n1. Calculez le PAS de janvier et le net réellement versé.\n2. Quel est le rôle de l'employeur dans ce dispositif ?\n3. Que change l'option pour le taux neutre pour l'employeur ?",
+      "attendus": ["PAS = 2 800 × 9,3 % = 260,40 €", "Net versé = 1 989,60 €", "Employeur collecteur et payeur à la DGFiP", "Taux neutre : l'employeur ne connaît pas le taux réel"],
+      "corrige": "**1.** PAS = 2 800 × 9,3 % = **260,40 €**. Net versé = 2 250 − 260,40 = **1 989,60 €**.\n\n**2.** L'employeur applique le taux transmis par la DGFiP, retient le PAS, le fait figurer sur le bulletin et le **reverse** à la DGFiP via la DSN. Il garde le taux confidentiel.\n\n**3.** Avec le taux neutre, l'employeur applique la grille officielle sans connaître le taux personnalisé de Mme Lopez ; le prélèvement peut être plus ou moins élevé que son impôt réel, la différence étant régularisée ensuite par l'administration."
+    },
+    {
+      "titre": "Cas pratique : obligations et contrôle",
+      "enonce": "La société **Atelier Verdier SARL** (9 salariés) a oublié de déposer la DSN de juin 2026 et a embauché Mme Caron le 1er septembre sans l'avoir déclarée avant. Un contrôle de l'URSSAF a lieu en janvier 2027.\n\n1. Quelles obligations n'ont pas été respectées ?\n2. Quelles sont les conséquences possibles ?\n3. Quelles mesures préventives conseillez-vous ?",
+      "attendus": ["DSN non déposée", "DPAE non faite avant la prise de poste", "Pénalités, majorations de retard, redressement", "Calendrier des échéances, contrôle de cohérence"],
+      "corrige": "**1.** La société n'a pas déposé sa DSN de juin (échéance : 15 juillet) et n'a pas fait la **DPAE** avant la prise de poste de Mme Caron.\n\n**2.** L'URSSAF peut appliquer des **pénalités** et **majorations de retard**, procéder à un **redressement** (le contrôle peut porter sur 3 ans plus l'année en cours) et, si l'omission est volontaire, y voir du travail dissimulé.\n\n**3.** Mettre en place un calendrier des échéances (le 15 du mois suivant), automatiser les rappels dans le logiciel de paie, faire la DPAE avant toute embauche et contrôler la cohérence des données avant chaque dépôt."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "sid-s3-systeme-information-20261130",
+  "matiere": "sid-s3",
+  "titre": "Le système d'information de l'entreprise",
+  "source": "reference",
+  "createdAt": "2026-11-30",
+  "enrichi": null,
+  "resume": "ERP, bases de données, processus, sécurité des données et RGPD dans le système d'information de l'entreprise.",
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "chapitres": [
+    {
+      "titre": "1. Le système d'information (SI)",
+      "contenu": "### Définition\nLe **système d'information (SI)** est l'ensemble organisé des **ressources** (matériels, logiciels, données, procédures, personnes) qui permet de **collecter, stocker, traiter et diffuser** l'information dans l'entreprise.\n\n### Les quatre fonctions\n| Fonction | Rôle | Exemple |\n|---|---|---|\n| **Collecter** | Saisir ou capter les données | Saisie d'une commande, lecteur de code-barres |\n| **Stocker** | Conserver les données | Base de données, serveur |\n| **Traiter** | Calculer, transformer | Facturation, paie, tableaux de bord |\n| **Diffuser** | Communiquer | Intranet, e-mail, reporting |\n\n### SI et système informatique\nLe **système informatique** est la partie technique (machines, réseaux, logiciels). Le **SI** est plus large : il inclut aussi les **procédures** et les **acteurs**.\n\n### Rôle pour le gestionnaire\nLe SI soutient les **décisions** (tableaux de bord), assure la **traçabilité** des opérations (pistes d'audit comptables) et permet l'**automatisation** de la comptabilité, de la paie et de la facturation.\n\n### Les niveaux de décision\n- **Opérationnel** : traitement quotidien (factures, écritures) ;\n- **Tactique** : pilotage (budgets, écarts) ;\n- **Stratégique** : choix à long terme (investissements, développement).",
+      "id": null
+    },
+    {
+      "titre": "2. L'ERP et les logiciels de gestion",
+      "contenu": "### Définition\nUn **ERP** (*Enterprise Resource Planning*, en français **PGI**, progiciel de gestion intégré) est un logiciel qui **intègre dans une seule application** les grandes fonctions de l'entreprise, autour d'**une base de données commune**.\n\n### Modules courants\n- **Comptabilité et finance** ;\n- **Achats / approvisionnement** ;\n- **Ventes / facturation / CRM** ;\n- **Stocks et production** ;\n- **Ressources humaines et paie**.\n\n### Principes\n- **Saisie unique** : une donnée saisie une fois alimente tous les modules (une facture de vente génère l'écriture comptable, la sortie de stock, la créance client).\n- **Intégrité** et cohérence : les mêmes données pour tous.\n- **Paramétrage** : l'ERP est adapté à l'entreprise sans développement complet.\n- **Droits d'accès** par profil.\n\n### Avantages / limites\n| Avantages | Limites |\n|---|---|\n| Données cohérentes, gain de temps | Coût d'achat et de déploiement |\n| Traçabilité, contrôle interne | Conduite du changement, formation |\n| Reporting en temps réel | Dépendance à l'éditeur, rigidité |\n\n### Modes de déploiement\n- **On-premise** : installé sur les serveurs de l'entreprise ;\n- **SaaS / cloud** : accès par internet, abonnement mensuel (le coût devient une charge d'exploitation).\n\n### Exemple\nL'entreprise Verdier SA saisit une commande client dans le module Ventes : le stock est réservé, la facture est éditée, la créance est enregistrée en comptabilité sans ressaisie.",
+      "id": null
+    },
+    {
+      "titre": "3. Bases de données et processus",
+      "contenu": "### Base de données\nUne **base de données** est un ensemble structuré de données, géré par un **SGBD** (système de gestion de bases de données). Dans une base **relationnelle**, les données sont organisées en **tables** reliées entre elles.\n\n| Terme | Définition |\n|---|---|\n| **Table** | Ensemble d'enregistrements de même nature (ex. clients) |\n| **Enregistrement (ligne)** | Un client précis |\n| **Champ (colonne)** | Une information (nom, adresse) |\n| **Clé primaire** | Champ qui identifie **de façon unique** chaque enregistrement |\n| **Clé étrangère** | Champ qui renvoie à la clé primaire d'une autre table |\n\n### Exemple\nTable CLIENT (**N°client**, nom, ville) et table COMMANDE (**N°commande**, date, *N°client*). N°client est clé primaire dans CLIENT et clé étrangère dans COMMANDE : elle évite de recopier les données du client à chaque commande (**réduction de la redondance**).\n\n### Le langage SQL\n`SELECT nom FROM client WHERE ville = 'Paris';` extrait les noms des clients parisiens.\n\n### Les processus\nUn **processus** est un enchaînement d'activités qui transforme une entrée en un résultat pour un client interne ou externe.\n- **Cycle vente** : devis → commande → livraison → facture → encaissement.\n- **Cycle achat** : demande → commande → réception → facture fournisseur → paiement.\n- **Cycle paie** : variables → bulletins → DSN → paiement.\n\n### Séparation des tâches\nPour le **contrôle interne**, la personne qui commande n'est pas celle qui règle ; l'ERP gère cela par des **profils et habilitations**.",
+      "id": null
+    },
+    {
+      "titre": "4. La sécurité du système d'information",
+      "contenu": "### Les critères DICP\n| Critère | Signification |\n|---|---|\n| **Disponibilité** | Le système est accessible quand on en a besoin |\n| **Intégrité** | Les données ne sont pas altérées |\n| **Confidentialité** | Seuls les ayants droit y accèdent |\n| **Preuve (traçabilité)** | On peut retracer qui a fait quoi |\n\n### Menaces\n- **Malwares** (virus, rançongiciels), **hameçonnage** (phishing), **piratage** ;\n- erreurs humaines, pannes, incendie, vol de matériel.\n\n### Mesures de protection\n- **Techniques** : pare-feu, antivirus, **chiffrement**, mises à jour, authentification forte (double facteur) ;\n- **Organisationnelles** : charte informatique, gestion des droits, formation des utilisateurs ;\n- **Sauvegardes** : règle **3-2-1** (3 copies, sur 2 supports, dont 1 hors site).\n\n### Plan de continuité et de reprise\n- **PCA** : maintenir l'activité pendant un incident ;\n- **PRA** : redémarrer après un sinistre.\n- **RPO** : perte de données maximale acceptable (en temps) ; **RTO** : durée maximale d'interruption acceptable.\n\n### Calcul de stockage (exemple)\nUne sauvegarde complète de 200 Go, suivie de 6 sauvegardes incrémentales quotidiennes de 10 Go chacune : volume = 200 + 6 × 10 = **260 Go**.\n\n### Authentification\nMot de passe long et unique, **gestionnaire de mots de passe**, double authentification.",
+      "id": null
+    },
+    {
+      "titre": "5. Le RGPD et la protection des données",
+      "contenu": "### Définition\nLe **RGPD** (règlement général sur la protection des données, règlement UE 2016/679, applicable depuis le **25 mai 2018**) protège les **données à caractère personnel** : toute information se rapportant à une personne physique identifiée ou identifiable (nom, e-mail, numéro de sécurité sociale, adresse IP).\n\nL'autorité française de contrôle est la **CNIL**.\n\n### Les acteurs\n- **Responsable de traitement** : détermine les finalités et les moyens (l'entreprise) ;\n- **Sous-traitant** : traite les données pour son compte (hébergeur, éditeur SaaS) ;\n- **DPO** (délégué à la protection des données) : obligatoire dans certains cas (autorité publique, suivi à grande échelle) ;\n- **Personne concernée** : celle dont on traite les données.\n\n### Principes\n- **Licéité, loyauté, transparence** ;\n- **Finalité** déterminée et légitime ;\n- **Minimisation** : seules les données nécessaires ;\n- **Exactitude** ;\n- **Durée de conservation limitée** ;\n- **Intégrité et confidentialité** ;\n- **Responsabilité** (*accountability*) : savoir démontrer sa conformité (registre des traitements).\n\n### Droits des personnes\nAccès, rectification, **effacement** (droit à l'oubli), limitation, **opposition**, **portabilité**. Réponse sous **1 mois**.\n\n### Violation de données\nNotification à la CNIL **dans les 72 heures** après en avoir pris connaissance si elle présente un risque.\n\n### Sanctions\nJusqu'à **20 millions d'euros** ou **4 % du chiffre d'affaires mondial annuel** (le montant le plus élevé) pour les manquements les plus graves ; jusqu'à **10 millions d'euros** ou **2 %** pour d'autres.\n\n### Exemple\nUne entreprise de 50 M€ de chiffre d'affaires : 4 % = 2 M€, mais le plafond est de **20 M€** (le plus élevé).",
+      "id": null
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["Définir le terme, puis donner un **exemple d'entreprise**", "Pour un calcul : formule → chiffres → **unité**", "Sécurité : relier à **D-I-C-P**", "RGPD : citer le **principe** et le **délai**"]},
+    {"titre": "Le SI", "couleur": "b", "points": ["Ressources + procédures + acteurs", "**Collecter, stocker, traiter, diffuser**", "Plus large que le système informatique"]},
+    {"titre": "Niveaux de décision", "couleur": "b", "points": ["**Opérationnel** : quotidien", "**Tactique** : pilotage", "**Stratégique** : long terme"]},
+    {"titre": "ERP / PGI", "couleur": "g", "points": ["Modules intégrés", "**Base de données commune**", "**Saisie unique**", "Droits d'accès par profil"]},
+    {"titre": "ERP : avantages et limites", "couleur": "g", "points": ["Cohérence, traçabilité, reporting", "Coût, formation, rigidité", "**SaaS** : abonnement, accès web"]},
+    {"titre": "Base de données", "couleur": "o", "points": ["**Table, enregistrement, champ**", "**Clé primaire** : unique", "**Clé étrangère** : renvoie à une autre table", "SGBD, SQL"]},
+    {"titre": "Processus", "couleur": "o", "points": ["Vente : devis → encaissement", "Achat : demande → paiement", "**Séparation des tâches**"]},
+    {"titre": "Critères de sécurité", "couleur": "r", "points": ["**D**isponibilité", "**I**ntégrité", "**C**onfidentialité", "**P**reuve"]},
+    {"titre": "Protections", "couleur": "r", "points": ["Pare-feu, antivirus, **chiffrement**", "**Double authentification**", "Sauvegarde **3-2-1**", "Charte informatique"]},
+    {"titre": "PCA / PRA", "couleur": "r", "points": ["**PCA** : continuer", "**PRA** : redémarrer", "**RPO** : perte de données max", "**RTO** : durée d'arrêt max"]},
+    {"titre": "RGPD : principes", "couleur": "v", "points": ["En vigueur le **25 mai 2018**", "**Finalité**, **minimisation**", "Conservation limitée", "Registre des traitements"]},
+    {"titre": "RGPD : chiffres", "couleur": "v", "points": ["Notification CNIL : **72 h**", "Réponse à une demande : **1 mois**", "Sanction : **20 M€ ou 4 %** du CA", "Sanction : **10 M€ ou 2 %**"]}
+  ],
+  "quiz": [
+    {"titre": "Les essentiels", "questions": [
+      {"q": "Que signifie ERP ?", "options": ["Enterprise Resource Planning", "Electronic Resource Platform", "External Reporting Process", "Entreprise Réseau Privé"], "bonne": 0, "explication": "ERP = Enterprise Resource Planning, PGI en français."},
+      {"q": "Quelle est la caractéristique principale d'un ERP ?", "options": ["Un module par entreprise sans lien", "Une base de données commune et une saisie unique", "Un logiciel uniquement comptable", "Un logiciel de messagerie"], "bonne": 1, "explication": "Les modules partagent une base commune : une donnée saisie une seule fois."},
+      {"q": "Dans une base relationnelle, la clé primaire :", "options": ["Se répète dans la table", "Identifie de façon unique chaque enregistrement", "Chiffre les données", "Sert uniquement aux sauvegardes"], "bonne": 1, "explication": "La clé primaire est unique pour chaque ligne."},
+      {"q": "Que désigne la lettre « I » de D-I-C-P ?", "options": ["Informatique", "Intégrité", "Inventaire", "Interopérabilité"], "bonne": 1, "explication": "Intégrité : les données ne sont pas altérées."},
+      {"q": "Quel est le rôle de la CNIL ?", "options": ["Éditer des logiciels", "Contrôler l'application de la protection des données personnelles", "Auditer les comptes", "Fixer les prix du cloud"], "bonne": 1, "explication": "La CNIL est l'autorité française de protection des données."},
+      {"q": "Une adresse e-mail professionnelle nominative est :", "options": ["Une donnée personnelle", "Une donnée anonyme", "Une donnée publique non protégée", "Une donnée comptable"], "bonne": 0, "explication": "Elle permet d'identifier une personne physique."},
+      {"q": "Le principe de minimisation impose :", "options": ["De conserver toutes les données", "De ne collecter que les données nécessaires", "De supprimer les sauvegardes", "De vendre les données"], "bonne": 1, "explication": "Seules les données adéquates et limitées à la finalité sont collectées."},
+      {"q": "Que fait un PRA ?", "options": ["Prévoit la redémarrage après un sinistre", "Remplace l'ERP", "Calcule les taxes", "Archive les factures"], "bonne": 0, "explication": "Le plan de reprise d'activité redémarre le SI après un incident majeur."},
+      {"q": "Le mode SaaS correspond à :", "options": ["Un logiciel installé sur site", "Un logiciel accessible par internet sur abonnement", "Un support physique", "Un langage de programmation"], "bonne": 1, "explication": "Software as a Service : accès en ligne, paiement par abonnement."},
+      {"q": "Quelle fonction n'appartient PAS au SI ?", "options": ["Collecter", "Stocker", "Fabriquer physiquement le produit", "Diffuser"], "bonne": 2, "explication": "Le SI collecte, stocke, traite et diffuse l'information."}
+    ]},
+    {"titre": "Chiffres, délais et pièges", "questions": [
+      {"q": "Délai de notification d'une violation de données à la CNIL ?", "options": ["24 heures", "72 heures", "7 jours", "1 mois"], "bonne": 1, "explication": "72 heures après avoir pris connaissance de la violation."},
+      {"q": "Délai de réponse à une demande d'accès d'une personne ?", "options": ["1 semaine", "15 jours", "1 mois", "1 an"], "bonne": 2, "explication": "Réponse dans un délai d'un mois."},
+      {"q": "Sanction maximale RGPD pour une entreprise de 800 M€ de CA mondial (4 % ou 20 M€, le plus élevé) ?", "options": ["20 M€", "32 M€", "8 M€", "40 M€"], "bonne": 1, "explication": "4 % × 800 M€ = 32 M€, supérieur à 20 M€."},
+      {"q": "Même règle pour une entreprise de 50 M€ de CA. Plafond ?", "options": ["2 M€", "20 M€", "4 M€", "50 M€"], "bonne": 1, "explication": "4 % × 50 M€ = 2 M€ < 20 M€ : le plafond est de 20 M€."},
+      {"q": "Sauvegarde complète de 200 Go + 6 incrémentales de 10 Go. Volume total ?", "options": ["210 Go", "260 Go", "2 600 Go", "320 Go"], "bonne": 1, "explication": "200 + 6 × 10 = 260 Go."},
+      {"q": "Le RGPD est applicable depuis le :", "options": ["1er janvier 2016", "25 mai 2018", "1er janvier 2020", "14 juillet 2017"], "bonne": 1, "explication": "Règlement 2016/679 applicable depuis le 25 mai 2018."},
+      {"q": "La règle de sauvegarde 3-2-1 signifie :", "options": ["3 copies, 2 supports, 1 hors site", "3 jours, 2 serveurs, 1 mot de passe", "3 sauvegardes par an", "3 postes, 2 réseaux, 1 pare-feu"], "bonne": 0, "explication": "3 copies sur 2 supports différents dont 1 hors site."},
+      {"q": "Un abonnement SaaS de 450 € par mois pour 20 utilisateurs. Coût annuel par utilisateur ?", "options": ["22,50 €", "270 €", "225 €", "27 €"], "bonne": 1, "explication": "450 × 12 = 5 400 € ; 5 400 ÷ 20 = 270 €."},
+      {"q": "Quel est le piège classique sur le DPO ?", "options": ["Il est obligatoire dans toutes les entreprises", "Il n'est obligatoire que dans certains cas", "Il remplace la CNIL", "Il doit être un salarié de la CNIL"], "bonne": 1, "explication": "Désignation obligatoire seulement dans certains cas (autorité publique, traitement à grande échelle...)."},
+      {"q": "Le RTO représente :", "options": ["La perte de données acceptable", "La durée maximale d'interruption acceptable", "Le coût de la sauvegarde", "Le taux de panne"], "bonne": 1, "explication": "RTO = durée de reprise ; RPO = perte de données acceptable."}
+    ]},
+    {"titre": "Mises en situation", "questions": [
+      {"q": "L'entreprise Dubois saisit une facture de vente dans l'ERP : la comptabilité et le stock sont mis à jour automatiquement. Quel principe ?", "options": ["Redondance", "Saisie unique", "Chiffrement", "Portabilité"], "bonne": 1, "explication": "Une seule saisie alimente tous les modules."},
+      {"q": "Un salarié reçoit un e-mail imitant sa banque et saisit ses identifiants. De quoi s'agit-il ?", "options": ["Un phishing (hameçonnage)", "Un PRA", "Une sauvegarde", "Un SGBD"], "bonne": 0, "explication": "L'hameçonnage cherche à voler des informations par un faux message."},
+      {"q": "Un rançongiciel chiffre les données de l'entreprise Ardent qui dispose d'une sauvegarde hors site à jour. Quelle mesure a joué ?", "options": ["La sauvegarde 3-2-1", "Le droit à l'oubli", "La minimisation", "Le SQL"], "bonne": 0, "explication": "Une copie hors site permet de restaurer sans payer la rançon."},
+      {"q": "Un client demande à une boutique en ligne de supprimer son compte. Quel droit exerce-t-il ?", "options": ["Droit d'effacement", "Droit de portabilité", "Droit d'opposition commerciale seulement", "Droit d'accès"], "bonne": 0, "explication": "Le droit à l'effacement (ou à l'oubli) permet de demander la suppression des données."},
+      {"q": "Une entreprise collecte la religion de ses clients pour une newsletter. Quel principe est violé ?", "options": ["Minimisation et finalité", "Intégrité", "Disponibilité", "Portabilité"], "bonne": 0, "explication": "La donnée n'est pas nécessaire à la finalité de la newsletter."},
+      {"q": "Dans la base, la table COMMANDE contient le champ N°client qui renvoie à la table CLIENT. Ce champ est :", "options": ["Une clé étrangère", "La clé primaire de COMMANDE", "Un index de sauvegarde", "Un doublon inutile"], "bonne": 0, "explication": "Une clé étrangère référence la clé primaire d'une autre table."},
+      {"q": "Un site est inaccessible 6 heures alors que le RTO fixé est de 4 heures. Quel critère est touché ?", "options": ["La disponibilité", "La confidentialité", "La portabilité", "La preuve"], "bonne": 0, "explication": "L'indisponibilité dépasse la durée maximale acceptée."},
+      {"q": "Un prestataire de paie héberge les données des salariés de l'entreprise Omega. Il est :", "options": ["Sous-traitant", "Responsable de traitement unique", "DPO", "Autorité de contrôle"], "bonne": 0, "explication": "Il traite les données pour le compte d'Omega, responsable de traitement."},
+      {"q": "Un comptable accède à des bulletins de paie sans habilitation. Quelle exigence est violée ?", "options": ["La confidentialité", "La disponibilité", "L'exactitude", "Le PRA"], "bonne": 0, "explication": "Seuls les ayants droit doivent accéder aux données."},
+      {"q": "Une PME hésite entre un ERP installé sur site (achat 30 000 €) et un SaaS à 700 € par mois. Sur 3 ans, quel est le coût du SaaS ?", "options": ["25 200 €", "21 000 €", "8 400 €", "30 000 €"], "bonne": 0, "explication": "700 × 12 × 3 = 25 200 €. À comparer à 30 000 € (hors maintenance) pour la solution sur site."}
+    ]}
+  ],
+  "cartes": [
+    {"q": "SI : fonctions ?", "r": "Collecter, stocker, traiter, diffuser"},
+    {"q": "ERP en français ?", "r": "PGI, progiciel de gestion intégré"},
+    {"q": "Principe clé d'un ERP ?", "r": "Base de données commune, saisie unique"},
+    {"q": "SaaS ?", "r": "Logiciel en ligne payé par abonnement"},
+    {"q": "SGBD ?", "r": "Système de gestion de bases de données"},
+    {"q": "Clé primaire ?", "r": "Champ qui identifie un enregistrement de façon unique"},
+    {"q": "Clé étrangère ?", "r": "Champ qui renvoie à la clé primaire d'une autre table"},
+    {"q": "Langage d'interrogation d'une base ?", "r": "SQL"},
+    {"q": "D-I-C-P ?", "r": "Disponibilité, intégrité, confidentialité, preuve"},
+    {"q": "Règle de sauvegarde ?", "r": "3-2-1 : 3 copies, 2 supports, 1 hors site"},
+    {"q": "PCA ?", "r": "Plan de continuité d'activité : maintenir l'activité"},
+    {"q": "PRA ?", "r": "Plan de reprise d'activité : redémarrer après sinistre"},
+    {"q": "RPO ?", "r": "Perte de données maximale acceptable"},
+    {"q": "RTO ?", "r": "Durée d'interruption maximale acceptable"},
+    {"q": "RGPD : date d'application ?", "r": "25 mai 2018"},
+    {"q": "Autorité de contrôle française ?", "r": "La CNIL"},
+    {"q": "Délai de notification d'une violation ?", "r": "72 heures"},
+    {"q": "Délai de réponse à une demande de droit ?", "r": "1 mois"},
+    {"q": "Sanction maximale RGPD ?", "r": "20 M€ ou 4 % du CA mondial (le plus élevé)"},
+    {"q": "Principes RGPD clés ?", "r": "Finalité, minimisation, exactitude, conservation limitée, sécurité"}
+  ],
+  "carteMentale": {"centre": "Le système d'information", "branches": [
+    {"titre": "Le SI", "items": [{"t": "Quatre fonctions", "sous": ["Collecter", "Stocker", "Traiter", "Diffuser"]}, "Ressources et procédures", "Aide à la décision"]},
+    {"titre": "L'ERP", "items": [{"t": "Modules intégrés", "sous": ["Compta", "Ventes", "Stocks", "Paie"]}, "Base commune", "Saisie unique", "SaaS ou sur site"]},
+    {"titre": "Bases de données", "items": [{"t": "Tables et champs", "sous": []}, {"t": "Clés", "sous": ["Primaire", "Étrangère"]}, "SQL", "Processus vente et achat"]},
+    {"titre": "Sécurité", "items": [{"t": "DICP", "sous": ["Disponibilité", "Intégrité", "Confidentialité", "Preuve"]}, "Sauvegarde 3-2-1", "PCA et PRA", "Double authentification"]},
+    {"titre": "RGPD", "items": [{"t": "Principes", "sous": ["Finalité", "Minimisation", "Durée limitée"]}, "Droits des personnes", "Violation : 72 h", "Sanction 20 M€ ou 4 %"]}
+  ]},
+  "redaction": [
+    {
+      "titre": "Exercice chiffré : ERP sur site ou SaaS",
+      "enonce": "La société **Menuiserie Lambert SARL** (15 utilisateurs) hésite entre deux solutions pour son ERP :\n\n| Élément | ERP sur site | ERP SaaS |\n|---|---|---|\n| Achat de la licence | 24 000 € | 0 € |\n| Installation et paramétrage | 6 000 € | 3 000 € |\n| Maintenance annuelle | 3 600 € | incluse |\n| Abonnement mensuel | 0 € | 650 € |\n\n1. Calculez le coût total sur 3 ans de chaque solution.\n2. Calculez le coût moyen annuel par utilisateur.\n3. Quelle solution recommandez-vous et pourquoi (hors coût) ?",
+      "attendus": ["Sur site : 24 000 + 6 000 + 3 × 3 600 = 40 800 €", "SaaS : 3 000 + 650 × 36 = 26 400 €", "Par utilisateur et par an : 906,67 € et 586,67 €", "Arguments non financiers : sécurité, dépendance, flexibilité"],
+      "corrige": "**1.** Sur site : 24 000 + 6 000 + (3 600 × 3) = **40 800 €**. SaaS : 3 000 + (650 × 12 × 3) = 3 000 + 23 400 = **26 400 €**.\n\n**2.** Sur site : 40 800 ÷ 3 ÷ 15 = **906,67 €** par utilisateur et par an. SaaS : 26 400 ÷ 3 ÷ 15 = **586,67 €**.\n\n**3.** Sur 3 ans, le SaaS est moins cher de 14 400 € et évite un investissement initial. Il offre mises à jour et accessibilité à distance, mais crée une dépendance à l'éditeur et exige des garanties de sécurité et de réversibilité (RGPD : l'éditeur est sous-traitant)."
+    },
+    {
+      "titre": "Exercice chiffré : sauvegarde et continuité",
+      "enonce": "L'entreprise **Boissons Maury SA** sauvegarde ses données chaque nuit. Une sauvegarde complète de **350 Go** est faite le dimanche ; du lundi au samedi, des sauvegardes **incrémentales** de **12 Go** par jour. Les données sont conservées pendant 4 semaines. Un incident se produit le jeudi à 15 h ; le dernier point de sauvegarde date de la nuit de mercredi à jeudi à 2 h. Le RPO fixé est de 24 h et le RTO de 4 h ; la restauration a duré 6 h.\n\n1. Calculez le volume d'une semaine de sauvegardes, puis de 4 semaines.\n2. Calculez la perte de données maximale subie.\n3. Les objectifs RPO et RTO sont-ils respectés ? Proposez deux améliorations.",
+      "attendus": ["Semaine : 350 + 6 × 12 = 422 Go", "4 semaines : 1 688 Go", "Perte : 13 h", "RPO respecté, RTO non respecté (6 h > 4 h)", "Améliorations : sauvegarde hors site, restauration testée, PRA"],
+      "corrige": "**1.** Une semaine : 350 + (6 × 12) = **422 Go**. Quatre semaines : 422 × 4 = **1 688 Go**.\n\n**2.** De 2 h à 15 h : **13 heures** de données perdues.\n\n**3.** RPO : 13 h < 24 h, **respecté**. RTO : 6 h > 4 h, **non respecté**. Améliorations : disposer d'une copie hors site (règle 3-2-1) et d'un PRA testé régulièrement, avec une restauration plus rapide (serveur de secours, sauvegardes plus fréquentes)."
+    },
+    {
+      "titre": "Cas pratique : RGPD",
+      "enonce": "**Maison Rivière SAS**, boutique en ligne (chiffre d'affaires mondial de **12 millions d'euros**), conserve indéfiniment les données de tous ses anciens clients, dont les dates de naissance, alors que ces données ne servent pas à la vente. Le 8 mars 2027, un fichier clients est dérobé suite à un piratage découvert le 9 mars à 9 h. L'entreprise informe la CNIL le 14 mars.\n\n1. Quels principes du RGPD sont méconnus ?\n2. Le délai de notification a-t-il été respecté ?\n3. Calculez le plafond de sanction applicable (4 % ou 20 M€).",
+      "attendus": ["Minimisation, durée de conservation limitée", "72 heures dépassées", "4 % de 12 M€ = 480 000 € ; plafond 20 M€", "Droits des personnes, information des clients"],
+      "corrige": "**1.** Le principe de **minimisation** (dates de naissance inutiles) et de **conservation limitée** (conservation indéfinie) sont violés, ainsi que le manque de sécurité (intégrité et confidentialité).\n\n**2.** Non : la CNIL devait être informée dans les **72 heures** suivant la découverte (soit au plus tard le 12 mars à 9 h) ; elle l'a été 5 jours plus tard.\n\n**3.** 4 % × 12 M€ = 480 000 € ; le plafond applicable est le montant le plus élevé : **20 millions d'euros**. En pratique, la sanction est proportionnée à la gravité. L'entreprise doit aussi prévenir les clients si le risque pour eux est élevé."
+    }
+  ]
+}

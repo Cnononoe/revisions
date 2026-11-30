@@ -325,5 +325,21 @@
   "resume": "Du salaire brut au net à payer : heures supplémentaires, absences, cotisations salariales et patronales, CSG/CRDS, net imposable et coût employeur.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "grh-s3-declarations-sociales-20261130",
+  "matiere": "grh-s3",
+  "titre": "Les déclarations sociales",
+  "resume": "La DSN, les organismes destinataires, le prélèvement à la source et les obligations de l'employeur.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "sid-s3-systeme-information-20261130",
+  "matiere": "sid-s3",
+  "titre": "Le système d'information de l'entreprise",
+  "resume": "ERP, bases de données, processus, sécurité des données et RGPD.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]
