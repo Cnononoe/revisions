@@ -229,5 +229,21 @@
   "resume": "Adaptation de l'offre, calcul du prix export et cotation selon l'Incoterm, marge, conditions de vente et de paiement, offre écrite.",
   "source": "reference",
   "date": "2026-11-30"
+ },
+ {
+  "id": "ci-developpement-marketing-international-20261130",
+  "matiere": "ci-developpement",
+  "titre": "Le marketing international",
+  "resume": "Standardisation ou adaptation du marketing mix, positionnement, marque à l'international et exemples de PME exportatrices.",
+  "source": "reference",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "ci-operations-incoterms-2020-20261130",
+  "matiere": "ci-operations",
+  "titre": "Les Incoterms 2020",
+  "resume": "Les 11 Incoterms 2020 : transfert des frais et des risques, obligations, choix, cotation, assurance et pièges.",
+  "source": "reference",
+  "date": "2026-11-30"
  }
 ]

@@ -188,5 +188,15 @@
   "date": "2026-11-30",
   "action": "nouveau cours",
   "detail": "L'offre commerciale et le prix à l'export (BTS CI, développement) : 6 chapitres, 30 questions, 3 exercices chiffrés"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "Le marketing international (BTS CI, développement) : 6 chapitres, 30 questions"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "nouveau cours",
+  "detail": "Les Incoterms 2020 (BTS CI, opérations) : 6 chapitres, 30 questions, 1 exercice chiffré"
  }
 ]
