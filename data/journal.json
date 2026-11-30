@@ -123,5 +123,10 @@
   "date": "2026-11-30",
   "action": "nouveau cours",
   "detail": "La TVA : déductions et déclarations (Fiscalité) : 5 chapitres, 30 questions, 3 exercices chiffrés"
+ },
+ {
+  "date": "2026-11-30",
+  "action": "relu",
+  "detail": "Le bilan fonctionnel : 1 correction, 0 point à vérifier"
  }
 ]
