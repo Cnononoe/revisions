@@ -348,5 +348,10 @@
   "date": "2026-12-01",
   "action": "enrichi",
   "detail": "L'analyse par les ratios (Analyse financière S3) : +1 série de quiz (niveau examen), +1 diagnostic chiffré complet"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "relu",
+  "detail": "Les coûts complets : 0 correction, 0 point à vérifier"
  }
 ]
