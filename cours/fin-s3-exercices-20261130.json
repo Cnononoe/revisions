@@ -4,7 +4,7 @@
  "titre": "Analyse financière : exercices corrigés",
  "source": "reference",
  "createdAt": "2026-11-30",
- "enrichi": null,
+ "enrichi": "2026-12-01",
  "relu": "2026-11-30",
  "resume": "Six exercices chiffrés corrigés pas à pas (SIG, CAF, bilan fonctionnel, ratios, diagnostic, effet de levier), le formulaire complet et les pièges de l'éval.",
  "divergences": [
@@ -480,6 +480,21 @@
      "explication": "Des créances clients plus élevées augmentent le BFRE ; à FRNG constant, la trésorerie nette baisse."
     }
    ]
+  },
+  {
+   "titre": "Vrai ou faux justifiés (n° 1)",
+   "questions": [
+    {"q": "Dans la méthode additive, les dotations aux amortissements s'ajoutent au résultat net pour calculer la CAF.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Les dotations sont des charges calculées sans décaissement : on les réintègre au résultat net, tandis que les reprises sont retranchées."},
+    {"q": "La quote-part de subvention d'investissement virée au résultat s'ajoute au résultat net pour calculer la CAF (méthode additive).", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "C'est un produit calculé et non encaissé : on la retranche du résultat net."},
+    {"q": "Le délai clients se calcule sur des montants HT, en excluant les effets escomptés non échus.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le calcul se fait en TTC, EENE inclus, en rapportant au CA TTC × 360 ; les EENE restent dans les créances."},
+    {"q": "Le taux de marge commerciale se calcule en rapportant la marge commerciale au coût d'achat des marchandises vendues.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Il se calcule sur le chiffre d'affaires (ventes de marchandises) : marge / ventes × 100."},
+    {"q": "Une capacité de remboursement de 2,4 ans est supérieure au seuil de 3 à 4 ans.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "2,4 ans est inférieur au seuil de 3 à 4 ans : la capacité d'endettement n'est pas saturée."},
+    {"q": "Une rentabilité économique de 9 % avec un coût de la dette de 5 % donne un effet de levier positif.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La rentabilité économique (9 %) est supérieure au coût de la dette (5 %) : l'endettement améliore la rentabilité financière."},
+    {"q": "Un BFRHE négatif (ressource) augmente le besoin de financement global de l'entreprise.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Une ressource hors exploitation réduit le BFR total et donc le besoin de financement."},
+    {"q": "L'autonomie financière se calcule en rapportant les capitaux propres au total du bilan.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Autonomie financière = capitaux propres / total du bilan ; le seuil usuel est de 30 %."},
+    {"q": "Si la rotation des stocks passe de 52 à 60 jours (CA et coûts constants), le besoin de financement augmente.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Plus de jours de stock immobilisés alourdissent le BFRE : toutes choses égales par ailleurs, le besoin augmente."},
+    {"q": "Une trésorerie nette négative signifie que le FRNG est inférieur au BFR.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "TN = FRNG − BFR : si elle est négative, le FRNG ne couvre pas le BFR et l'entreprise utilise du découvert."}
+   ]
   }
  ],
  "cartes": [
@@ -743,6 +758,10 @@
     "Notion d'effet massue"
    ],
    "corrige": "**1.** RF = 12 % + (12 % − 6 %) × 1,5 = 12 % + 9 % = **21 %**. L'effet de levier est positif : l'endettement augmente la rentabilité des associés.\n\n**2.** RF = 5 % + (5 % − 6 %) × 1,5 = 5 % − 1,5 % = **3,5 %**. La rentabilité économique est inférieure au coût de la dette : l'effet de levier devient négatif (**effet massue**).\n\n**3.** L'endettement amplifie les résultats dans les deux sens : il est intéressant tant que la rentabilité économique reste nettement supérieure au taux d'intérêt, mais il devient dangereux si l'activité ralentit. Plus le ratio D/CP est élevé, plus le risque financier est fort."
+  },
+  {
+   "titre": "Exercice 7 : SIG, CAF et capacité de remboursement de Garage Lemaire SARL",
+   "enonce": "La **Garage Lemaire SARL** vous communique les éléments de l'exercice N (en €) :\n\n| Élément | Montant |\n|---|---|\n| Ventes de marchandises | 600 000 |\n| Stock initial de marchandises | 50 000 |\n| Stock final de marchandises | 60 000 |\n| Achats de marchandises | 400 000 |\n| Production vendue (services) | 300 000 |\n| Production immobilisée | 20 000 |\n| Autres achats et charges externes | 150 000 |\n| Subvention d'exploitation | 10 000 |\n| Impôts et taxes | 25 000 |\n| Salaires | 180 000 |\n| Charges sociales | 60 000 |\n| Reprises sur amortissements et provisions | 8 000 |\n| Autres produits de gestion courante | 2 000 |\n| Dotations aux amortissements et provisions (exploitation) | 45 000 |\n| Autres charges de gestion courante | 5 000 |\n| Produits financiers | 1 000 |\n| Charges financières (intérêts) | 15 000 |\n| Produit de cession d'immobilisations | 30 000 |\n| VNC des immobilisations cédées | 22 000 |\n| Quote-part de subvention d'investissement virée au résultat | 4 000 |\n\nL'impôt sur les bénéfices est de 25 % du résultat avant impôt. La société verse 20 000 € de dividendes. Les dettes financières s'élèvent à 220 000 €.\n\n1. Présentez le tableau des SIG jusqu'au résultat net.\n2. Calculez la CAF par la méthode soustractive, puis par la méthode additive, et vérifiez.\n3. Calculez l'autofinancement.\n4. Calculez la capacité de remboursement et concluez.\n5. Calculez le taux de marge commerciale et le taux de marge d'EBE (CA = ventes de marchandises + production vendue).", "attendus": ["Coût d'achat = achats + (stock initial − stock final) = 390 000", "Production de l'exercice = 300 000 + 20 000", "Résultat net = 62 250 €", "CAF identique par les deux méthodes : 87 250 €", "Autofinancement = CAF − dividendes", "Capacité de remboursement en années, comparée au seuil de 3 à 4 ans", "Taux exprimés en % avec le bon CA"], "corrige": "**1. Tableau des SIG**\n\n| Solde | Calcul | Montant |\n|---|---|---|\n| Coût d'achat des marchandises vendues | 400 000 + (50 000 − 60 000) | 390 000 |\n| **Marge commerciale** | 600 000 − 390 000 | **210 000** |\n| **Production de l'exercice** | 300 000 + 20 000 | **320 000** |\n| Consommations en provenance des tiers | 150 000 | 150 000 |\n| **Valeur ajoutée** | 210 000 + 320 000 − 150 000 | **380 000** |\n| **EBE** | 380 000 + 10 000 − 25 000 − 240 000 | **125 000** |\n| **Résultat d'exploitation** | 125 000 + 8 000 + 2 000 − 45 000 − 5 000 | **85 000** |\n| **RCAI** | 85 000 + 1 000 − 15 000 | **71 000** |\n| **Résultat exceptionnel** | (30 000 + 4 000) − 22 000 | **12 000** |\n| Impôt sur les bénéfices | (71 000 + 12 000) × 25 % | 20 750 |\n| **Résultat net** | 83 000 − 20 750 | **62 250** |\n\n**2. CAF**\n- *Soustractive* : EBE 125 000 + autres produits 2 000 − autres charges 5 000 + produits financiers 1 000 − charges financières 15 000 − IS 20 750 = **87 250 €**.\n- *Additive* : résultat net 62 250 + dotations 45 000 − reprises 8 000 + VNC 22 000 − produit de cession 30 000 − quote-part 4 000 = **87 250 €**. Les deux méthodes concordent.\n\n**3. Autofinancement** = 87 250 − 20 000 = **67 250 €**.\n\n**4. Capacité de remboursement** = 220 000 / 87 250 = **2,52 ans**. C'est inférieur au seuil de 3 à 4 ans : la CAF permettrait de rembourser les dettes financières en environ deux ans et demi ; la capacité d'endettement n'est pas saturée.\n\n**5. Taux**\n- Taux de marge commerciale = 210 000 / 600 000 = **35,0 %**.\n- CA = 600 000 + 300 000 = 900 000 ; taux de marge d'EBE = 125 000 / 900 000 = **13,9 %**.\n\n**Commentaire** : la marge commerciale est solide, mais la masse salariale (240 000 €, soit 63 % de la valeur ajoutée) pèse sur l'EBE. Le résultat exceptionnel (12 000 €) est ponctuel et ne doit pas servir à juger la performance durable."
   }
  ]
 }

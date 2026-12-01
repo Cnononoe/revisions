@@ -358,5 +358,15 @@
   "date": "2026-12-01",
   "action": "relu",
   "detail": "Business English : accounting and finance : 0 correction, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "enrichi",
+  "detail": "Le bilan fonctionnel (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 cas pratique complet"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "enrichi",
+  "detail": "Analyse financière : exercices corrigés (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (SIG, CAF, remboursement)"
  }
 ]
