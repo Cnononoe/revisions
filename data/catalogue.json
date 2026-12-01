@@ -437,5 +437,21 @@
   "resume": "Flux de trésorerie d'un projet, actualisation, VAN, TRI, délai de récupération, indice de profitabilité, taux d'actualisation et comparaison de projets.",
   "source": "reference",
   "date": "2026-12-01"
+ },
+ {
+  "id": "fin-s4-modes-financement-20261201",
+  "matiere": "fin-s4",
+  "titre": "Les modes de financement",
+  "resume": "Autofinancement, augmentation de capital, emprunt, crédit-bail et calcul du coût du financement (coût de la dette, coût des capitaux propres, CMPC).",
+  "source": "reference",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "fin-s4-plan-financement-20261201",
+  "matiere": "fin-s4",
+  "titre": "Le plan de financement",
+  "resume": "Construction du plan de financement, équilibre emplois-ressources, financement complémentaire et budget de trésorerie prévisionnel.",
+  "source": "reference",
+  "date": "2026-12-01"
  }
 ]
