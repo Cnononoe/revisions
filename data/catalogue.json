@@ -421,5 +421,21 @@
   "resume": "Sanctions de l'inexécution : exception d'inexécution, exécution forcée, réduction du prix, résolution, responsabilité contractuelle et force majeure.",
   "source": "reference",
   "date": "2026-12-01"
+ },
+ {
+  "id": "droit-s4-entreprises-difficulte-20261201",
+  "matiere": "droit-s4",
+  "titre": "Les entreprises en difficulté",
+  "resume": "Prévention (alerte, mandat ad hoc, conciliation), sauvegarde, redressement et liquidation judiciaires, effets sur les créanciers et sanctions des dirigeants.",
+  "source": "reference",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "fin-s4-choix-investissements-20261201",
+  "matiere": "fin-s4",
+  "titre": "Le choix des investissements",
+  "resume": "Flux de trésorerie d'un projet, actualisation, VAN, TRI, délai de récupération, indice de profitabilité, taux d'actualisation et comparaison de projets.",
+  "source": "reference",
+  "date": "2026-12-01"
  }
 ]
