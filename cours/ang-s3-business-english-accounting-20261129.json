@@ -4,7 +4,7 @@
  "titre": "Business English : accounting and finance",
  "source": "reference",
  "createdAt": "2026-11-29",
- "enrichi": null,
+ "enrichi": "2026-12-02",
  "relu": "2026-12-01",
  "resume": "Vocabulaire comptable et financier, états financiers en anglais et e-mails professionnels.",
  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -89,8 +89,28 @@
    {"q": "Vous refusez poliment une demande de délai. Quelle phrase ?", "options": ["No way.", "Unfortunately, we are unable to extend the payment terms.", "We refuse.", "Never."], "bonne": 1, "explication": "Unfortunately, we are unable to… : refus poli."},
    {"q": "Phrase correcte avec present perfect :", "options": ["Sales increased since January.", "Sales have increased since January.", "Sales are increasing since January.", "Sales has increased since January."], "bonne": 1, "explication": "Since + present perfect : lien entre passé et présent."},
    {"q": "Une société finance son projet par émission d'actions. Il s'agit de :", "options": ["Debt financing", "Equity financing", "Overdraft", "Leasing"], "bonne": 1, "explication": "L'émission d'actions = equity financing."}
+  ]},
+  {"titre": "Vrai ou faux justifiés", "questions": [
+   {"q": "« Turnover » désigne le bénéfice net en anglais britannique.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Turnover (UK) = chiffre d'affaires ; le bénéfice net se dit net profit."},
+   {"q": "« Dear Mr Smith » se termine par « Yours faithfully ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Dear Mr Smith → Yours sincerely ; Dear Sir or Madam → Yours faithfully."},
+   {"q": "Dans l'équation du bilan, les capitaux propres (equity) sont du côté des ressources.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Assets = Liabilities + Equity : l'actif est financé par les dettes et les capitaux propres."},
+   {"q": "« Depreciation » s'applique aux immobilisations incorporelles.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Depreciation concerne les immobilisations corporelles ; amortisation concerne les incorporelles."},
+   {"q": "« Tax avoidance » est une fraude fiscale.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Tax avoidance = optimisation légale ; tax evasion = fraude fiscale illégale."},
+   {"q": "« Currently » signifie « couramment ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Currently = actuellement ; couramment se traduit par fluently."},
+   {"q": "Dans « Sales rose by 5 % to €2 million », « to » introduit la valeur d'arrivée.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "« by » indique l'écart (5 %), « to » le résultat (2 millions), « from » le point de départ."},
+   {"q": "Le present perfect s'emploie avec « yesterday ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Avec un moment précis passé (yesterday), on utilise le past simple, jamais le present perfect."},
+   {"q": "« Overdraft » désigne un découvert bancaire.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Overdraft = découvert ; c'est un crédit à court terme sur le compte bancaire."},
+   {"q": "Une « credit note » est émise par le client pour payer sa facture.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La credit note (avoir) est émise par le fournisseur au client, pour réduire ou annuler une facture."}
   ]}
  ],
+ "carteMentale": {"centre": "Business English : accounting and finance", "branches": [
+  {"titre": "Vocabulaire comptable", "items": [{"t": "Expenses / income", "sous": ["Charges / produits"]}, {"t": "Profit / loss", "sous": ["Bénéfice / perte"]}, {"t": "Ledger / journal", "sous": ["Grand livre / journal"]}, "Financial year"]},
+  {"titre": "États financiers", "items": [{"t": "Balance sheet", "sous": ["Assets = Liabilities + Equity", "Non-current / current"]}, {"t": "Income statement", "sous": ["Gross → operating → net profit"]}, "Cash flow statement"]},
+  {"titre": "Décrire des chiffres", "items": [{"t": "Up : rise, grow, climb", "sous": ["Sharply, slightly"]}, {"t": "Down : fall, drop, decline", "sous": ["Slump = chuter"]}, {"t": "Prepositions", "sous": ["by (écart), to (résultat), from (départ)"]}]},
+  {"titre": "E-mails", "items": [{"t": "Subject, greeting, purpose", "sous": ["Closing, sign-off"]}, {"t": "Formal sign-off", "sous": ["Yours sincerely / faithfully"]}, "Please find attached"]},
+  {"titre": "Paiement", "items": ["Bank transfer / direct debit", {"t": "Due date / overdue", "sous": ["Late payment"]}, "Credit note = avoir"]},
+  {"titre": "Pièges", "items": ["Actually = en fait", "Eventually = finalement", "To attend = assister à"]}
+ ]},
  "cartes": [
   {"q": "Charges ?", "r": "Expenses"},
   {"q": "Produits ?", "r": "Income / revenue"},
@@ -131,6 +151,12 @@
    "enonce": "A foreign investor asks you, in English, to explain the three main financial statements of a company.\n\n1. Name and define each statement.\n2. Give the main headings of the balance sheet.\n3. Explain the difference between **depreciation** and **impairment**.",
    "attendus": ["Balance sheet, income statement, cash flow statement", "Assets, liabilities, equity", "Depreciation = usure régulière ; impairment = perte de valeur exceptionnelle"],
    "corrige": "**1.** The **balance sheet** shows assets, liabilities and equity at a given date. The **income statement** shows revenue, expenses and profit over a period. The **cash flow statement** shows cash movements from operating, investing and financing activities.\n\n**2.** Assets (non-current and current), liabilities (non-current and current) and equity (share capital, reserves, retained earnings); assets = liabilities + equity.\n\n**3.** **Depreciation** spreads the cost of a tangible asset over its useful life. **Impairment** is an exceptional reduction in an asset's value when its recoverable amount falls below its carrying amount."
+  },
+  {
+   "titre": "Writing a reply to a supplier about a late payment",
+   "enonce": "You are the financial controller of **Cerisier Foods SAS**, a French food exporter. On **3 March 2026**, your supplier **Alpine Packaging Ltd** (contact: **Mr Tom Hughes**) issued invoice no. **TP-318** for **£4,800**, with payment due in 30 days (**2 April 2026**). Your company paid **£2,000** on **10 April 2026**; the balance of **£2,800** is still unpaid.\n\nWrite a formal e-mail to Mr Hughes (about 120 words):\n1. Write a precise subject line.\n2. Give the facts (invoice, dates, amounts).\n3. Ask for payment within 10 days and offer to check the invoice with him.\n4. Close and sign the e-mail formally.",
+   "attendus": ["Objet précis avec référence et montant", "Formule d'appel avec Mr Hughes", "Faits datés : échéance 2 avril, paiement partiel le 10 avril, solde de £2,800", "Demande de paiement sous 10 jours, proposition de vérification", "Clôture formelle : Yours sincerely"],
+   "corrige": "**Subject:** Invoice TP-318 – outstanding balance of £2,800\n\nDear Mr Hughes,\n\nI am writing about invoice no. TP-318, issued on 3 March 2026 for £4,800. We received your payment of £2,000 on 10 April 2026, but the balance of £2,800 was due on 2 April 2026 and remains unpaid.\n\nCould you please arrange the transfer within the next 10 days? If you have any question regarding the invoice, I would be happy to check it with you.\n\nThank you for your understanding. I look forward to hearing from you.\n\nYours sincerely,\n\nFinancial Controller, Cerisier Foods SAS"
   }
  ]
 }
