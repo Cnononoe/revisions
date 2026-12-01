@@ -405,5 +405,21 @@
   "resume": "Apports nouveaux (numéraire, nature, créances), prime d'émission, droit préférentiel de souscription, incorporation de réserves et écritures comptables.",
   "source": "reference",
   "date": "2026-12-01"
+ },
+ {
+  "id": "droit-s4-droit-des-contrats-20261201",
+  "matiere": "droit-s4",
+  "titre": "Le droit des contrats",
+  "resume": "Formation du contrat (pourparlers, offre, acceptation), conditions de validité (consentement, capacité, contenu), nullité et effets du contrat.",
+  "source": "reference",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "droit-s4-inexecution-contrat-20261201",
+  "matiere": "droit-s4",
+  "titre": "L'inexécution du contrat",
+  "resume": "Sanctions de l'inexécution : exception d'inexécution, exécution forcée, réduction du prix, résolution, responsabilité contractuelle et force majeure.",
+  "source": "reference",
+  "date": "2026-12-01"
  }
 ]
