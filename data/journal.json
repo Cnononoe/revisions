@@ -338,5 +338,15 @@
   "date": "2026-12-01",
   "action": "nouveau cours",
   "detail": "Les autres impôts de l'entreprise (Fiscalité des entreprises S4) : 6 chapitres, 30 questions, 3 exercices"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "enrichi",
+  "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 exercice complet"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "enrichi",
+  "detail": "L'analyse par les ratios (Analyse financière S3) : +1 série de quiz (niveau examen), +1 diagnostic chiffré complet"
  }
 ]
