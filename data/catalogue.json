@@ -453,5 +453,21 @@
   "resume": "Construction du plan de financement, équilibre emplois-ressources, financement complémentaire et budget de trésorerie prévisionnel.",
   "source": "reference",
   "date": "2026-12-01"
+ },
+ {
+  "id": "fisca-s4-resultat-fiscal-20261201",
+  "matiere": "fisca-s4",
+  "titre": "Le résultat fiscal approfondi",
+  "resume": "Charges non déductibles, plus-values et moins-values professionnelles, déficits reportables, réductions et crédits d'impôt : du résultat comptable à l'IS net à payer.",
+  "source": "reference",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "fisca-s4-autres-impots-20261201",
+  "matiere": "fisca-s4",
+  "titre": "Les autres impôts de l'entreprise",
+  "resume": "Contribution économique territoriale (CFE et CVAE), taxes assises sur les salaires, et régimes d'imposition des entreprises individuelles (micro, réel simplifié, réel normal).",
+  "source": "reference",
+  "date": "2026-12-01"
  }
 ]
