@@ -288,5 +288,15 @@
   "date": "2026-12-01",
   "action": "nouveau cours",
   "detail": "L'affectation du résultat (Comptabilité des sociétés S4) : 6 chapitres, 30 questions, 3 exercices chiffrés"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "nouveau cours",
+  "detail": "Le contrôle budgétaire et les écarts (Gestion budgétaire S4) : 6 chapitres, 30 questions, 3 exercices chiffrés"
+ },
+ {
+  "date": "2026-12-01",
+  "action": "nouveau cours",
+  "detail": "Les augmentations de capital (Comptabilité des sociétés S4) : 6 chapitres, 30 questions, 3 exercices chiffrés"
  }
 ]

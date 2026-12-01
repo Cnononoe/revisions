@@ -389,5 +389,21 @@
   "resume": "Bénéfice distribuable, réserve légale, réserves statutaires, dividendes, report à nouveau, traitement d'une perte et écritures d'affectation.",
   "source": "reference",
   "date": "2026-12-01"
+ },
+ {
+  "id": "cdg-s4-controle-budgetaire-ecarts-20261201",
+  "matiere": "cdg-s4",
+  "titre": "Le contrôle budgétaire et les écarts",
+  "resume": "Calcul et analyse des écarts sur chiffre d'affaires, sur marge, sur matières, sur main-d'œuvre et sur charges fixes, avec budget flexible, responsabilités et actions correctives.",
+  "source": "reference",
+  "date": "2026-12-01"
+ },
+ {
+  "id": "compta-s4-augmentations-capital-20261201",
+  "matiere": "compta-s4",
+  "titre": "Les augmentations de capital",
+  "resume": "Apports nouveaux (numéraire, nature, créances), prime d'émission, droit préférentiel de souscription, incorporation de réserves et écritures comptables.",
+  "source": "reference",
+  "date": "2026-12-01"
  }
 ]
