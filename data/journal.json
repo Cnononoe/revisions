@@ -393,5 +393,10 @@
   "date": "2026-12-02",
   "action": "enrichi",
   "detail": "La méthode ABC (Comptabilité de gestion S3) : +1 série de quiz (vrai ou faux), +1 cas pratique complet (menuiserie Arcadia), carte mentale"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "relu",
+  "detail": "La méthode ABC : 1 correction (attendus du cas Cartonor), 0 point à vérifier"
  }
 ]
