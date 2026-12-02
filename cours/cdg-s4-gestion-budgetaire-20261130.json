@@ -4,7 +4,7 @@
   "titre": "La gestion budgétaire",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-02",
   "resume": "Budget des ventes, de production, des approvisionnements et de trésorerie : enchaînement, formules, calculs et contrôle des écarts.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -92,6 +92,21 @@
         {"q": "Charges variables 3 € par unité, charges fixes 20 000 €. Budget flexible pour 9 000 unités ?", "options": ["27 000 €", "47 000 €", "50 000 €", "20 000 €"], "bonne": 1, "explication": "3 × 9 000 + 20 000 = 47 000 €."},
         {"q": "TVA collectée du mois : 24 000 € (120 000 € HT) ; TVA déductible : 14 000 €. Que payer et quand ?", "options": ["10 000 € le mois suivant", "24 000 € le mois en cours", "14 000 € le mois suivant", "38 000 € le mois suivant"], "bonne": 0, "explication": "TVA à décaisser = 24 000 − 14 000 = 10 000 €, payée le mois suivant (CA3)."}
       ]
+    },
+    {
+      "titre": "Vrai ou faux justifiés",
+      "questions": [
+        {"q": "Le budget des ventes est établi en TTC pour permettre le calcul des encaissements.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le budget des ventes est en HT ; la TVA n'intervient qu'au budget de trésorerie, où les encaissements sont budgétés TTC."},
+        {"q": "Une dotation aux amortissements figure au budget de trésorerie.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "C'est une charge calculée, non décaissable : elle est exclue de la trésorerie."},
+        {"q": "Le stock final de produits finis d'un mois est aussi le stock initial du mois suivant.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le stock final d'un mois devient le stock initial du mois suivant : c'est la continuité des stocks."},
+        {"q": "Un écart défavorable sur le prix d'achat des matières relève forcément du service production.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "L'écart sur prix d'achat relève du service achats ; l'écart sur quantité consommée relève de la production."},
+        {"q": "Dans le budget flexible, les charges fixes sont recalculées sur l'activité réelle.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Seules les charges variables sont recalculées ; les charges fixes restent inchangées."},
+        {"q": "Un solde de trésorerie négatif prévu signale un besoin de financement à anticiper.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le budget de trésorerie sert à détecter les besoins pour agir avant la rupture : découvert, crédit de trésorerie, escompte."},
+        {"q": "En régime réel normal, la TVA à décaisser d'un mois est en général payée le mois suivant.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La TVA à décaisser (collectée − déductible) est payée M+1 par la déclaration CA3."},
+        {"q": "Un écart favorable sur quantité consommée signifie que la charge réelle est inférieure au budget.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Une consommation réelle plus faible que la consommation standard réduit la charge : l'écart est favorable."},
+        {"q": "Un résultat comptable positif garantit une trésorerie positive.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le résultat n'est pas la trésorerie : un décalage d'encaissements et de décaissements peut créer un solde négatif."},
+        {"q": "Les besoins de matières sont égaux aux achats de matières sur la période.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Achats = besoins + stock final − stock initial : les deux ne sont égaux que si les stocks sont identiques."}
+      ]
     }
   ],
   "cartes": [
@@ -145,6 +160,12 @@
       "enonce": "La société **Boissons du Sud** avait budgété pour le mois : **10 000 unités** vendues à **20 €** et une consommation de **2 kg de sucre par unité** à **4 €/kg**, soit 80 000 € de matière. Réalisé : **9 500 unités** vendues à **21 €**, **19 475 kg** consommés à **4,10 €/kg**.\n\n1. Calculez l'écart global sur chiffre d'affaires, puis décomposez-le (quantité, prix).\n2. Calculez l'écart global sur matières, puis décomposez-le en écart d'activité, écart sur quantité consommée et écart sur prix.\n3. Commentez et identifiez les responsables.",
       "attendus": ["Écart global CA = − 500 €", "Décomposition quantité / prix", "Écart global matière = − 152,50 €", "Trois écarts matière, signes F/D, responsables"],
       "corrige": "**1. Chiffre d'affaires**\n- Budget : 10 000 × 20 = 200 000 € ; réel : 9 500 × 21 = 199 500 €.\n- Écart global : 199 500 − 200 000 = **− 500 €** (D).\n- Écart sur quantité : (9 500 − 10 000) × 20 = **− 10 000 €** (D).\n- Écart sur prix : (21 − 20) × 9 500 = **+ 9 500 €** (F).\n- Contrôle : − 10 000 + 9 500 = − 500 €.\n\n**2. Matières**\n- Coût réel : 19 475 × 4,10 = 79 847,50 € ; budget : 80 000 € ; écart global : **− 152,50 €** (F).\n- Écart d'activité : (9 500 − 10 000) × 2 × 4 = **− 4 000 €** (F : on a produit moins).\n- Écart sur quantité consommée : consommation standard pour 9 500 unités = 19 000 kg ; (19 475 − 19 000) × 4 = **+ 1 900 €** (D).\n- Écart sur prix : (4,10 − 4) × 19 475 = **+ 1 947,50 €** (D).\n- Contrôle : − 4 000 + 1 900 + 1 947,50 = − 152,50 €.\n\n**3. Commentaire** : le CA baisse de 500 € seulement car la hausse du prix compense la perte de volume ; le service commercial doit vérifier l'effet du prix sur la demande. Sur les matières, l'écart global favorable masque deux dérives : surconsommation (responsable : production, 475 kg de perte) et hausse du prix du sucre (responsable : achats). Actions : contrôle des rendements, renégociation fournisseur."
+    },
+    {
+      "titre": "Exercice 4 : budget des ventes, production et achats de l'Atelier Morvan",
+      "enonce": "L'**Atelier Morvan** fabrique des luminaires. Prix de vente unitaire : **150 € HT**. Ventes prévues en unités : janvier **200**, février **240**, mars **300**, avril **260**. Ventes de décembre : **40 000 € HT**.\n\nPolitique de stock : le stock final de produits finis de chaque mois est égal à **25 %** des ventes du mois suivant ; le stock initial de janvier est de **40** unités. Chaque luminaire consomme **2 kg** d'aluminium à **5 € HT/kg**. Stock initial d'aluminium en janvier : **150 kg** ; stock final d'aluminium en janvier : **180 kg**.\n\nLes clients paient **30 % au comptant** et **70 % à 30 jours**. TVA : **20 %**.\n\n1. Calculez le chiffre d'affaires HT du premier trimestre (janvier à mars).\n2. Établissez le budget de production (unités) de janvier et de février.\n3. Calculez les achats d'aluminium de janvier, en kg puis en euros HT.\n4. Calculez les encaissements TTC du mois de janvier.",
+      "attendus": ["CA HT = ventes × 150 €", "SF = 25 % des ventes M+1", "Production = ventes + SF − SI", "Besoins = production × 2 kg", "Achats = besoins + SF − SI", "Encaissements TTC : 30 % du mois + 70 % du mois précédent, × 1,20"],
+      "corrige": "**1. Chiffre d'affaires HT du trimestre**\n- Janvier : 200 × 150 = 30 000 € ; février : 240 × 150 = 36 000 € ; mars : 300 × 150 = 45 000 €.\n- Total : 30 000 + 36 000 + 45 000 = **111 000 € HT**.\n\n**2. Budget de production**\n| | Janv. | Fév. |\n|---|---|---|\n| Ventes | 200 | 240 |\n| Stock final (25 % ventes M+1) | 60 | 75 |\n| Stock initial | 40 | 60 |\n| **Production** | **220** | **255** |\n\nCalculs : janvier = 200 + 60 − 40 = 220 ; février = 240 + 75 − 60 = 255. Le stock final de janvier (60) est bien le stock initial de février. Contrôle : le stock final de février est 25 % × 300 = 75.\n\n**3. Achats d'aluminium de janvier**\n- Besoins : 220 × 2 = **440 kg**.\n- Achats : 440 + 180 − 150 = **470 kg**.\n- Valeur : 470 × 5 = **2 350 € HT**.\n\nAttention : on n'achète pas les besoins (440 kg) : on tient compte d'un stock final de 180 kg et d'un stock initial de 150 kg.\n\n**4. Encaissements TTC de janvier**\n- Ventes de janvier TTC : 30 000 × 1,20 = 36 000 € ; 30 % comptant = **10 800 €**.\n- Ventes de décembre TTC : 40 000 × 1,20 = 48 000 € ; 70 % payés à 30 jours = **33 600 €**.\n- Total des encaissements de janvier : 10 800 + 33 600 = **44 400 € TTC**.\n\n**Commentaire.** Les encaissements (44 400 € TTC) ne sont pas la vente de janvier (36 000 € TTC) : le décalage de 70 % à 30 jours fait entrer en janvier une partie des ventes de décembre. C'est ce décalage qu'il faut reporter dans le budget de trésorerie."
     }
   ]
 }

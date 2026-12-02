@@ -423,5 +423,15 @@
   "date": "2026-12-02",
   "action": "enrichi",
   "detail": "L'audit légal et le commissaire aux comptes (Contrôle interne et audit S4) : +1 série de quiz (vrai ou faux), +1 cas pratique (indépendance du CAC)"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "enrichi",
+  "detail": "Le contrôle interne (Contrôle interne et audit S4) : +1 série de quiz (vrai ou faux), +1 cas pratique (inventaire de la SAS Mercure Distribution)"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "enrichi",
+  "detail": "La gestion budgétaire (Gestion budgétaire S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré complet (budgets de l'Atelier Morvan)"
  }
 ]
