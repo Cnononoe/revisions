@@ -4,7 +4,7 @@
   "titre": "L'audit légal et le commissaire aux comptes",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-02",
   "resume": "Rôle, nomination, missions, opinion et normes du commissaire aux comptes dans l'audit légal des comptes.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours.", "[À vérifier] Seuils d'obligation de nomination d'un CAC dans les SAS : vérifie ceux de ton cours (cas des sociétés contrôlant ou contrôlées)."],
   "chapitres": [
@@ -79,6 +79,18 @@
       {"q": "Le CAC reçoit 3 000 € de fournitures en échange de son silence sur une anomalie. Quelle responsabilité ?", "options": ["Aucune", "Pénale et disciplinaire", "Uniquement fiscale", "Uniquement civile"], "bonne": 1, "explication": "Atteinte à l'indépendance et faux rapport possibles : sanctions pénales et disciplinaires."},
       {"q": "Seuil de signification : le résultat est de 400 000 €, le CAC retient 5 %. Seuil ?", "options": ["2 000 €", "20 000 €", "200 000 €", "8 000 €"], "bonne": 1, "explication": "400 000 × 5 % = 20 000 €."},
       {"q": "Une association reçoit 200 000 € de subventions publiques. Elle doit :", "options": ["Ne rien faire", "Nommer un CAC (seuil 153 000 €)", "Se transformer en SA", "Éviter toute subvention"], "bonne": 1, "explication": "Au-delà de 153 000 € de subventions publiques, une association doit nommer un commissaire aux comptes."}
+    ]},
+    {"titre": "Vrai ou faux justifiés", "questions": [
+      {"q": "Une SA peut renoncer à nommer un CAC si elle est petite. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : la nomination d'un CAC est toujours obligatoire pour une SA (et une SCA)."},
+      {"q": "Le CAC établit les comptes annuels de la société qu'il contrôle. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : ce sont les dirigeants qui établissent les comptes ; le CAC les contrôle et les certifie."},
+      {"q": "Une opinion avec réserve est donnée en cas de désaccord significatif mais non généralisé. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : désaccord ou limitation significatif mais non généralisé = certification avec réserve(s)."},
+      {"q": "L'AG peut révoquer le CAC parce qu'il a émis une réserve. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : la révocation ne peut intervenir que pour juste motif, par décision de justice ; le CAC ne peut être révoqué pour avoir refusé de certifier."},
+      {"q": "La responsabilité civile du CAC se prescrit par 3 ans à compter du fait dommageable (ou de sa révélation). Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : 3 ans, avec un maximum de 10 ans."},
+      {"q": "Le seuil de signification est fixé par la loi à 5 % du chiffre d'affaires. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : le seuil de signification est déterminé par le CAC selon son jugement professionnel (un pourcentage d'un agrégat choisi)."},
+      {"q": "Le CAC peut accepter des honoraires calculés en fonction du résultat de la société. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : les honoraires conditionnels sont interdits, car ils menacent l'indépendance."},
+      {"q": "Une observation du CAC remet en cause l'opinion. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : l'observation attire l'attention sur un point sans modifier l'opinion."},
+      {"q": "La CNCC est l'autorité publique qui supervise la profession. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : la CNCC est l'organisme professionnel ; l'autorité de supervision est le H3C."},
+      {"q": "Un associé qui détient 10 % du capital peut demander en justice la désignation d'un CAC. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : les associés représentant au moins 10 % du capital peuvent saisir le juge."}
     ]}
   ],
   "cartes": [
@@ -129,6 +141,12 @@
       "enonce": "Au terme de son audit de la SAS **Pelletier Logistique**, le CAC a observé que : (a) un client important (18 % du CA) n'a pas répondu à la circularisation et aucune autre procédure n'a permis de vérifier la créance de 900 000 € (le seuil de signification est de 150 000 €, le total du bilan de 10 M€) ; (b) le reste des comptes est conforme.\n\n1. Présentez les grandes phases de la démarche d'audit.\n2. Qualifiez le problème rencontré.\n3. Quelle opinion le CAC va-t-il exprimer ?",
       "attendus": ["Phases de la démarche", "Limitation des travaux", "Significative mais non généralisée", "Certification avec réserve"],
       "corrige": "**1.** Prise de connaissance de l'entité ; évaluation des risques et du contrôle interne ; contrôles substantifs (circularisation, analyses de comptes) ; revue de fin de mission ; rapport.\n\n**2.** Le CAC n'a pas pu obtenir d'éléments probants sur une créance de 900 000 € : c'est une **limitation** de ses travaux. Elle est **significative** (900 000 € > seuil de 150 000 €, soit 6 fois le seuil, et 9 % du bilan) mais **non généralisée** : le reste des comptes est audité sans difficulté.\n\n**3.** Opinion : **certification avec réserve** pour limitation, qui précise le poste concerné et son incidence potentielle. Ni refus ni impossibilité de certifier, car l'anomalie n'affecte pas l'ensemble des comptes.\n\n**Conclusion.** Le rapport explique le fondement de la réserve, sans la dissimuler."
+    },
+    {
+      "titre": "Cas pratique : la SAS Lenoir Traiteur et l'indépendance du CAC",
+      "enonce": "La **SAS Lenoir Traiteur** compte 35 salariés et un chiffre d'affaires de 6,5 M€ ; son exercice est clos le 31 décembre 2026. Son commissaire aux comptes, M. Roux, a accepté en janvier 2026 une mission de **tenue de la comptabilité** et d'établissement des états de fin d'année, facturée 12 000 €. Il a également proposé un complément d'honoraires de **3 % du bénéfice** de l'exercice 2026, si la société atteint son objectif de résultat.\n\n1. Les missions acceptées par M. Roux sont-elles compatibles avec sa mission de certification ?\n2. Le complément d'honoraires proposé est-il admissible ?\n3. Quelles conséquences pour le commissaire aux comptes ?",
+      "attendus": ["Tenue de comptabilité = SACC interdit (incompatibilité)", "Honoraires conditionnels interdits (atteinte à l'indépendance)", "Rappel des règles d'indépendance (article L. 822-11 et suivants)", "Conséquences : refus ou renonciation, sanctions disciplinaires du H3C"],
+      "corrige": "**1. Incompatibilité.** La tenue de la comptabilité de l'entité figure parmi les services interdits au commissaire aux comptes, car il serait à la fois l'auteur des comptes et le contrôleur de ces mêmes comptes. Son indépendance ne peut donc pas être garantie. Les travaux de conception et d'établissement des états de fin d'année sont dans le même cas.\n\n**2. Honoraires conditionnels.** Les honoraires ne peuvent pas dépendre du résultat : un complément lié à 3 % du bénéfice crée un intérêt financier dans le résultat qu'il doit certifier. Cette pratique est interdite.\n\n**3. Conséquences.** M. Roux doit refuser la mission de tenue de comptabilité et renoncer au complément conditionnel. Il s'expose sinon à des sanctions disciplinaires prononcées par le H3C et à une mise en cause de sa responsabilité. Il doit aussi vérifier que la mission déjà réalisée n'a pas compromis sa capacité à certifier les comptes de l'exercice 2026.\n\n**Conclusion.** La mission de tenue de comptabilité et les honoraires conditionnels sont incompatibles avec l'indépendance du commissaire aux comptes."
     }
   ]
 }

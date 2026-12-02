@@ -4,7 +4,7 @@
   "titre": "Business English : corporate and financial communication",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-02",
   "resume": "Présenter des résultats, décrire des tendances, conduire et suivre une réunion, rédiger un reporting et un e-mail financier en anglais.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -92,6 +92,21 @@
         {"q": "Choisissez la phrase correcte :", "options": ["The informations are in the report.", "The information is in the report.", "The informations is in the report.", "An information are available."], "bonne": 1, "explication": "Information est indénombrable : singulier, pas de s."},
         {"q": "Dans un rapport, vous devez expliquer une hausse des coûts due au prix de l'énergie. Quelle phrase ?", "options": ["Costs rose due to higher energy prices.", "Costs rose thanks higher energy prices.", "Costs rose because energy prices.", "Costs rose despite of energy."], "bonne": 0, "explication": "Due to + groupe nominal. Thanks to se réserve aux causes positives ; because of + nom."}
       ]
+    },
+    {
+      "titre": "Vrai ou faux justifiés",
+      "questions": [
+        {"q": "« Turnover » et « staff turnover » désignent la même chose. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : turnover (UK) = chiffre d'affaires ; staff turnover = rotation du personnel."},
+        {"q": "« Eventually » signifie « éventuellement ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : eventually = finalement ; éventuellement se dit possibly."},
+        {"q": "Avec « by », on indique un écart : « Sales rose by 5 % ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : by + écart (augmenté de 5 %) ; to + niveau atteint."},
+        {"q": "« Information » prend un s au pluriel : « informations ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : information est indénombrable, il ne prend jamais de s."},
+        {"q": "« Dear Sir or Madam » se termine par « Yours faithfully ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : Yours faithfully pour un destinataire inconnu ; Yours sincerely pour un nom connu."},
+        {"q": "« Billion » vaut un million en anglais. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : billion = milliard (10⁹) ; million = 10⁶."},
+        {"q": "« Fewer » s'emploie avec un nom indénombrable. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : fewer + dénombrable ; less + indénombrable."},
+        {"q": "« To attend » signifie « attendre ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : to attend = assister à ; to wait for = attendre."},
+        {"q": "« To level off » signifie se stabiliser après une évolution. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : to level off (ou to plateau) = se stabiliser."},
+        {"q": "Pour une date précise passée, on emploie le present perfect : « Sales have increased in 2025 ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : un fait daté se met au prétérit : Sales increased in 2025."}
+      ]
     }
   ],
   "cartes": [
@@ -145,6 +160,12 @@
       "enonce": "A meeting took place on 12 November 2026 at Delta Packaging. Present: Ms Bennett (chair), Mr Dupont (sales), Ms Roy (production). Mr Lee was absent. Decisions: sales budget increased by 3 %; production to reduce waste by 5 % before 31 January; Mr Dupont to send the new price list by 20 November. Next meeting: 10 December. Write the **minutes** (about 120 words).",
       "attendus": ["Titre, date, présents, absent (apologies)", "Décisions au passé/passif", "Actions : qui, quoi, quand", "Prochaine réunion"],
       "corrige": "**Minutes of the budget meeting – 12 November 2026**\n\n**Present:** Ms Bennett (chair), Mr Dupont (Sales), Ms Roy (Production).\n**Apologies for absence:** Mr Lee.\n\n**1. Sales budget**\nIt was agreed that the sales budget would be increased by 3 %.\n\n**2. Production**\nMs Roy explained that waste must be reduced. It was decided that production would cut waste by 5 % before 31 January.\n\n**3. Pricing**\nMr Dupont will send the new price list by 20 November.\n\n**Action points**\n- Ms Roy: waste reduction plan – 31 January.\n- Mr Dupont: price list – 20 November.\n\n**Next meeting:** 10 December 2026.\n\nThe meeting was closed by the chair."
+    },
+    {
+      "titre": "Writing 4: describe quarterly sales and give a forecast",
+      "enonce": "You work in the sales department of **Delta Packaging**. Here are the quarterly turnover figures for 2026 (in € million):\n\n| | Q1 | Q2 | Q3 | Q4 |\n|---|---|---|---|---|\n| Turnover | 2.4 | 2.9 | 2.7 | 3.5 |\n\nWrite a **paragraph of 90 to 120 words** for the annual report. Describe the trend quarter by quarter, give the full-year turnover, use the correct prepositions (*by, to, from … to*), and end with one forecast for 2027 (*we expect…*).",
+      "attendus": ["Hausse de Q1 à Q2 : +0,5 M€ (à 2,9)", "Baisse légère en Q3 (2,7)", "Forte hausse en Q4 (+0,8 M€, environ +30 %)", "Total annuel : 11,5 M€", "Prépositions correctes et prévision (we expect)"],
+      "corrige": "Sales started the year at €2.4 million in Q1 and rose by €0.5 million in Q2, to reach €2.9 million. They then fell slightly to €2.7 million in Q3, before climbing sharply to €3.5 million in Q4, an increase of about 30 % over the quarter. Overall, turnover reached €11.5 million for the year. The strong fourth quarter was driven by seasonal demand at year end. We expect quarterly sales to remain above €3 million in 2027.\n\nContrôles : 2,4 + 2,9 + 2,7 + 3,5 = 11,5 ; 0,8 / 2,7 ≈ 30 % ; 0,5 / 2,4 ≈ 21 %."
     }
   ]
 }

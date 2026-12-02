@@ -413,5 +413,15 @@
   "date": "2026-12-02",
   "action": "relu",
   "detail": "Les amortissements : 1 correction (numéro de compte 28182 dans l'exercice de cession), 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "enrichi",
+  "detail": "Business English : corporate and financial communication (Anglais S4) : +1 série de quiz (vrai ou faux), +1 sujet de rédaction chiffré"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "enrichi",
+  "detail": "L'audit légal et le commissaire aux comptes (Contrôle interne et audit S4) : +1 série de quiz (vrai ou faux), +1 cas pratique (indépendance du CAC)"
  }
 ]
