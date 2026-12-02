@@ -378,5 +378,10 @@
   "date": "2026-12-02",
   "action": "enrichi",
   "detail": "Les coûts complets (Comptabilité de gestion S3) : +1 série de quiz (niveau difficile), +1 exercice complet (coût de revient, stock, résultat), carte mentale"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "relu",
+  "detail": "Les coûts partiels et le seuil de rentabilité : 0 corrections, 0 points à vérifier"
  }
 ]
