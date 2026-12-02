@@ -433,5 +433,10 @@
   "date": "2026-12-02",
   "action": "enrichi",
   "detail": "La gestion budgétaire (Gestion budgétaire S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré complet (budgets de l'Atelier Morvan)"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "relu",
+  "detail": "La TVA : principes et champ d'application : 0 correction, 1 point à vérifier (seuils de franchise en base, déjà signalé)"
  }
 ]
