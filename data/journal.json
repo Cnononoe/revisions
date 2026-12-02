@@ -408,5 +408,10 @@
   "date": "2026-12-02",
   "action": "enrichi",
   "detail": "L'impôt sur les sociétés (Fiscalité S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (résultat fiscal, IS et solde)"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "relu",
+  "detail": "Les amortissements : 1 correction (numéro de compte 28182 dans l'exercice de cession), 0 point à vérifier"
  }
 ]
