@@ -398,5 +398,15 @@
   "date": "2026-12-02",
   "action": "relu",
   "detail": "La méthode ABC : 1 correction (attendus du cas Cartonor), 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "enrichi",
+  "detail": "Les amortissements (Comptabilité approfondie S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (presse industrielle, prorata et cession)"
+ },
+ {
+  "date": "2026-12-02",
+  "action": "enrichi",
+  "detail": "L'impôt sur les sociétés (Fiscalité S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (résultat fiscal, IS et solde)"
  }
 ]
