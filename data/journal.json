@@ -463,5 +463,10 @@
   "date": "2026-12-03",
   "action": "enrichi",
   "detail": "Croissance et fluctuations économiques (Économie S3) : +1 série de quiz (niveau examen, calculs et pièges), +1 étude de cas chiffrée (emploi, inflation et relance)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "relu",
+  "detail": "La TVA : déductions et déclarations : 3 corrections, 1 point à vérifier"
  }
 ]
