@@ -448,5 +448,10 @@
   "date": "2026-12-03",
   "action": "enrichi",
   "detail": "Le contrôle budgétaire et les écarts (Contrôle budgétaire S4) : +1 série de quiz (niveau examen, calculs), +1 exercice chiffré complet (marge et mix de l'Ébénisterie Roux)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "relu",
+  "detail": "Dépréciations et provisions : 4 corrections (compte 1512 garanties clients, 1582, reprise 7815), 1 point à vérifier"
  }
 ]
