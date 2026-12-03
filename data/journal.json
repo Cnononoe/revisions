@@ -483,5 +483,15 @@
   "date": "2026-12-03",
   "action": "relu",
   "detail": "Les régularisations de fin d'exercice : 0 corrections, 0 points à vérifier"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Cessions d'immobilisations et emprunts (compta S3) : +1 série de quiz (vrai ou faux), +1 cas pratique (cession d'un camion et emprunt, Brisson SAS)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Dépréciations et provisions (compta S3) : +1 série de quiz (vrai ou faux), +1 cas pratique (dépréciations et provisions, Pavot SAS)"
  }
 ]
