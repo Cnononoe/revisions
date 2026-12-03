@@ -453,5 +453,15 @@
   "date": "2026-12-03",
   "action": "relu",
   "detail": "Dépréciations et provisions : 4 corrections (compte 1512 garanties clients, 1582, reprise 7815), 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "L'entreprise et son marché, la concurrence (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (refus de référencement et abus de dépendance économique)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Croissance et fluctuations économiques (Économie S3) : +1 série de quiz (niveau examen, calculs et pièges), +1 étude de cas chiffrée (emploi, inflation et relance)"
  }
 ]
