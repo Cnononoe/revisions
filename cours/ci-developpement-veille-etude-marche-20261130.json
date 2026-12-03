@@ -4,7 +4,7 @@
   "titre": "La veille et l'étude de marché international",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-04",
   "resume": "Types de veille, sources d'information, diagnostic PESTEL du pays, étude de marché documentaire et terrain, sélection des marchés par grille multicritère, présentation des résultats.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -82,6 +82,18 @@
       {"q": "Après un changement de coefficients, le classement reste identique. Que conclure ?", "options": ["Le choix est robuste", "La grille est fausse", "Il faut tout refaire", "Aucune conclusion"], "bonne": 0, "explication": "C'est précisément le but de l'analyse de sensibilité."},
       {"q": "Dans un rapport d'étude, où placer la recommandation principale ?", "options": ["Dans les annexes", "Dans la synthèse en tête et en conclusion", "Nulle part", "Seulement à l'oral"], "bonne": 1, "explication": "Le décideur lit d'abord la synthèse orientée décision."},
       {"q": "Un acheteur potentiel risque de ne pas payer. Quel risque pays ?", "options": ["Risque commercial", "Risque de change", "Risque politique", "Risque climatique"], "bonne": 0, "explication": "Le défaut de l'acheteur est un risque commercial (assurable par Coface, par exemple)."}
+    ]},
+    {"titre": "Vrai ou faux justifiés", "questions": [
+      {"q": "La veille juridique et réglementaire porte notamment sur les droits de douane et les normes d'étiquetage.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La veille juridique et réglementaire couvre la douane, les normes et la fiscalité du pays visé."},
+      {"q": "Une information importante peut être validée à partir d'une seule source fiable.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La règle est de recouper au moins deux sources indépendantes avant de décider."},
+      {"q": "Un entretien mené pour une étude de marché est une source primaire.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Une information recueillie spécialement pour l'étude est primaire ; une statistique publiée est secondaire."},
+      {"q": "L'étude documentaire est en général plus coûteuse qu'une étude de terrain.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "C'est l'inverse : l'étude documentaire (desk research) est rapide et peu coûteuse ; le terrain coûte plus cher."},
+      {"q": "Dans PESTEL, le « E » désigne uniquement l'économie.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Il y a deux E : Économique et Écologique. Oublier l'un des deux est un piège classique."},
+      {"q": "Un critère éliminatoire, comme un embargo sur le produit, écarte un pays avant toute notation.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Un pays qui échoue à un critère éliminatoire sort de l'entonnoir sans être noté."},
+      {"q": "Le marché potentiel correspond aux ventes réelles actuelles du marché.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Les ventes réelles forment le marché actuel ; le marché potentiel est la demande maximale possible."},
+      {"q": "Une étude qualitative permet de mesurer statistiquement un phénomène sur un grand échantillon.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Mesurer sur un grand échantillon relève du quantitatif ; le qualitatif sert à comprendre les motivations."},
+      {"q": "Si le classement des pays change après une modification des coefficients, le choix est robuste.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La robustesse se vérifie quand le classement reste identique ; un classement qui change montre une sensibilité du choix."},
+      {"q": "Dans le rapport d'étude, la recommandation doit figurer dans la synthèse en tête.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le décideur lit d'abord la synthèse, qui contient les conclusions et la recommandation."}
     ]}
   ],
   "cartes": [
@@ -132,6 +144,12 @@
       "enonce": "La société **Aroma Bio** décide de compléter l'étude par une enquête en ligne auprès de **300 distributeurs et consommateurs** allemands. Le taux de réponse attendu est de **20 %**. Le coût est de **8 €** par réponse exploitable, plus **1 200 €** de pilotage fixe.\n\n1. Combien de questionnaires envoyer ?\n2. Calcule le coût total et le coût par répondant.\n3. Estime la marge d'erreur de l'échantillon (p = 50 %, seuil de 95 %).\n4. Cite deux limites de cette enquête.",
       "attendus": ["300 / 0,20 = 1 500", "Coût total 3 600 €", "Coût par répondant 12 €", "Marge ± 5,7 points", "Deux limites argumentées"],
       "corrige": "**1.** Envois = 300 / 0,20 = **1 500 questionnaires**.\n\n**2.** Coût variable = 300 × 8 = 2 400 € ; coût total = 2 400 + 1 200 = **3 600 €** ; coût par répondant = 3 600 / 300 = **12 €**.\n\n**3.** Marge = 1,96 × √(0,5 × 0,5 / 300) = 1,96 × 0,02887 = 0,0566, soit **± 5,7 points** (approximation 1/√300 ≈ 5,8 points).\n\n**4.** Limites : biais d'auto-sélection (seuls les motivés répondent), langue et traduction du questionnaire, échantillon non représentatif si la base d'adresses est mal choisie."
+    },
+    {
+      "titre": "Exercice 4 : grille multicritère et coefficient du risque",
+      "enonce": "La **SARL Confiturerie Bergère** (Nancy, CA 2,1 M€) hésite entre trois pays pour ses confitures. Notes de 1 à 5 :\n\n| Critère | Coef. | Royaume-Uni | Belgique | Émirats arabes unis |\n|---|---|---|---|---|\n| Taille du marché | 3 | 5 | 2 | 3 |\n| Accessibilité douanière | 2 | 4 | 5 | 2 |\n| Risque pays | 4 | 4 | 5 | 3 |\n\n1. Calcule le total pondéré et la moyenne de chaque pays.\n2. Classe les pays et recommande un marché.\n3. Le coefficient du risque pays passe à 2. Refais le calcul des moyennes et conclus.\n4. Pour quelle valeur du coefficient du risque (les autres coefficients restant inchangés) la Belgique dépasse-t-elle le Royaume-Uni ?",
+      "attendus": ["Totaux 39 / 36 / 25 et moyennes sur 9", "Classement et recommandation", "Nouveaux totaux 31 / 26 / 19 sur 7", "Comparaison algébrique : 23 + 4x contre 16 + 5x, seuil à x = 7"],
+      "corrige": "**1. Totaux** (somme des coefficients = 3 + 2 + 4 = 9)\n\n- Royaume-Uni : 3×5 + 2×4 + 4×4 = 15 + 8 + 16 = **39**, soit 39/9 = **4,33**.\n- Belgique : 3×2 + 2×5 + 4×5 = 6 + 10 + 20 = **36**, soit **4,00**.\n- Émirats : 3×3 + 2×2 + 4×3 = 9 + 4 + 12 = **25**, soit **2,78**.\n\n**2. Classement** : 1. Royaume-Uni (4,33) ; 2. Belgique (4,00) ; 3. Émirats (2,78). Recommandation : le Royaume-Uni, grand marché et risque faible ; la Belgique en second choix, plus accessible.\n\n**3. Coefficient du risque = 2** (somme = 7)\n\n- Royaume-Uni : 15 + 8 + 8 = 31, soit 31/7 = **4,43**.\n- Belgique : 6 + 10 + 10 = 26, soit **3,71**.\n- Émirats : 9 + 4 + 6 = 19, soit **2,71**.\n\nLe classement ne change pas : le choix du Royaume-Uni est **robuste**.\n\n**4.** Avec un coefficient x pour le risque : Royaume-Uni = 23 + 4x (15 + 8 = 23) ; Belgique = 16 + 5x (6 + 10 = 16). La Belgique dépasse le Royaume-Uni si 16 + 5x > 23 + 4x, soit **x > 7**. (À x = 7, les deux pays sont à égalité : 51 chacun, soit 4,25.) Le classement n'est donc pas robuste à un risque pondéré très fortement."
     }
   ]
 }

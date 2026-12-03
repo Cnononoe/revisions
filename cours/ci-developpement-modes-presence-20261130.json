@@ -4,7 +4,7 @@
   "titre": "Les modes de présence à l'étranger",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-04",
   "resume": "Exportation directe, indirecte et concertée, agent commercial, importateur-distributeur, bureau, succursale, filiale, franchise, licence, joint-venture : avantages, inconvénients et critères de choix.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -85,6 +85,18 @@
       {"q": "Un fabricant veut garder la maîtrise de son prix de vente et de son image : quel mode choisit-il plutôt ?", "options": ["Le négoce indirect", "Un agent ou une filiale commerciale", "Un distributeur exclusif non encadré", "Une licence large"], "bonne": 1, "explication": "L'agent ou la filiale facturent au nom du fabricant, qui conserve la maîtrise du prix."},
       {"q": "Agent : commission 8 %, sans frais fixes. Filiale : frais fixes 120 000 €, sans commission. Marge brute 40 %. Au-delà de quel CA la filiale est-elle plus rentable ?", "options": ["300 000 €", "1 000 000 €", "1 500 000 €", "3 000 000 €"], "bonne": 2, "explication": "Écart de 8 % = 120 000 / CA, donc CA = 120 000 / 0,08 = 1 500 000 €."},
       {"q": "Une marque connue est copiée à l'étranger car elle n'a pas été déposée là-bas. Quelle règle a été oubliée ?", "options": ["La protection est territoriale", "La marque est mondiale", "La licence est interdite", "L'agent doit déposer"], "bonne": 0, "explication": "Il faut déposer la marque dans chaque pays ou via un système international."}
+    ]},
+    {"titre": "Vrai ou faux justifiés", "questions": [
+      {"q": "Dans l'exportation indirecte, le fabricant vend lui-même ses produits à des clients étrangers.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Dans l'exportation indirecte, l'intermédiaire installé en France exporte à la place du fabricant ; la vente directe relève de l'exportation directe."},
+      {"q": "Le commissionnaire à l'exportation agit en son nom mais pour le compte du fabricant.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Il agit en son nom propre pour le compte du fabricant, contre une commission."},
+      {"q": "L'agent commercial supporte le risque d'impayé du client étranger.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "L'agent ne prend ni stock ni risque d'impayé : ce risque reste au fabricant, qui conclut le contrat."},
+      {"q": "L'importateur-distributeur achète les produits en son nom et pour son compte.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Il stocke et revend avec sa propre marge ; il porte aussi le risque de crédit client."},
+      {"q": "Un bureau de représentation peut facturer ses clients.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le bureau de représentation prospecte et fait de la veille ; il ne facture pas."},
+      {"q": "La succursale a une personnalité juridique distincte de celle de la société mère.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La succursale n'a pas de personnalité juridique distincte : la mère répond de tous ses engagements."},
+      {"q": "Une filiale est une société détenue à plus de 50 % par la société mère.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La mère contrôle la filiale, qui reste une société distincte à responsabilité limitée aux apports."},
+      {"q": "Dans une licence, le licencié verse une redevance (royalties) au concédant.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le concédant autorise l'exploitation d'un droit de propriété intellectuelle contre redevance."},
+      {"q": "La protection d'une marque est mondiale et automatique.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La protection est territoriale : il faut déposer ou étendre la marque pays par pays."},
+      {"q": "Dans une joint-venture, un seul associé détient l'intégralité du capital.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Par définition, la joint-venture est une société détenue à deux ou plusieurs partenaires."}
     ]}
   ],
   "cartes": [
@@ -135,6 +147,12 @@
       "enonce": "**Biotech Alsace** (compléments alimentaires, CA 4 M€) reçoit deux propositions au Canada. **Distributeur** : achète à 12 € l'unité, revend 20 €, commande 30 000 unités, exclusivité 5 ans. **Agent** : commission 10 % sur un prix de vente de 20 € ; ventes prévues 30 000 unités ; coût de stock et logistique pris en charge par Biotech : 40 000 €. Coût de production : 7 € l'unité.\n\n1. Calculez le résultat de Biotech avec le distributeur.\n2. Calculez le résultat de Biotech avec l'agent.\n3. Discutez les risques (exclusivité, impayés, contrôle).",
       "attendus": ["Distributeur : 150 000 €", "Agent : 290 000 €", "Risques analysés"],
       "corrige": "**1. Distributeur** : CA Biotech = 30 000 × 12 = 360 000 € ; coût = 30 000 × 7 = 210 000 € ; résultat = **150 000 €**.\n\n**2. Agent** : CA = 30 000 × 20 = 600 000 € ; commission = 60 000 € ; coût de production 210 000 € ; frais de stock et logistique 40 000 € ; résultat = 600 000 − 60 000 − 210 000 − 40 000 = **290 000 €**.\n\n**3.** Avec l'agent, le résultat est supérieur (290 000 € > 150 000 €) mais Biotech porte le **stock, le risque d'impayé** et la logistique, avec des fonds de roulement plus élevés. Le distributeur supporte le risque commercial, mais une **exclusivité de 5 ans** est dangereuse : prévoir des **objectifs minimum** et une clause de sortie. Choix : agent si Biotech peut financer le stock, sinon distributeur avec contrat encadré."
+    },
+    {
+      "titre": "Cas : négoce ou agent pour Maison Delorme au Japon",
+      "enonce": "La **Maison Delorme** (vins de Bourgogne, CA France 3 M€) veut exporter **50 000 bouteilles** au Japon. Coût de revient d'une bouteille : **4,50 €**.\n\n- Option 1 : vente à un négociant français qui revend au Japon, au prix de **6 €** la bouteille, sans frais commerciaux pour Delorme.\n- Option 2 : agent au Japon. Delorme facture directement l'importateur à **10 €** la bouteille ; l'agent perçoit **12 %** du chiffre d'affaires ; Delorme supporte **25 000 €** de frais de promotion et d'export.\n\n1. Calcule le résultat de chaque option.\n2. Quelle option est la plus rentable ?\n3. Cite un avantage et un risque de l'option la moins rentable.",
+      "attendus": ["Option 1 : CA 300 000 €, résultat 75 000 €", "Option 2 : commission 60 000 €, résultat 190 000 €", "Recommandation argumentée", "Risques (impayé, contrôle, stock) et avantages (marge, rapidité)"],
+      "corrige": "**1. Option 1 (négoce)** : CA = 50 000 × 6 = 300 000 € ; coût de revient = 50 000 × 4,50 = 225 000 € ; résultat = **75 000 €**.\n\n**Option 2 (agent)** : CA = 50 000 × 10 = 500 000 € ; commission de l'agent = 12 % × 500 000 = 60 000 € ; coût de revient = 225 000 € ; frais de promotion = 25 000 € ; résultat = 500 000 − 60 000 − 225 000 − 25 000 = **190 000 €**.\n\n**2.** L'option 2 est la plus rentable (190 000 € contre 75 000 €), soit plus du double. Mais elle suppose que Delorme facture et encaisse le client japonais : il porte le risque d'impayé et doit gérer la logistique et la douane.\n\n**3.** L'option 1 (négoce) n'expose Delorme à aucun risque export et ne demande pas de frais commerciaux, mais elle abandonne une grande partie de la marge et le contact avec le marché final. Pour Delorme, la vente à 6 € sur 50 000 bouteilles rapporte peu par rapport à l'effort de l'agent."
     }
   ]
 }
