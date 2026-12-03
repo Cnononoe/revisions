@@ -468,5 +468,15 @@
   "date": "2026-12-03",
   "action": "relu",
   "detail": "La TVA : déductions et déclarations : 3 corrections, 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Le contrat (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (erreur ou dol, clause limitative)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Management et stratégie de l'entreprise (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (structure et RSE d'Aurore Cosmétiques)"
  }
 ]
