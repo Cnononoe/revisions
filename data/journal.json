@@ -503,5 +503,15 @@
   "date": "2026-12-03",
   "action": "enrichi",
   "detail": "La TVA : principes et champ d'application (fisca S3) : +1 série de quiz (niveau examen), +1 cas pratique (Boulangerie Ferrand, TVA à payer)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Le résultat fiscal approfondi (fisca S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (SAS Brenner Outillage, réintégrations, mécénat, déficit et solde d'IS)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle (BTS CI, culture générale) : +1 série de quiz (vrai ou faux), +1 sujet (plan et introduction, PME exportatrices)"
  }
 ]
