@@ -4,7 +4,7 @@
   "titre": "Les Incoterms 2020",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-03",
   "resume": "Les 11 Incoterms ICC 2020 : transfert des frais et des risques, obligations du vendeur et de l'acheteur, choix de l'Incoterm, lien avec la cotation et l'assurance, pièges FOB/FCA, CIF/CIP, DDP.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -83,6 +83,18 @@
       {"q": "Prix DAP 25 000 €. Le vendeur a payé 3 000 € de transport et 200 € d'assurance. Marge avant ces frais ? (prix 25 000 − frais)", "options": ["21 800 €", "22 000 €", "21 000 €", "25 000 €"], "bonne": 0, "explication": "25 000 − 3 000 − 200 = 21 800 €."},
       {"q": "Un client indique « Incoterm : CIF » sans lieu. Risque ?", "options": ["Aucun", "Litige sur le port de destination", "Droit de douane double", "Annulation automatique"], "bonne": 1, "explication": "Sans lieu, les obligations sont imprécises : il faut un port précis (CIF Shanghai)."},
       {"q": "Un vendeur veut limiter ses obligations et ses risques, tout en gardant le contrôle de l'export. Incoterm ?", "options": ["EXW", "FCA", "DDP", "DAP"], "bonne": 1, "explication": "FCA : risque limité, export à sa charge, sans transport principal."}
+    ]},
+    {"titre": "Vrai ou faux justifiés", "questions": [
+      {"q": "Un Incoterm règle le transfert de propriété de la marchandise.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Les Incoterms ne règlent ni la propriété, ni le prix, ni le paiement : ils ne traitent que la livraison, les risques, les frais et les documents."},
+      {"q": "Avec CFR, le vendeur paie le fret maritime jusqu'au port de destination convenu.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "CFR (groupe C) : le vendeur paie le fret jusqu'au port de destination, mais le risque est transféré à bord au port de départ."},
+      {"q": "Avec FOB, le vendeur doit souscrire une assurance transport pour le compte de l'acheteur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "FOB ne comporte aucune obligation d'assurance pour le vendeur ; l'assurance est facultative et relève de la partie qui supporte le risque."},
+      {"q": "Un Incoterm peut s'écrire sans lieu précis, par exemple « DAP, Incoterms 2020 ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le lieu est indispensable : sans lieu précis, les obligations restent imprécises et source de litiges."},
+      {"q": "Avec DDP, le vendeur supporte les droits et taxes d'importation.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "DDP (Delivered Duty Paid) : le vendeur livre droits et taxes d'importation payés, et accomplit aussi les formalités d'import."},
+      {"q": "Avec EXW, le vendeur doit charger la marchandise sur le véhicule de l'acheteur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "EXW : le vendeur met seulement la marchandise à disposition dans ses locaux ; le chargement et tout le reste sont à la charge de l'acheteur."},
+      {"q": "DPU a remplacé DAT dans la version Incoterms 2020.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "DPU (Delivered at Place Unloaded) remplace DAT, la marchandise étant livrée déchargée au lieu de destination."},
+      {"q": "Avec CIP, le vendeur doit souscrire une assurance au minimum Clause (A).", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "CIP impose au vendeur une assurance tous risques, Clause (A) au minimum."},
+      {"q": "Avec FCA, le risque est transféré lorsque la marchandise est remise au transporteur désigné par l'acheteur.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "FCA : transfert des risques à la remise au transporteur désigné par l'acheteur. Si la remise a lieu dans les locaux du vendeur, c'est lui qui charge."},
+      {"q": "Avec CPT, le vendeur doit assurer la marchandise pendant tout le transport jusqu'à destination.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "CPT : le vendeur paie le transport, mais le risque passe à la remise au premier transporteur et CPT n'impose aucune assurance."}
     ]}
   ],
   "cartes": [
@@ -133,6 +145,12 @@
       "enonce": "La société **Rhône Vins** vend 5 000 bouteilles à un importateur de Singapour, **CIF Singapour, Incoterms 2020**, pour **60 000 €**. Le navire subit une avarie après son départ de Marseille et une partie de la cargaison est endommagée.\n\n1. Qui supporte le risque au moment de l'avarie ?\n2. Quelle assurance le vendeur devait-il souscrire, et pour quel montant minimal ?\n3. Quelle serait la différence avec un contrat DAP Singapour ?",
       "attendus": ["Transfert des risques à bord", "Assurance Clause (C), 110 %", "Comparaison avec DAP"],
       "corrige": "1. Le risque est transféré **à bord** à Marseille : l'**acheteur** supporte le dommage. Il se fait indemniser par l'assurance souscrite par le vendeur à son bénéfice.\n\n2. En CIF, assurance minimale **Clause (C)**, pour **110 %** du prix, soit 60 000 × 1,10 = **66 000 €**, dans la devise du contrat.\n\n3. En **DAP Singapour**, le vendeur supporte le risque **jusqu'à l'arrivée** au lieu convenu : l'avarie lui serait imputée, et il devrait indemniser l'acheteur ou remplacer la marchandise ; c'est à lui de s'assurer pour son propre compte."
+    },
+    {
+      "titre": "Exercice chiffré : du prix EXW au prix CIP (Biscuiterie Lacroix)",
+      "enonce": "La **Biscuiterie Lacroix** (Lille) vend 1 000 boîtes de biscuits à un importateur de **Yokohama (Japon)** pour un prix **EXW Lille de 12 000 €**. Le client demande un conteneur remis au premier transporteur à Dunkerque, un transport maritime jusqu'à Yokohama et une assurance **Clause (A)**.\n\nFrais engagés par la Biscuiterie Lacroix :\n\n| Poste | Montant |\n|---|---|\n| Acheminement de l'usine au terminal de Dunkerque | 650 € |\n| Formalités d'exportation | 120 € |\n| Fret maritime Dunkerque → Yokohama | 2 300 € |\n\nPrime d'assurance : **0,4 %** calculée sur **110 %** du prix CPT (méthode simplifiée).\n\n1. Calculez le prix FCA Dunkerque et le prix CPT Yokohama.\n2. Calculez la prime d'assurance et le prix CIP Yokohama.\n3. Un dommage survient en mer après la remise du conteneur au transporteur à Dunkerque. Qui le supporte, et quelle garantie l'acheteur peut-il invoquer ?",
+      "attendus": ["FCA Dunkerque = 12 770 €", "CPT Yokohama = 15 070 €", "Prime = 66,31 €", "CIP = 15 136,31 €", "Risque supporté par l'acheteur, assurance Clause (A) du vendeur"],
+      "corrige": "1. **FCA Dunkerque** = 12 000 + 650 + 120 = **12 770 €** (les formalités d'export sont à la charge du vendeur). **CPT Yokohama** = 12 770 + 2 300 = **15 070 €**.\n\n2. Valeur assurée = 15 070 × 1,10 = 16 577 € ; prime = 16 577 × 0,4 % = **66,31 €**. **CIP Yokohama** = 15 070 + 66,31 = **15 136,31 €**.\n\n3. Le risque a été transféré **à la remise au premier transporteur** : c'est **l'acheteur** qui supporte le dommage, mais il peut se retourner vers l'assurance **Clause (A)** souscrite par le vendeur à son profit.\n\nContrôle : FCA < CPT < CIP, et la prime (66,31 €) reste très inférieure aux frais."
     }
   ]
 }

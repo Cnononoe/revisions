@@ -493,5 +493,15 @@
   "date": "2026-12-03",
   "action": "enrichi",
   "detail": "Dépréciations et provisions (compta S3) : +1 série de quiz (vrai ou faux), +1 cas pratique (dépréciations et provisions, Pavot SAS)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "Les Incoterms 2020 (CI opérations) : +1 série de quiz (vrai ou faux), +1 cas pratique (Biscuiterie Lacroix, du prix EXW au CIP)"
+ },
+ {
+  "date": "2026-12-03",
+  "action": "enrichi",
+  "detail": "La TVA : principes et champ d'application (fisca S3) : +1 série de quiz (niveau examen), +1 cas pratique (Boulangerie Ferrand, TVA à payer)"
  }
 ]
