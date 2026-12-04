@@ -568,5 +568,10 @@
   "date": "2026-12-04",
   "action": "remplace",
   "detail": "L'impôt sur les sociétés → Chapitre 2 · L'impôt sur les sociétés : calcul et paiement"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "nouveau cours",
+  "detail": "Chapitre 3 · Détermination du résultat fiscal (sociétés soumises à IS) (fisca-s3) : 8 chapitres, 30 questions"
  }
 ]

@@ -477,5 +477,13 @@
   "resume": "Taux normal de 25 % et taux réduit PME de 15 %, conditions de la PME fiscale, contribution sociale de 3,3 %, résultat net comptable et corrigés CASSIS, MYRTILLE, ORIS, APLIO.",
   "source": "fusion",
   "date": "2026-12-04"
+ },
+ {
+  "id": "fisca-s3-determination-rf-20261204",
+  "matiere": "fisca-s3",
+  "titre": "Chapitre 3 · Détermination du résultat fiscal (sociétés soumises à IS)",
+  "resume": "Réintégrations et déductions courantes (somptuaires, véhicules, non-cumul, jetons, taxes, provisions, participation, comptes courants, dons, mère-filiale), corrigé complet SOMECA (RF, IS, RNC) et imprimé 2058-A.",
+  "source": "fusion",
+  "date": "2026-12-04"
  }
 ]
