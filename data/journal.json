@@ -613,5 +613,10 @@
   "date": "2026-12-04",
   "action": "enrichi",
   "detail": "L'offre commerciale et le prix à l'export (CI développement) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (cotation FOB, CFR et CIF, Brasserie Dubreuil)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "Les Incoterms 2020 : 0 corrections, 0 points à vérifier"
  }
 ]
