@@ -548,5 +548,10 @@
   "date": "2026-12-04",
   "action": "relu",
   "detail": "Les déclarations sociales (grh-s3) : 2 corrections, 2 points à vérifier"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "relu",
+  "detail": "Les politiques économiques (eco-s3) : 1 correction (multiplicateur avec importations), 1 point à vérifier"
  }
 ]
