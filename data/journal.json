@@ -543,5 +543,10 @@
   "date": "2026-12-04",
   "action": "relu",
   "detail": "Le bulletin de paie (grh-s3) : 1 correction, 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "relu",
+  "detail": "Les déclarations sociales (grh-s3) : 2 corrections, 2 points à vérifier"
  }
 ]
