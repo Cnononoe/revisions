@@ -528,5 +528,10 @@
   "date": "2026-12-04",
   "action": "relu",
   "detail": "Cessions d'immobilisations et emprunts (compta-s3) : 1 correction, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "relu",
+  "detail": "Croissance et fluctuations économiques (eco-s3) : 1 correction, 0 point à vérifier"
  }
 ]
