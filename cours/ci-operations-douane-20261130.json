@@ -4,7 +4,7 @@
   "titre": "Le dédouanement et la réglementation douanière",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-04",
   "resume": "Espèce tarifaire (SH/NC/TARIC), origine, valeur en douane, DAU, droits et taxes, régimes douaniers, OEA, TVA à l'importation et autoliquidation ; calculs de droits et de TVA.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours.", "[À vérifier] Les modalités exactes de l'autoliquidation de la TVA à l'importation (option, case de déclaration) sont à confirmer avec ton cours et la documentation douanière à jour."],
   "chapitres": [
@@ -87,6 +87,18 @@
       {"q": "Un importateur dispose d'un accord préférentiel avec le pays d'origine. Pour bénéficier du droit réduit, il doit :", "options": ["Rien", "Présenter une preuve d'origine préférentielle", "Changer d'Incoterm", "Payer d'avance"], "bonne": 1, "explication": "Il faut respecter les règles d'origine et apporter la preuve (EUR.1, déclaration d'origine)."},
       {"q": "Pour une entreprise assujettie, la TVA payée à l'importation est :", "options": ["Une charge définitive", "Récupérable", "Un droit de douane", "Remboursée par la douane en cash immédiatement"], "bonne": 1, "explication": "Elle est déductible sur la déclaration de TVA, donc exclue du coût de revient."},
       {"q": "Une entreprise veut réduire ses contrôles et être reconnue par des partenaires étrangers. Elle demande :", "options": ["Un EORI", "Le statut OEA", "Un RTC", "Un T1"], "bonne": 1, "explication": "L'OEA donne facilités et reconnaissance, notamment via des accords de reconnaissance mutuelle."}
+    ]},
+    {"titre": "Vrai ou faux justifiés", "questions": [
+      {"q": "Un droit de douane est payé lorsqu'une marchandise circule entre la France et l'Allemagne.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Dans l'union douanière, il n'y a pas de droits de douane entre États membres : les échanges intra-UE sont des introductions ou expéditions, sans dédouanement."},
+      {"q": "La valeur en douane comprend en principe le fret et l'assurance jusqu'au lieu d'entrée dans l'UE.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La valeur en douane est une valeur CIF frontière UE : prix ajusté, plus transport et assurance jusqu'à l'entrée dans l'Union."},
+      {"q": "Les droits de douane dus dans l'UE doivent être ajoutés à la valeur en douane.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Les droits et taxes dus dans l'UE sont exclus de la valeur en douane ; ils entrent en revanche dans la base de TVA à l'importation."},
+      {"q": "Seul le commissionnaire en douane doit posséder un numéro EORI.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Tout opérateur doit disposer d'un numéro EORI pour déclarer en douane, qu'il déclare lui-même ou par l'intermédiaire d'un mandataire."},
+      {"q": "Le renseignement tarifaire contraignant (RTC) engage la douane pendant 3 ans.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le RTC, demandé à la douane pour fixer le classement d'une marchandise, engage l'administration pendant 3 ans."},
+      {"q": "Le code SH à 6 chiffres est propre à chaque État membre de l'Union européenne.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le Système harmonisé est mondial : son code à 6 chiffres est identique dans tous les pays adhérents. La NC (8 chiffres) et le TARIC (10 chiffres) sont propres à l'UE."},
+      {"q": "Une marchandise chinoise expédiée via Singapour, sans y avoir subi de transformation substantielle, a pour origine Singapour.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Singapour n'est que la provenance (lieu d'expédition). L'origine reste la Chine, où la marchandise a été obtenue ou transformée."},
+      {"q": "Avec l'autoliquidation de la TVA à l'importation, l'importateur assujetti n'a pas à décaisser la TVA auprès de la douane.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La TVA est déclarée et déduite sur la CA3 : elle n'est pas payée à la douane, et l'opération est neutre pour la trésorerie."},
+      {"q": "Une exportation hors UE est exonérée de TVA, sous réserve de disposer d'une preuve de sortie.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La livraison à l'exportation est exonérée, mais la preuve de sortie de l'UE est exigée ; l'exportateur conserve son droit à déduction."},
+      {"q": "Le transit T2 concerne les marchandises de l'Union européenne.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Transit T1 : marchandises tierces ; transit T2 : marchandises de l'UE, circulant sous suspension de droits (système NCTS)."}
     ]}
   ],
   "cartes": [
@@ -137,6 +149,12 @@
       "enonce": "**Aluform** (Dunkerque) fabrique des profilés. Elle importe **100 000 €** de matières premières d'Inde (droit **5 %**), les transforme et **réexporte 80 %** de sa production hors UE ; 20 % sont vendus en France.\n\n1. Quel régime lui permet d'éviter les droits sur la part réexportée ?\n2. Calculer les droits évités si les matières correspondantes (80 %) sont réexportées, par rapport à une mise en libre pratique complète.\n3. Quelles conditions pratiques le régime exige-t-il ?\n4. Quel autre statut réduirait ses contrôles ?",
       "attendus": ["Perfectionnement actif", "Calcul des droits évités", "Autorisation, comptabilité matières", "OEA"],
       "corrige": "1. **Perfectionnement actif** : matières importées en suspension de droits, transformées, produits compensateurs réexportés.\n2. Droits évités sur 80 % : 100 000 × 80 % × 5 % = **4 000 €** (droits sur les 20 % restants : 1 000 €, dus à la mise en libre pratique).\n3. Autorisation de la douane, **comptabilité matières**, traçabilité, respect des délais d'apurement.\n4. Le statut **OEA** (OEA-C ou OEA-F) : procédures simplifiées et moins de contrôles."
+    },
+    {
+      "titre": "Exercice chiffré : importation de vélos électriques (Cycle Ouest, Nantes)",
+      "enonce": "La société **Cycle Ouest** (Nantes) importe 500 vélos électriques d'un fabricant chinois, en **FOB Shanghai**. Données :\n\n| Élément | Montant |\n|---|---|\n| Prix FOB Shanghai | 120 000 € |\n| Fret maritime jusqu'au Havre | 6 000 € |\n| Assurance jusqu'au Havre | 1 000 € |\n| Transport Le Havre → Nantes (après l'entrée dans l'UE, facturé à part) | 1 500 € |\n| Commission d'achat versée à l'agent de Cycle Ouest en Chine | 2 000 € |\n| Taux de droit de douane | 6 % |\n| TVA | 20 % |\n\n1. Calculer la **valeur en douane**.\n2. Calculer les **droits de douane**.\n3. Calculer la **base de TVA** et la **TVA à l'importation**.\n4. Quelle somme est payée à la douane sans autoliquidation, puis avec autoliquidation ?\n5. Calculer le **coût de revient** hors TVA du lot.",
+      "attendus": ["Valeur CIF frontière UE, sans le transport après l'entrée dans l'UE", "Commission d'achat exclue de la valeur en douane", "Frais accessoires inclus dans la base de TVA", "Autoliquidation : seuls les droits sont décaissés", "Coût de revient hors TVA récupérable"],
+      "corrige": "1. Valeur en douane = 120 000 + 6 000 + 1 000 = **127 000 €** (le transport Le Havre → Nantes et la commission d'achat sont exclus).\n2. Droits = 127 000 × 6 % = **7 620 €**.\n3. Base TVA = 127 000 + 7 620 + 1 500 = **136 120 €** ; TVA = 136 120 × 20 % = **27 224 €**.\n4. Sans autoliquidation : 7 620 + 27 224 = **34 844 €** payés à la douane (la TVA est ensuite déduite). Avec autoliquidation : **7 620 €** seulement ; la TVA est déclarée et déduite sur la CA3.\n5. Coût de revient = valeur en douane + droits + transport après l'entrée + commission d'achat = 127 000 + 7 620 + 1 500 + 2 000 = **138 120 €** (la TVA étant récupérable, elle est exclue)."
     }
   ]
 }
