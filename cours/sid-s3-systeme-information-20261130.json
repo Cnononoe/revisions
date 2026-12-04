@@ -5,6 +5,7 @@
   "source": "reference",
   "createdAt": "2026-11-30",
   "enrichi": null,
+  "relu": "2026-12-04",
   "resume": "ERP, bases de données, processus, sécurité des données et RGPD dans le système d'information de l'entreprise.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -57,7 +58,7 @@
       {"q": "Quel est le rôle de la CNIL ?", "options": ["Éditer des logiciels", "Contrôler l'application de la protection des données personnelles", "Auditer les comptes", "Fixer les prix du cloud"], "bonne": 1, "explication": "La CNIL est l'autorité française de protection des données."},
       {"q": "Une adresse e-mail professionnelle nominative est :", "options": ["Une donnée personnelle", "Une donnée anonyme", "Une donnée publique non protégée", "Une donnée comptable"], "bonne": 0, "explication": "Elle permet d'identifier une personne physique."},
       {"q": "Le principe de minimisation impose :", "options": ["De conserver toutes les données", "De ne collecter que les données nécessaires", "De supprimer les sauvegardes", "De vendre les données"], "bonne": 1, "explication": "Seules les données adéquates et limitées à la finalité sont collectées."},
-      {"q": "Que fait un PRA ?", "options": ["Prévoit la redémarrage après un sinistre", "Remplace l'ERP", "Calcule les taxes", "Archive les factures"], "bonne": 0, "explication": "Le plan de reprise d'activité redémarre le SI après un incident majeur."},
+      {"q": "Que fait un PRA ?", "options": ["Prévoit le redémarrage du SI après un sinistre", "Remplace l'ERP", "Calcule les taxes", "Archive les factures"], "bonne": 0, "explication": "Le plan de reprise d'activité redémarre le SI après un incident majeur."},
       {"q": "Le mode SaaS correspond à :", "options": ["Un logiciel installé sur site", "Un logiciel accessible par internet sur abonnement", "Un support physique", "Un langage de programmation"], "bonne": 1, "explication": "Software as a Service : accès en ligne, paiement par abonnement."},
       {"q": "Quelle fonction n'appartient PAS au SI ?", "options": ["Collecter", "Stocker", "Fabriquer physiquement le produit", "Diffuser"], "bonne": 2, "explication": "Le SI collecte, stocke, traite et diffuse l'information."}
     ]},
@@ -132,7 +133,7 @@
       "titre": "Cas pratique : RGPD",
       "enonce": "**Maison Rivière SAS**, boutique en ligne (chiffre d'affaires mondial de **12 millions d'euros**), conserve indéfiniment les données de tous ses anciens clients, dont les dates de naissance, alors que ces données ne servent pas à la vente. Le 8 mars 2027, un fichier clients est dérobé suite à un piratage découvert le 9 mars à 9 h. L'entreprise informe la CNIL le 14 mars.\n\n1. Quels principes du RGPD sont méconnus ?\n2. Le délai de notification a-t-il été respecté ?\n3. Calculez le plafond de sanction applicable (4 % ou 20 M€).",
       "attendus": ["Minimisation, durée de conservation limitée", "72 heures dépassées", "4 % de 12 M€ = 480 000 € ; plafond 20 M€", "Droits des personnes, information des clients"],
-      "corrige": "**1.** Le principe de **minimisation** (dates de naissance inutiles) et de **conservation limitée** (conservation indéfinie) sont violés, ainsi que le manque de sécurité (intégrité et confidentialité).\n\n**2.** Non : la CNIL devait être informée dans les **72 heures** suivant la découverte (soit au plus tard le 12 mars à 9 h) ; elle l'a été 5 jours plus tard.\n\n**3.** 4 % × 12 M€ = 480 000 € ; le plafond applicable est le montant le plus élevé : **20 millions d'euros**. En pratique, la sanction est proportionnée à la gravité. L'entreprise doit aussi prévenir les clients si le risque pour eux est élevé."
+      "corrige": "**1.** Le principe de **minimisation** (dates de naissance inutiles) et de **conservation limitée** (conservation indéfinie) sont violés, ainsi que le manque de sécurité (intégrité et confidentialité).\n\n**2.** Non : la CNIL devait être informée dans les **72 heures** suivant la découverte (soit au plus tard le 12 mars à 9 h) ; elle l'a été le 14 mars, soit 5 jours après la découverte (et 2 jours après l'échéance).\n\n**3.** 4 % × 12 M€ = 480 000 € ; le plafond applicable est le montant le plus élevé : **20 millions d'euros**. En pratique, la sanction est proportionnée à la gravité. L'entreprise doit aussi prévenir les clients si le risque pour eux est élevé."
     }
   ]
 }
