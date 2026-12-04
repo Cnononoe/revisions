@@ -533,5 +533,10 @@
   "date": "2026-12-04",
   "action": "relu",
   "detail": "Croissance et fluctuations économiques (eco-s3) : 1 correction, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "relu",
+  "detail": "L'impôt sur les sociétés (fisca-s3) : 4 corrections, 3 points à vérifier"
  }
 ]
