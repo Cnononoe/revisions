@@ -553,5 +553,20 @@
   "date": "2026-12-04",
   "action": "relu",
   "detail": "Les politiques économiques (eco-s3) : 1 correction (multiplicateur avec importations), 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "nouveau cours",
+  "detail": "Chapitre 1 · Imposition des bénéfices (fisca-s3) : 7 chapitres, 30 questions"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "nouveau cours",
+  "detail": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement (fisca-s3) : 7 chapitres, 30 questions"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "remplace",
+  "detail": "L'impôt sur les sociétés → Chapitre 2 · L'impôt sur les sociétés : calcul et paiement"
  }
 ]

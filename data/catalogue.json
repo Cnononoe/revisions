@@ -152,14 +152,6 @@
   "date": "2026-11-30"
  },
  {
-  "id": "fisca-s3-impot-societes-20261130",
-  "matiere": "fisca-s3",
-  "titre": "L'impôt sur les sociétés",
-  "resume": "Résultat fiscal, réintégrations et déductions extra-comptables, taux normal et réduit, déficits, acomptes, solde et liquidation de l'IS.",
-  "source": "reference",
-  "date": "2026-11-30"
- },
- {
   "id": "sid-s3-tableur-avance-20261130",
   "matiere": "sid-s3",
   "titre": "Le tableur avancé pour la gestion",
@@ -469,5 +461,21 @@
   "resume": "Contribution économique territoriale (CFE et CVAE), taxes assises sur les salaires, et régimes d'imposition des entreprises individuelles (micro, réel simplifié, réel normal).",
   "source": "reference",
   "date": "2026-12-01"
+ },
+ {
+  "id": "fisca-s3-imposition-benefices-20261204",
+  "matiere": "fisca-s3",
+  "titre": "Chapitre 1 · Imposition des bénéfices",
+  "resume": "Régime fiscal selon la forme juridique (IR ou IS), résultat fiscal ≠ résultat comptable, corrections extra-comptables, 8 cas de figures et calcul de l'IS et du résultat net comptable (SA FARBIA, BIATEL).",
+  "source": "fusion",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "fisca-s3-is-calcul-paiement-20261204",
+  "matiere": "fisca-s3",
+  "titre": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement",
+  "resume": "Taux normal de 25 % et taux réduit PME de 15 %, conditions de la PME fiscale, contribution sociale de 3,3 %, résultat net comptable et corrigés CASSIS, MYRTILLE, ORIS, APLIO.",
+  "source": "fusion",
+  "date": "2026-12-04"
  }
 ]

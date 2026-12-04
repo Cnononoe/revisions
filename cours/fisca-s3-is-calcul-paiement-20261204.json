@@ -1,0 +1,151 @@
+{
+  "id": "fisca-s3-is-calcul-paiement-20261204",
+  "matiere": "fisca-s3",
+  "titre": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement",
+  "source": "fusion",
+  "createdAt": "2026-12-04",
+  "enrichi": null,
+  "resume": "Sociétés soumises à l'IS, taux normal de 25 % et taux réduit PME de 15 % jusqu'à 42 500 €, conditions de la PME fiscale, contribution sociale de 3,3 %, résultat net comptable et corrigés CASSIS, MYRTILLE, ORIS, APLIO.",
+  "divergences": [
+    "[Ajout référence] Conditions de la PME fiscale (CGI art. 219, I-b) : la prof demande un schéma sans le donner dans le cours. Rappel du programme : CA HT < 10 M€, capital entièrement libéré, détenu à 75 % au moins par des personnes physiques (ou par une société elle-même remplissant ces conditions).",
+    "[Ajout référence] Seuil de chiffre d'affaires de la contribution sociale (7,63 M€) : la prof ne cite que le seuil de 763 000 € d'IS brut.",
+    "[Ajout référence] Calcul du taux réduit au-delà de 42 500 € : tranche à 15 % puis 25 % sur le reste, détaillé pas à pas (le cours le demande sous forme de schéma).",
+    "[Différence] Le cours parle d'exercices « 2022 » et donne la date de mise à jour de nov. 2024 : les règles de taux sont celles du cours de la prof ; en cas de loi de finances ultérieure, se fier à l'énoncé.",
+    "[À vérifier] Les corrigés des applications (CASSIS, MYRTILLE, ORIS, APLIO) ont été calculés par l'agent à partir des énoncés : les tableaux du cours étaient vides. Compare avec la correction faite en classe."
+  ],
+  "chapitres": [
+    {
+      "titre": "1. Les sociétés soumises à l'IS",
+      "contenu": "L'étude de l'impôt sur les sociétés concerne l'**IS** à proprement parler et la **contribution sociale sur les bénéfices**.\n\n### Qui est soumis à l'IS ?\n- les **SA** et les **SAS** ;\n- les **SARL** (hors SARL de famille) et les **EURL à associé personne morale** ;\n- les **EURL à associé personne physique**, les **EIRL** et les **SNC**, **si elles ont opté pour l'IS**.\n\n### Objectifs du chapitre\n- distinguer les **PME** des non PME ;\n- calculer l'IS dans les PME et les non PME ;\n- calculer la **contribution sociale** sur les bénéfices.\n\n### Rappel du chapitre 1\n- **RF** = RC avant IS + réintégrations − déductions − déficits antérieurs ;\n- **IS** = RF × taux ;\n- **RNC** = RC avant IS − IS − contribution sociale."
+    },
+    {
+      "titre": "2. Les différents taux d'IS",
+      "contenu": "### Taux de droit commun : 25 %\nLe **taux normal** était de **50 %** jusqu'en 1985. Il a été progressivement diminué jusqu'à **33 1/3 %** en 1993. Une nouvelle diminution est engagée pour passer de 33 1/3 % à **25 %** entre **2017 et 2022**.\n\nPour les exercices **ouverts à compter du 01/01/2022**, le taux normal d'IS est de **25 %**.\n\n### Taux réduit PME : 15 %\nLes **PME** (au sens du droit fiscal français, **CGI art. 219, I-b**) bénéficient d'un **taux réduit de 15 %** sur la part de résultat fiscal **inférieure ou égale à 42 500 €**.\n\n### Conditions pour être une PME fiscale (schéma demandé en application)\nPour bénéficier du taux réduit, la société doit remplir **toutes** ces conditions :\n1. **chiffre d'affaires HT inférieur à 10 M€** (le nombre de salariés ne compte pas) ;\n2. **capital entièrement libéré** ;\n3. capital **détenu à 75 % au moins**, de manière continue, par des **personnes physiques** (ou par une société elle-même détenue à 75 % par des personnes physiques et remplissant ces conditions).\n\n```\nPME fiscale ?  CA HT < 10 M€  ET  capital libéré  ET  ≥ 75 % détenu par des personnes physiques\n   OUI → 15 % jusqu'à 42 500 €, puis 25 %\n   NON → 25 % sur tout le résultat fiscal\n```"
+    },
+    {
+      "titre": "3. Calcul de l'IS",
+      "contenu": "### Cas général (société qui n'est pas une PME)\n**IS = résultat fiscal × 25 %**\n\n### Société PME au sens fiscal\n| Tranche du résultat fiscal | Taux | IS |\n|---|---|---|\n| Jusqu'à 42 500 € | 15 % | 6 375 € maximum (42 500 × 15 %) |\n| Au-delà de 42 500 € | 25 % | (RF − 42 500) × 25 % |\n\n- Si **RF ≤ 42 500 €** : IS = RF × 15 %.\n- Si **RF > 42 500 €** : IS = 6 375 + (RF − 42 500) × 25 %.\n\n### Exemple\nPME avec RF = 100 000 € : IS = 6 375 + 57 500 × 25 % = 6 375 + 14 375 = **20 750 €**.\n\n### Méthode complète (cas général)\n1. Résultat comptable avant IS.\n2. Corrections extra-comptables (réintégrations +, déductions −, déficits antérieurs −) = **résultat fiscal**.\n3. IS au bon taux (PME ou non PME).\n4. Contribution sociale éventuelle.\n5. **RNC** = RC avant IS − IS − contribution."
+    },
+    {
+      "titre": "4. La contribution sociale sur les bénéfices et le résultat net comptable",
+      "contenu": "### Contribution sociale sur les bénéfices\nLes sociétés **non PME** sont redevables d'une contribution sociale sur les bénéfices égale à **3,3 % de l'IS brut excédant 763 000 €**. Les PME n'y sont pas soumises.\n\n**Exemple : société BIDULE (non PME)**\n| | Hyp 1 | Hyp 2 |\n|---|---|---|\n| RF 2022 | 4 000 000 € | 2 650 000 € |\n| IS brut 2022 | 1 000 000 € | 662 500 € |\n| Contribution 3,3 % | (1 000 000 − 763 000) × 3,3 % = **7 821 €** | **Pas de contribution** (IS < 763 000 €) |\n\n> Le seuil de 763 000 € d'IS correspond à un résultat fiscal de 3 052 000 € au taux de 25 % (763 000 ÷ 25 %).\n\n### Résultat net comptable\n**RNC = résultat comptable avant IS − IS − contribution 3,3 %**\n\nL'IS et la contribution sont comptabilisés en charges : on part donc du **résultat comptable avant IS** (et non du résultat fiscal)."
+    },
+    {
+      "titre": "5. Corrigé CASSIS (2 hypothèses)",
+      "contenu": "**Énoncé** : résultat comptable avant IS 92 000 € ; rémunération non déductible 7 000 € ; amende de stationnement non déductible 3 000 € ; reprise de provision non imposable 44 000 €.\n\n| Justification | Calcul du RF | IS et contribution |\n|---|---|---|\n| Résultat comptable avant IS | 92 000 | |\n| Rémunération non déductible : charge comptabilisée non déductible (cas 2), **réintégration** | + 7 000 | |\n| Amende : charge comptabilisée non déductible (cas 2), **réintégration** | + 3 000 | |\n| Reprise de provision non imposable : produit comptabilisé non imposable (cas 6), **déduction** | − 44 000 | |\n| **Résultat fiscal** | **58 000** | |\n\n### Hyp 1 : CASSIS n'est pas une PME\n- IS = 58 000 × 25 % = **14 500 €**.\n- Contribution sociale : IS brut 14 500 € < 763 000 € → **0**.\n- **RNC** = 92 000 − 14 500 = **77 500 €**.\n\n### Hyp 2 : CASSIS est une PME\n- IS = 42 500 × 15 % + (58 000 − 42 500) × 25 % = 6 375 + 3 875 = **10 250 €**.\n- Pas de contribution (PME).\n- **RNC** = 92 000 − 10 250 = **81 750 €**.\n\nÉcart entre les deux hypothèses : 14 500 − 10 250 = 4 250 € = 42 500 × (25 % − 15 %)."
+    },
+    {
+      "titre": "6. Corrigés MYRTILLE et ORIS",
+      "contenu": "### MYRTILLE (PME)\n**Énoncé** : RC avant IS 40 000 € ; total charges comptabilisées non déductibles 90 000 €.\n\n| Justification | Montant |\n|---|---|\n| Résultat comptable avant IS | 40 000 |\n| Charges comptabilisées non déductibles : cas 2, **réintégration** | + 90 000 |\n| **Résultat fiscal** | **130 000** |\n\n- IS PME = 6 375 + (130 000 − 42 500) × 25 % = 6 375 + 21 875 = **28 250 €**.\n- Contribution : aucune (PME).\n- **RNC** = 40 000 − 28 250 = **11 750 €**.\n\n### ORIS\n**Énoncé** : CA HT 800 000 €, capital détenu à 80 % par des personnes physiques ; RC avant IS − 60 000 € ; charges comptabilisées non déductibles 110 000 € ; produits comptabilisés non imposables 11 000 €.\n\n**Est-ce une PME ?** CA 800 000 € < 10 M€ et capital détenu à 80 % (≥ 75 %) par des personnes physiques → **oui** (capital supposé entièrement libéré).\n\n| Justification | Montant |\n|---|---|\n| Résultat comptable avant IS (perte) | − 60 000 |\n| Charges non déductibles : **réintégration** | + 110 000 |\n| Produits non imposables : **déduction** | − 11 000 |\n| **Résultat fiscal** (bénéfice) | **39 000** |\n\n- IS = 39 000 × 15 % = **5 850 €** (RF ≤ 42 500 €).\n- **RNC** = − 60 000 − 5 850 = **− 65 850 €**.\n\n> Une société peut être en **perte comptable** et pourtant payer de l'IS, car son résultat **fiscal** est positif."
+    },
+    {
+      "titre": "7. Corrigé APLIO",
+      "contenu": "**Énoncé** : SA de 300 salariés, capital détenu en totalité par des personnes physiques. Exercice 2022 : CA HT comptabilisé 130 000 000 € ; autres produits comptabilisés 20 000 000 € dont 30 000 € non imposables ; charges comptabilisées 149 600 000 € dont 50 000 € non déductibles.\n\n### 1. PME ou non ?\n- Le **nombre de salariés ne compte pas** pour la PME fiscale.\n- CA HT = 130 M€ ≥ 10 M€ → **APLIO n'est pas une PME fiscale**, même si son capital est détenu à 100 % par des personnes physiques → taux normal de 25 %.\n\n### 2. Résultat comptable avant IS\nProduits = 130 000 000 + 20 000 000 = 150 000 000 € ; charges = 149 600 000 €.\nRC avant IS = 150 000 000 − 149 600 000 = **400 000 €**.\n\n### 3. Résultat fiscal\n| Justification | Montant |\n|---|---|\n| RC avant IS | 400 000 |\n| Charges non déductibles : **réintégration** | + 50 000 |\n| Produits non imposables : **déduction** | − 30 000 |\n| **Résultat fiscal** | **420 000** |\n\n### 4. IS et contribution\n- IS = 420 000 × 25 % = **105 000 €**.\n- Contribution sociale : IS brut 105 000 € < 763 000 € → **0**.\n\n### 5. Résultat net comptable\n**RNC** = 400 000 − 105 000 = **295 000 €**."
+    }
+  ],
+  "fiche": [
+    {"titre": "Méthode pour l'éval", "couleur": "k", "points": ["**1.** PME fiscale ? (CA < 10 M€, 75 %, libéré)", "**2.** RC avant IS → RF", "**3.** IS : **25 %** ou **15 % / 25 %**", "**4.** Contribution **3,3 %** si non PME", "**5.** RNC = RC − IS − contribution"]},
+    {"titre": "Sociétés à l'IS", "couleur": "b", "points": ["**SA** et **SAS**", "**SARL** (hors famille), EURL à associé personne morale", "EURL (associé PP), EIRL, SNC : **si option IS**"]},
+    {"titre": "Taux de l'IS", "couleur": "r", "points": ["Taux normal **25 %**", "Exercices ouverts dès le **01/01/2022**", "Avant : 50 % → 33 1/3 % (1993)", "PME : **15 %** jusqu'à **42 500 €**"]},
+    {"titre": "PME fiscale (CGI 219 I-b)", "couleur": "g", "points": ["CA HT **< 10 M€**", "Capital **entièrement libéré**", "Détenu **≥ 75 %** par des personnes physiques", "Salariés : **sans effet**"]},
+    {"titre": "IS d'une PME", "couleur": "o", "points": ["RF ≤ 42 500 : RF × **15 %**", "RF > 42 500 : **6 375** + 25 % du surplus", "Ex. RF 100 000 : **20 750 €**"]},
+    {"titre": "IS d'une non PME", "couleur": "v", "points": ["IS = RF × **25 %**", "Sur tout le résultat fiscal", "Pas de tranche à 15 %"]},
+    {"titre": "Contribution sociale", "couleur": "r", "points": ["Non PME seulement", "**3,3 %** de l'IS brut **> 763 000 €**", "Seuil ≈ RF de **3 052 000 €**", "BIDULE : **7 821 €**"]},
+    {"titre": "Résultat net comptable", "couleur": "b", "points": ["**RNC = RC avant IS − IS − contribution**", "Partir du RC, **pas du RF**", "Peut être négatif avec un RF positif"]},
+    {"titre": "CASSIS", "couleur": "t", "points": ["RF = 92 000 + 7 000 + 3 000 − 44 000 = **58 000**", "Non PME : IS **14 500** ; RNC **77 500**", "PME : IS **10 250** ; RNC **81 750**"]},
+    {"titre": "MYRTILLE", "couleur": "p", "points": ["RF = 40 000 + 90 000 = **130 000**", "IS PME = 6 375 + 21 875 = **28 250**", "RNC = **11 750 €**"]},
+    {"titre": "ORIS", "couleur": "g", "points": ["PME (CA **800 000**, **80 %**)", "RF = −60 000 + 110 000 − 11 000 = **39 000**", "IS **5 850** ; RNC **−65 850**"]},
+    {"titre": "APLIO", "couleur": "o", "points": ["CA **130 M€** → **non PME**", "RC **400 000** ; RF **420 000**", "IS **105 000** ; contribution **0**", "RNC **295 000 €**"]}
+  ],
+  "quiz": [
+    {"titre": "Les essentiels", "questions": [
+      {"q": "Quel est le taux normal de l'IS pour les exercices ouverts à compter du 01/01/2022 ?", "options": ["25 %", "33 1/3 %", "15 %", "28 %"], "bonne": 0, "explication": "Le taux normal a été ramené de 33 1/3 % à 25 % entre 2017 et 2022 ; il est de 25 % pour les exercices ouverts à compter du 01/01/2022."},
+      {"q": "Quel est le taux réduit des PME et sur quelle part du résultat fiscal s'applique-t-il ?", "options": ["15 % jusqu'à 42 500 €", "15 % sur tout le résultat", "25 % jusqu'à 42 500 €", "10 % jusqu'à 38 120 €"], "bonne": 0, "explication": "Les PME au sens fiscal (CGI art. 219, I-b) bénéficient de 15 % sur la part du résultat fiscal inférieure ou égale à 42 500 €."},
+      {"q": "Laquelle de ces sociétés est soumise de plein droit à l'IS ?", "options": ["Une SAS", "Une SNC sans option", "Une SARL de famille sans option", "Une EIRL sans option"], "bonne": 0, "explication": "Les SA et SAS sont soumises à l'IS. SNC, EIRL, EURL à associé personne physique ne le sont que si elles ont opté."},
+      {"q": "Une EURL dont l'associé unique est une personne morale est…", "options": ["soumise à l'IS", "soumise à l'IR de l'associé", "exonérée", "soumise à la TVA seulement"], "bonne": 0, "explication": "Les EURL à associé personne morale relèvent de l'IS ; celles à associé personne physique seulement si elles ont opté."},
+      {"q": "Quelle est la formule du résultat net comptable ?", "options": ["RC avant IS − IS − contribution sociale", "RF − IS − contribution", "RC avant IS + IS", "RF × 25 %"], "bonne": 0, "explication": "RNC = résultat comptable avant IS − IS − contribution 3,3 %. On part du résultat comptable, pas du résultat fiscal."},
+      {"q": "Qui est redevable de la contribution sociale sur les bénéfices ?", "options": ["Les sociétés non PME", "Toutes les PME", "Les entreprises individuelles", "Uniquement les SARL"], "bonne": 0, "explication": "Les sociétés non PME sont redevables d'une contribution de 3,3 % de l'IS brut excédant 763 000 €."},
+      {"q": "Quel est le taux de la contribution sociale sur les bénéfices ?", "options": ["3,3 % de l'IS brut au-delà de 763 000 €", "3,3 % du résultat fiscal", "15 % de l'IS", "25 % au-delà de 763 000 €"], "bonne": 0, "explication": "Elle est égale à 3,3 % de l'IS brut excédant 763 000 €."},
+      {"q": "Quelle est une condition de la PME fiscale (CGI 219, I-b) ?", "options": ["Capital détenu à 75 % au moins par des personnes physiques", "Moins de 250 salariés", "Capital détenu à 100 % par une société", "Chiffre d'affaires supérieur à 10 M€"], "bonne": 0, "explication": "Il faut un CA HT inférieur à 10 M€, un capital entièrement libéré et détenu à 75 % au moins par des personnes physiques. Le nombre de salariés ne compte pas."},
+      {"q": "À partir de quel exercice le taux normal de 25 % s'applique-t-il à toutes les sociétés ?", "options": ["Exercices ouverts à compter du 01/01/2022", "Exercices clos en 2017", "Exercices ouverts en 1993", "Exercices ouverts à compter de 1985"], "bonne": 0, "explication": "La baisse de 33 1/3 % vers 25 % s'est étalée de 2017 à 2022 ; le taux est de 25 % pour les exercices ouverts à compter du 01/01/2022."},
+      {"q": "Quel taux normal d'IS était applicable jusqu'en 1985 ?", "options": ["50 %", "33 1/3 %", "25 %", "15 %"], "bonne": 0, "explication": "Le taux normal était de 50 % jusqu'en 1985, puis a été réduit progressivement à 33 1/3 % en 1993."}
+    ]},
+    {"titre": "Chiffres, délais et pièges", "questions": [
+      {"q": "PME avec un résultat fiscal de 100 000 €. Quel est l'IS ?", "options": ["20 750 €", "25 000 €", "15 000 €", "14 375 €"], "bonne": 0, "explication": "IS = 42 500 × 15 % + 57 500 × 25 % = 6 375 + 14 375 = 20 750 €. 25 000 € ignore le taux réduit ; 15 000 € l'applique à tout."},
+      {"q": "PME avec un résultat fiscal de 42 500 €. Quel est l'IS ?", "options": ["6 375 €", "10 625 €", "4 250 €", "0 €"], "bonne": 0, "explication": "42 500 × 15 % = 6 375 € (10 625 € serait 42 500 × 25 %)."},
+      {"q": "PME avec un résultat fiscal de 30 000 €. Quel est l'IS ?", "options": ["4 500 €", "7 500 €", "6 375 €", "3 000 €"], "bonne": 0, "explication": "RF ≤ 42 500 € : IS = 30 000 × 15 % = 4 500 €."},
+      {"q": "Société non PME, IS brut de 1 000 000 €. Quelle est la contribution sociale ?", "options": ["7 821 €", "33 000 €", "8 700 €", "0 €"], "bonne": 0, "explication": "(1 000 000 − 763 000) × 3,3 % = 237 000 × 3,3 % = 7 821 €. 33 000 € serait 3,3 % de tout l'IS (erreur : on oublie la franchise)."},
+      {"q": "Société non PME, résultat fiscal de 2 650 000 €. Quelle est la contribution sociale ?", "options": ["0 € (IS brut 662 500 € < 763 000 €)", "7 821 €", "21 862 €", "87 450 €"], "bonne": 0, "explication": "IS brut = 2 650 000 × 25 % = 662 500 € < 763 000 € : pas de contribution sociale."},
+      {"q": "À partir de quel résultat fiscal (taux 25 %) une société non PME paie-t-elle la contribution sociale ?", "options": ["Au-delà de 3 052 000 €", "Au-delà de 763 000 €", "Au-delà de 190 750 €", "Dès le premier euro"], "bonne": 0, "explication": "Il faut un IS brut > 763 000 €, soit RF > 763 000 ÷ 25 % = 3 052 000 €."},
+      {"q": "Piège : une société de 300 salariés, capital détenu à 100 % par des personnes physiques, CA HT de 130 M€. Est-elle PME fiscale ?", "options": ["Non, son CA dépasse 10 M€", "Oui, capital détenu par des personnes physiques", "Oui, car moins de 500 salariés", "Oui, car c'est une SA"], "bonne": 0, "explication": "La condition de chiffre d'affaires (< 10 M€) n'est pas remplie ; l'effectif ne compte pas."},
+      {"q": "CASSIS : RC avant IS 92 000 €, réintégrations 7 000 € et 3 000 €, déduction 44 000 €. Quel est le résultat fiscal ?", "options": ["58 000 €", "102 000 €", "146 000 €", "36 000 €"], "bonne": 0, "explication": "92 000 + 7 000 + 3 000 − 44 000 = 58 000 €."},
+      {"q": "Piège : le résultat net comptable d'une société en perte comptable peut-il être inférieur à la perte ?", "options": ["Oui, si le résultat fiscal est positif et qu'elle paie de l'IS", "Non, jamais", "Oui, mais seulement si elle est une PME", "Non, car l'IS est remboursé"], "bonne": 0, "explication": "Ex. ORIS : perte de 60 000 €, résultat fiscal de 39 000 €, IS de 5 850 € → RNC de − 65 850 €."},
+      {"q": "Une PME paie 15 % jusqu'à 42 500 €. Quelle économie d'IS réalise-t-elle par rapport à un taux de 25 % sur cette tranche ?", "options": ["4 250 €", "6 375 €", "10 625 €", "42 500 €"], "bonne": 0, "explication": "42 500 × (25 % − 15 %) = 4 250 € (10 625 − 6 375)."}
+    ]},
+    {"titre": "Mises en situation", "questions": [
+      {"q": "CASSIS n'est pas une PME (RF 58 000 €, RC avant IS 92 000 €). Quel est le RNC ?", "options": ["77 500 €", "81 750 €", "43 500 €", "92 000 €"], "bonne": 0, "explication": "IS = 58 000 × 25 % = 14 500 € ; contribution nulle ; RNC = 92 000 − 14 500 = 77 500 €. 43 500 € = RF − IS (piège)."},
+      {"q": "CASSIS est une PME. Quel est le RNC ?", "options": ["81 750 €", "77 500 €", "47 750 €", "83 300 €"], "bonne": 0, "explication": "IS = 6 375 + 15 500 × 25 % = 10 250 € ; RNC = 92 000 − 10 250 = 81 750 €. 83 300 € appliquerait 15 % à tout le RF."},
+      {"q": "MYRTILLE (PME) : RC avant IS 40 000 € et 90 000 € de charges non déductibles. Quel est le RF ?", "options": ["130 000 €", "40 000 €", "−50 000 €", "90 000 €"], "bonne": 0, "explication": "Charges comptabilisées non déductibles : réintégration. RF = 40 000 + 90 000 = 130 000 €."},
+      {"q": "MYRTILLE : quel est le RNC ?", "options": ["11 750 €", "7 500 €", "101 750 €", "33 625 €"], "bonne": 0, "explication": "IS = 6 375 + 87 500 × 25 % = 28 250 € ; RNC = 40 000 − 28 250 = 11 750 €. 101 750 € = RF − IS (piège)."},
+      {"q": "ORIS : CA HT 800 000 €, capital à 80 % détenu par des personnes physiques. Est-elle une PME fiscale ?", "options": ["Oui (CA < 10 M€ et ≥ 75 % de personnes physiques)", "Non, car sa perte comptable l'exclut", "Non, car 80 % ≠ 100 %", "Oui, mais seulement si elle a des salariés"], "bonne": 0, "explication": "Les conditions de CA, de détention (≥ 75 %) et de libération du capital (supposée) sont remplies."},
+      {"q": "ORIS : RC avant IS −60 000 €, charges non déductibles 110 000 €, produits non imposables 11 000 €. Quel est le RNC ?", "options": ["−65 850 €", "−60 000 €", "−54 150 €", "−69 750 €"], "bonne": 0, "explication": "RF = −60 000 + 110 000 − 11 000 = 39 000 € ; IS = 39 000 × 15 % = 5 850 € ; RNC = −60 000 − 5 850 = −65 850 €. −69 750 € appliquerait 25 %."},
+      {"q": "APLIO : produits 150 000 000 €, charges 149 600 000 €. Quel est le RC avant IS ?", "options": ["400 000 €", "130 400 000 €", "20 400 000 €", "420 000 €"], "bonne": 0, "explication": "Produits = 130 000 000 + 20 000 000 = 150 000 000 € ; RC = 150 000 000 − 149 600 000 = 400 000 €."},
+      {"q": "APLIO : RF 420 000 €. Quel est le RNC (non PME) ?", "options": ["295 000 €", "315 000 €", "300 000 €", "400 000 €"], "bonne": 0, "explication": "IS = 420 000 × 25 % = 105 000 € ; contribution nulle (105 000 < 763 000) ; RNC = 400 000 − 105 000 = 295 000 €."},
+      {"q": "Société DELTA (SAS non PME) : RC avant IS 4 200 000 €, RF 4 000 000 €. Quel est le RNC ?", "options": ["3 192 179 €", "3 200 000 €", "3 000 000 €", "4 192 179 €"], "bonne": 0, "explication": "IS = 1 000 000 € ; contribution = (1 000 000 − 763 000) × 3,3 % = 7 821 € ; RNC = 4 200 000 − 1 000 000 − 7 821 = 3 192 179 €."},
+      {"q": "Une PME est-elle redevable de la contribution sociale de 3,3 % ?", "options": ["Non, elle ne concerne que les sociétés non PME", "Oui, dès 42 500 € de RF", "Oui, si l'IS dépasse 763 000 €", "Oui, si elle a plus de 10 salariés"], "bonne": 0, "explication": "Seules les sociétés non PME sont redevables de la contribution sociale sur les bénéfices."}
+    ]}
+  ],
+  "cartes": [
+    {"q": "Taux normal de l'IS (exercices ouverts dès 2022) ?", "r": "25 %."},
+    {"q": "Taux réduit PME et plafond ?", "r": "15 % sur la part du RF ≤ 42 500 €."},
+    {"q": "IS maximum au taux réduit ?", "r": "42 500 × 15 % = 6 375 €."},
+    {"q": "IS d'une PME si RF > 42 500 € ?", "r": "6 375 + (RF − 42 500) × 25 %."},
+    {"q": "Taux normal jusqu'en 1985 ?", "r": "50 %."},
+    {"q": "Taux normal en 1993 ?", "r": "33 1/3 %."},
+    {"q": "Article du CGI sur la PME fiscale ?", "r": "Art. 219, I-b."},
+    {"q": "Condition de CA d'une PME fiscale ?", "r": "CA HT inférieur à 10 M€."},
+    {"q": "Condition de détention d'une PME fiscale ?", "r": "Capital détenu à 75 % au moins par des personnes physiques."},
+    {"q": "Le nombre de salariés compte-t-il pour la PME fiscale ?", "r": "Non."},
+    {"q": "Contribution sociale sur les bénéfices : formule ?", "r": "3,3 % × (IS brut − 763 000 €)."},
+    {"q": "Qui paie la contribution sociale ?", "r": "Les sociétés non PME."},
+    {"q": "Quel RF déclenche la contribution (taux 25 %) ?", "r": "Plus de 3 052 000 €."},
+    {"q": "Contribution de BIDULE (IS brut 1 000 000 €) ?", "r": "7 821 €."},
+    {"q": "Formule du RNC ?", "r": "RC avant IS − IS − contribution 3,3 %."},
+    {"q": "Sociétés soumises à l'IS de plein droit ?", "r": "SA, SAS, SARL (hors famille), EURL à associé personne morale."},
+    {"q": "Sociétés soumises à l'IS sur option ?", "r": "EURL (associé PP), EIRL, SNC."},
+    {"q": "CASSIS : RF et IS (non PME) ?", "r": "RF 58 000 € ; IS 14 500 €."},
+    {"q": "MYRTILLE : IS et RNC (PME) ?", "r": "IS 28 250 € ; RNC 11 750 €."},
+    {"q": "APLIO est-elle une PME ? RNC ?", "r": "Non (CA 130 M€) ; RNC 295 000 €."}
+  ],
+  "carteMentale": {
+    "centre": "IS : calcul et paiement",
+    "branches": [
+      {"titre": "Sociétés à l'IS", "items": [{"t": "De plein droit", "sous": ["SA, SAS", "SARL hors famille", "EURL associé PM"]}, {"t": "Sur option", "sous": ["EURL associé PP", "EIRL", "SNC"]}]},
+      {"titre": "Taux", "items": [{"t": "Taux normal 25 %", "sous": ["Exercices dès 2022"]}, {"t": "Taux réduit 15 %", "sous": ["PME", "RF ≤ 42 500 €"]}, "Historique 50 % → 33 1/3 % → 25 %"]},
+      {"titre": "PME fiscale", "items": ["CGI art. 219 I-b", "CA HT < 10 M€", "Capital libéré", "75 % personnes physiques"]},
+      {"titre": "Calcul de l'IS", "items": [{"t": "Non PME", "sous": ["RF × 25 %"]}, {"t": "PME", "sous": ["6 375 € max à 15 %", "25 % au-delà"]}]},
+      {"titre": "Contribution sociale", "items": ["Non PME seulement", "3,3 % de l'IS brut", "Au-delà de 763 000 €", "BIDULE : 7 821 €"]},
+      {"titre": "Applications", "items": [{"t": "CASSIS", "sous": ["RF 58 000", "RNC 77 500 / 81 750"]}, {"t": "MYRTILLE", "sous": ["RF 130 000", "RNC 11 750"]}, {"t": "ORIS", "sous": ["RF 39 000", "RNC −65 850"]}, {"t": "APLIO", "sous": ["Non PME", "RNC 295 000"]}]}
+    ]
+  },
+  "redaction": [
+    {
+      "titre": "Exercice chiffré : SA PRUNE (non PME, contribution sociale)",
+      "enonce": "La SA PRUNE réalise un chiffre d'affaires de 25 000 000 € HT. Son capital est détenu à 100 % par une société holding. Pour l'exercice N (ouvert après le 01/01/2022), on vous donne :\n\n| Élément | Montant |\n|---|---|\n| Résultat comptable avant IS | 3 800 000 € |\n| Charges comptabilisées non déductibles | 400 000 € |\n| Produits comptabilisés non imposables | 100 000 € |\n\n**Travail à faire**\n1. La SA PRUNE est-elle une PME au sens fiscal ? Justifier.\n2. Calculer le résultat fiscal.\n3. Calculer l'IS.\n4. Calculer la contribution sociale sur les bénéfices.\n5. Calculer le résultat net comptable.",
+      "attendus": ["Non PME : CA 25 M€ > 10 M€ et capital non détenu par des personnes physiques", "RF = 4 100 000 €", "IS = 1 025 000 €", "Contribution = 8 646 €", "RNC = 2 766 354 €"],
+      "corrige": "**1.** CA HT = 25 M€ ≥ 10 M€ et capital détenu par une société : **non PME** → taux normal de 25 %, contribution sociale possible.\n\n**2. RF** = 3 800 000 + 400 000 − 100 000 = **4 100 000 €**.\n\n**3. IS** = 4 100 000 × 25 % = **1 025 000 €**.\n\n**4. Contribution** = (1 025 000 − 763 000) × 3,3 % = 262 000 × 3,3 % = **8 646 €**.\n\n**5. RNC** = 3 800 000 − 1 025 000 − 8 646 = **2 766 354 €**.\n\n*Contrôle* : IS brut 1 025 000 € > 763 000 € donc contribution due."
+    },
+    {
+      "titre": "Exercice chiffré : SAS FRAMBOISE (PME)",
+      "enonce": "La SAS FRAMBOISE a un CA HT de 4 500 000 €. Son capital, entièrement libéré, est détenu à 100 % par deux personnes physiques. Résultat comptable avant IS : **150 000 €**. Charges comptabilisées non déductibles (amende, TVS) : **20 000 €**. Produits comptabilisés non imposables : **5 000 €**.\n\n**Travail à faire**\n1. Justifier que la société est une PME fiscale.\n2. Calculer le résultat fiscal.\n3. Calculer l'IS en détaillant les tranches.\n4. Y a-t-il une contribution sociale ?\n5. Calculer le résultat net comptable.",
+      "attendus": ["PME : CA < 10 M€, capital libéré, ≥ 75 % personnes physiques", "RF = 165 000 €", "IS = 6 375 + 30 625 = 37 000 €", "Pas de contribution", "RNC = 113 000 €"],
+      "corrige": "**1.** CA 4,5 M€ < 10 M€ ; capital libéré ; détenu à 100 % par des personnes physiques (≥ 75 %) → **PME**.\n\n**2. RF** = 150 000 + 20 000 − 5 000 = **165 000 €**.\n\n**3. IS** : tranche à 15 % : 42 500 × 15 % = 6 375 € ; tranche à 25 % : (165 000 − 42 500) × 25 % = 122 500 × 25 % = 30 625 € ; **IS = 37 000 €**.\n\n**4.** Aucune contribution sociale : réservée aux sociétés non PME.\n\n**5. RNC** = 150 000 − 37 000 = **113 000 €**."
+    },
+    {
+      "titre": "Exercice chiffré : SARL JASMIN (effet de la détention du capital)",
+      "enonce": "La SARL JASMIN (soumise à l'IS) a un CA HT de 8 000 000 €, un capital entièrement libéré. Résultat comptable avant IS : **60 000 €**, sans correction extra-comptable. Deux hypothèses :\n- **Hyp 1** : le capital est détenu à 70 % par des personnes physiques et à 30 % par une société.\n- **Hyp 2** : le capital est détenu à 100 % par des personnes physiques.\n\n**Travail à faire**\n1. Dans chaque hypothèse, la société est-elle une PME fiscale ?\n2. Calculer l'IS et le RNC dans chaque hypothèse.\n3. Calculer l'écart d'IS et l'expliquer.",
+      "attendus": ["Hyp 1 : non PME (70 % < 75 %)", "Hyp 2 : PME", "IS Hyp 1 = 15 000 € ; RNC = 45 000 €", "IS Hyp 2 = 10 750 € ; RNC = 49 250 €", "Écart 4 250 €"],
+      "corrige": "**1.** CA 8 M€ < 10 M€ et capital libéré dans les deux cas. **Hyp 1** : 70 % < 75 % → **non PME**. **Hyp 2** : 100 % ≥ 75 % → **PME**.\n\n**2. Calculs** (RF = RC = 60 000 €)\n- Hyp 1 : IS = 60 000 × 25 % = **15 000 €** ; RNC = 60 000 − 15 000 = **45 000 €** (pas de contribution : IS < 763 000 €).\n- Hyp 2 : IS = 6 375 + (60 000 − 42 500) × 25 % = 6 375 + 4 375 = **10 750 €** ; RNC = 60 000 − 10 750 = **49 250 €**.\n\n**3. Écart** = 15 000 − 10 750 = **4 250 €** = 42 500 × (25 % − 15 %) : c'est l'avantage du taux réduit sur la première tranche."
+    }
+  ]
+}
