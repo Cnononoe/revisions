@@ -4,7 +4,7 @@
   "titre": "L'offre commerciale et le prix à l'export",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-04",
   "resume": "Adaptation de l'offre (produit, normes), calcul du prix export et cotation selon l'Incoterm, marge, structure du prix, conditions de vente et de paiement, offre écrite.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -83,6 +83,18 @@
       {"q": "Une entreprise accorde 60 jours de crédit à un client. Ce délai :", "options": ["N'a aucun coût", "Représente un coût financier à intégrer", "Réduit la TVA", "Annule le risque"], "bonne": 1, "explication": "Le crédit client immobilise de la trésorerie : frais financiers à répercuter."},
       {"q": "Un produit électrique exporté dans un pays aux prises différentes nécessite :", "options": ["Aucune adaptation", "Une adaptation (prises, tension, normes)", "Un autre Incoterm", "Une baisse de TVA"], "bonne": 1, "explication": "Normes et prises sont des adaptations de produit classiques."},
       {"q": "L'offre mentionne « FCA Lyon, Incoterms 2020 ». Que faut-il toujours préciser ?", "options": ["Le lieu et la version des Incoterms", "Le nom du transporteur uniquement", "Le numéro de téléphone", "Rien"], "bonne": 0, "explication": "Un Incoterm doit être suivi du lieu nommé et de la version (2020)."}
+    ]},
+    {"titre": "Vrai ou faux", "questions": [
+      {"q": "Le prix FOB inclut le fret maritime jusqu'au port de destination.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "FOB s'arrête à bord du navire au port d'embarquement. Le fret s'ajoute avec le CFR."},
+      {"q": "Une livraison hors UE est exonérée de TVA française, sur preuve de sortie.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Les exportations hors UE sont exonérées de TVA, à condition de pouvoir prouver la sortie des marchandises (document douanier)."},
+      {"q": "Le taux de marque se calcule sur le prix de vente, le taux de marge sur le coût de revient.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Taux de marque = marge / prix de vente ; taux de marge = marge / coût de revient."},
+      {"q": "Avec un Incoterm DDP, c'est l'acheteur qui paie les droits de douane à l'importation.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "En DDP, le vendeur livre droits et taxes d'importation acquittés : c'est son obligation maximale."},
+      {"q": "La facture proforma est une facture comptable à enregistrer dans les journaux.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La proforma est un document non comptable (licence d'importation, crédit documentaire, douane)."},
+      {"q": "Pour un client nouveau dans un pays à risque, le crédit documentaire confirmé est plus sûr que la remise documentaire.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le crédit documentaire confirmé apporte l'engagement d'une banque de l'exportateur : meilleure sécurité qu'une remise documentaire."},
+      {"q": "Facturer en devise transfère le risque de change à l'acheteur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "C'est l'exportateur qui supporte le risque de change en facturant en devise. Facturer en euros fait porter ce risque au client."},
+      {"q": "Dans un CIF, l'assurance transport est calculée sur 110 % de la valeur.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Convention de l'Incoterm CIF : assurance couvrant 110 % de la valeur de la marchandise."},
+      {"q": "Le prix plancher correspond au prix de marché pratiqué par les concurrents.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Plancher = coûts totaux + marge minimale ; c'est le prix de marché qui forme le plafond."},
+      {"q": "La standardisation consiste à adapter l'offre à chaque pays.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La standardisation propose la même offre partout ; adapter l'offre par pays, c'est l'adaptation."}
     ]}
   ],
   "cartes": [
@@ -133,6 +145,12 @@
       "enonce": "**Optic Rivière** (Jura) exporte des lunettes aux États-Unis. Coût de revient total : **38 €** la paire ; marge minimale exigée : **7 €** ; frais export par paire (emballage, formalités, frais bancaires) : **2 €**. Le prix de marché FCA des concurrents est de **58 €**. L'entreprise vise un volume de 5 000 paires. Cours : **1 € = 1,10 USD**.\n\n1. Calculez le prix plancher FCA par paire.\n2. Quelle est la marge de manœuvre de négociation ?\n3. Le client propose 50 € la paire pour 5 000 paires. Calculez la marge totale et concluez.\n4. Convertissez le prix plafond en USD.",
       "attendus": ["Plancher 47", "Fourchette 47-58", "Marge à 50 € : (50 − 40) × 5 000 = 50 000", "Plafond en USD 63,80"],
       "corrige": "**1. Plancher** : 38 + 2 + 7 = **47 €**.\n\n**2. Marge de manœuvre** : entre **47 €** (plancher) et **58 €** (plafond) : 11 € de latitude.\n\n**3. À 50 €** : marge unitaire = 50 − (38 + 2) = **10 €** ; marge totale = 10 × 5 000 = **50 000 €**. 50 € est supérieur au plancher (47 €) : l'offre est acceptable, surtout si le client s'engage sur un volume ou un paiement rapide ; on peut contre-proposer environ 54 € en contrepartie d'engagements.\n\n**4. Plafond en USD** : 58 × 1,10 = **63,80 USD**."
+    },
+    {
+      "titre": "Exercice chiffré : cotation FOB, CFR et CIF d'un lot vers le Canada",
+      "enonce": "**Brasserie Dubreuil** (Strasbourg) propose **4 000 bouteilles** de bière artisanale à un importateur de **Montréal** (Canada, hors UE). Données :\n\n| Poste | Montant |\n|---|---|\n| Coût de revient unitaire | 1,80 € |\n| Taux de marque visé | 40 % |\n| Pré-acheminement usine → port du Havre (lot) | 450 € |\n| Formalités export (lot) | 600 € |\n| Fret maritime Le Havre → Montréal (lot) | 2 100 € |\n\nAssurance : taux de **0,2 %** appliqué à **110 %** de la valeur CFR.\n\n1. Calculez le prix de vente unitaire EXW.\n2. Calculez le prix FOB du lot, puis le prix CFR.\n3. Calculez la prime d'assurance, le prix CIF du lot et le prix unitaire CIF.\n4. Le client est nouveau au Canada. Proposez un mode de paiement et précisez le régime de TVA française applicable.",
+      "attendus": ["PV EXW 3,00 €, lot 12 000 €", "FOB 13 050 €, CFR 15 150 €", "Prime 33,33 € et CIF 15 183,33 €", "Prix unitaire CIF 3,80 €", "Mode de paiement justifié et exonération hors UE"],
+      "corrige": "**1. Prix EXW** : 1,80 / (1 − 0,40) = 1,80 / 0,60 = **3,00 €** (marge 1,20 €). Lot EXW : 3,00 × 4 000 = **12 000 €**.\n\n**2. FOB** = 12 000 + 450 + 600 = **13 050 €** ; **CFR** = 13 050 + 2 100 = **15 150 €**.\n\n**3. Assurance** : 15 150 × 1,10 = 16 665 € ; × 0,2 % = **33,33 €**. **CIF** = 15 150 + 33,33 = **15 183,33 €**. Prix unitaire CIF : 15 183,33 / 4 000 = **3,80 €** (arrondi).\n\n**4. Paiement** : pour un client nouveau, la sécurité passe par le **crédit documentaire confirmé** si le risque est jugé élevé ; le Canada étant un pays stable, une **remise documentaire** peut suffire, à condition de bien vérifier le client. **TVA** : exportation hors UE, **exonérée** (art. 262 I du CGI) sur preuve de sortie ; la facture est établie hors taxe."
     }
   ]
 }

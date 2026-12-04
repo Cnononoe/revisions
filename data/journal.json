@@ -603,5 +603,15 @@
   "date": "2026-12-04",
   "action": "relu",
   "detail": "Business English : corporate and financial communication : 0 corrections, 0 points à vérifier"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "enrichi",
+  "detail": "La prospection à l'international (CI développement) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (bilan d'un salon, Lumen Chauffage)"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "enrichi",
+  "detail": "L'offre commerciale et le prix à l'export (CI développement) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (cotation FOB, CFR et CIF, Brasserie Dubreuil)"
  }
 ]

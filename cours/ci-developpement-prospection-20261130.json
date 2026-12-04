@@ -4,7 +4,7 @@
   "titre": "La prospection à l'international",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-04",
   "resume": "Plan de prospection, ciblage des pays et des clients, fichier prospects, salons, missions, outils numériques, réseaux sociaux, appui de Business France et Team France Export, budget et suivi.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -87,6 +87,18 @@
       {"q": "Salon : 9 000 € de coût, aide de 2 500 €, 26 contacts qualifiés. Coût net par contact ?", "options": ["250 €", "346 €", "500 €", "6 500 €"], "bonne": 0, "explication": "Coût net = 9 000 − 2 500 = 6 500 ; 6 500 / 26 = 250 €."},
       {"q": "Un prospect étranger est un décideur peu accessible en ligne mais très attaché aux relations personnelles. Quelle action ?", "options": ["Une mission de prospection avec rendez-vous préparés", "Un seul emailing", "Aucune action", "Un SMS automatique"], "bonne": 0, "explication": "Dans les cultures de relation, la rencontre en personne construit la confiance."},
       {"q": "Une entreprise ne mesure pas ses résultats de prospection. Quel risque ?", "options": ["Ne pas savoir quelles actions sont rentables", "Aucun", "Payer moins d'impôt", "Réduire son délai de paiement"], "bonne": 0, "explication": "Sans indicateurs (coût par contact, transformation, ROI), on ne peut pas ajuster le plan."}
+    ]},
+    {"titre": "Vrai ou faux", "questions": [
+      {"q": "Un salon coûte cher et ne garantit pas de commande immédiate.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le salon concentre des contacts qualifiés, mais son coût est élevé et les résultats sont souvent différés : la commande suit plusieurs mois de relances."},
+      {"q": "La prospection passive consiste à aller chercher soi-même les clients par emailing et appels.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "C'est la prospection active. En passive, c'est le client qui vient à l'entreprise (site multilingue, référencement, marketplace)."},
+      {"q": "Une stratégie de concentration consiste à cibler peu de pays pour y concentrer les moyens.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Concentration = peu de pays, adaptée aux ressources limitées d'une PME ; dispersion = beaucoup de pays, moyens éparpillés."},
+      {"q": "Un fichier prospects peut contenir des données de personnes physiques de l'UE collectées sans information ni droit d'opposition.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le RGPD impose l'information, une base légale ou un consentement, et un droit d'opposition pour les personnes physiques."},
+      {"q": "Le VIE concerne les jeunes de 18 à 28 ans, en mission de 6 à 24 mois.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "C'est la règle classique du VIE gérée par Business France."},
+      {"q": "Le pavillon France est un stand entièrement à la charge de l'entreprise, sans aucun appui de Business France.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le pavillon France est un stand collectif organisé par Business France : formule plus simple et moins coûteuse pour une PME."},
+      {"q": "Dans une matrice de pondération, un coefficient plus élevé donne plus de poids à un critère.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "On multiplie la note par le coefficient : un critère de coefficient 3 pèse trois fois plus qu'un critère de coefficient 1."},
+      {"q": "Le taux de transformation se calcule en divisant les prospects contactés par les clients obtenus.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "C'est l'inverse : clients obtenus / prospects contactés × 100."},
+      {"q": "Un suspect est un prospect qui a déjà manifesté un intérêt pour l'offre.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Suspect = simple cible ; prospect = intérêt exprimé ; client = commande passée."},
+      {"q": "Le coût par contact d'une action se calcule en divisant le coût de l'action par le nombre de contacts obtenus.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Coût par contact = coût de l'action / nombre de contacts (exemple : 10 060 / 40 = 251,50 €)."}
     ]}
   ],
   "cartes": [
@@ -137,6 +149,12 @@
       "enonce": "**Aquitaine Spirits**, distillerie (12 salariés), vend en France et veut ouvrir le marché **canadien** en 18 mois avec un budget de 30 000 €. Aucun salarié ne parle anglais couramment.\n\n1. Présentez les étapes du plan de prospection à construire.\n2. Proposez un ciblage (type de clients) et trois actions de prospection, dont une à distance.\n3. Citez deux appuis publics possibles et un indicateur de suivi.",
       "attendus": ["Étapes du plan", "Ciblage B2B (importateurs, cavistes, monopoles)", "Actions variées", "Appuis : Business France, Bpifrance", "Indicateur chiffré"],
       "corrige": "**1. Plan** : diagnostic (point faible : langue), objectifs SMART (ex. 3 importateurs signés en 18 mois), ciblage, actions, budget (30 000 €), suivi.\n\n**2. Ciblage** : importateurs et distributeurs de spiritueux, agents, cavistes haut de gamme ; segmentation par province. Actions : **pavillon France** sur un salon professionnel ; **mission collective** avec rendez-vous préparés ; **prospection à distance** via LinkedIn et emailing en anglais (et en français pour le Québec), site bilingue.\n\n**3. Appuis** : **Business France** (mise en relation, pavillon) et **Bpifrance** (assurance prospection). Indicateur : **coût par contact** ou **taux de transformation** (prospects → importateurs), suivi dans un tableau de bord mensuel, avec formation ou recrutement d'un VIE anglophone pour combler le diagnostic."
+    },
+    {
+      "titre": "Exercice chiffré : bilan d'un salon et décision de renouvellement",
+      "enonce": "**Lumen Chauffage** (PME de Strasbourg, poêles à granulés, 14 salariés) a exposé sur **9 m²** à un salon de l'habitat à Varsovie. Coûts du salon :\n\n| Poste | Montant (€) |\n|---|---|\n| Stand 9 m² à 320 €/m² | à calculer |\n| Aménagement du stand | 1 200 |\n| Déplacements et hôtel | 1 800 |\n| Transport du matériel | 500 |\n| Supports traduits en polonais | 400 |\n\nBilan : **30 contacts qualifiés**, **6 devis** envoyés et **2 commandes** signées dans les 4 mois, pour une marge totale de **9 000 €**. Aucune aide n'a été obtenue.\n\n1. Calculez le coût total du salon.\n2. Calculez le coût par contact et le taux de transformation contacts → commandes.\n3. Calculez le ROI du salon.\n4. Le dirigeant hésite à renouveler l'expérience l'an prochain. Proposez une décision et deux actions pour améliorer le résultat.",
+      "attendus": ["Stand = 9 × 320 = 2 880 €", "Coût total 6 780 €", "Coût par contact 226 €", "Taux de transformation 6,67 %", "ROI 32,7 % et décision argumentée"],
+      "corrige": "**1. Coût total** : stand 9 × 320 = **2 880 €** ; total = 2 880 + 1 200 + 1 800 + 500 + 400 = **6 780 €**.\n\n**2. Coût par contact** : 6 780 / 30 = **226 €**. Taux de transformation : 2 / 30 × 100 = **6,67 %**.\n\n**3. ROI** : (9 000 − 6 780) / 6 780 × 100 = 2 220 / 6 780 × 100 = **32,7 %**.\n\n**4. Décision** : renouveler, car le salon est rentable (ROI positif) et a produit 30 contacts. Actions : relancer les **4 devis** non transformés via le CRM dans les semaines qui suivent ; prendre les rendez-vous **avant** le salon et réduire les déplacements (mission collective ou pavillon France) pour baisser le coût par contact."
     }
   ]
 }
