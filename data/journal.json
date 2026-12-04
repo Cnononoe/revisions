@@ -523,5 +523,10 @@
   "date": "2026-12-04",
   "action": "enrichi",
   "detail": "Les modes de présence à l'étranger (CI développement) : +1 série de quiz (vrai ou faux), +1 cas pratique (négoce ou agent, Maison Delorme au Japon)"
+ },
+ {
+  "date": "2026-12-04",
+  "action": "relu",
+  "detail": "Cessions d'immobilisations et emprunts (compta-s3) : 1 correction, 0 point à vérifier"
  }
 ]
