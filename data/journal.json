@@ -673,5 +673,15 @@
   "date": "2026-12-05",
   "action": "relu",
   "detail": "Le dédouanement et la réglementation douanière : 5 corrections, 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le plan de financement (fin-s4) : 1 série « Niveau examen » et 1 sujet chiffré (plan sur 3 ans, solutions) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "La constitution des sociétés (compta-s4) : 1 série « Niveau examen » et 1 sujet chiffré (SAS, apports mixtes et prime) ajoutés"
  }
 ]
