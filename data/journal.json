@@ -648,5 +648,10 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Anglais commercial international (CI Langues) : +1 série de quiz (vrai ou faux justifié), +1 sujet de rédaction (offre commerciale, GreenSkin Ltd)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "L'audit légal et le commissaire aux comptes : 6 corrections, 2 points à vérifier"
  }
 ]
