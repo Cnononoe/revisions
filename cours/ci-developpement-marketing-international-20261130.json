@@ -4,7 +4,7 @@
   "titre": "Le marketing international",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-05",
   "resume": "Standardisation ou adaptation du marketing mix (produit, prix, distribution, communication), positionnement, marque à l'international et exemples de PME exportatrices.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -83,6 +83,18 @@
       {"q": "Une marque est déposée en France. L'entreprise lance une vente en Chine. Que faire ?", "options": ["Rien, c'est protégé", "Déposer la marque en Chine (ou via Madrid)", "Attendre qu'un concurrent la copie", "Changer de pays"], "bonne": 1, "explication": "Protection territoriale : dépôt nécessaire, idéalement avant l'entrée sur le marché."},
       {"q": "Une PME décide d'une politique de prix identique dans tous les pays. Principal risque ?", "options": ["Ignorer le pouvoir d'achat local", "Trop de profits", "Aucune concurrence", "Une douane en moins"], "bonne": 0, "explication": "Un prix unique peut être inaccessible ou trop bas selon le marché."},
       {"q": "Une PME vend via un agent commercial dans un pays. Qui est propriétaire de la marchandise au moment de la vente au client final ?", "options": ["L'agent", "Le fournisseur (l'agent n'achète pas)", "La douane", "Le transporteur"], "bonne": 1, "explication": "L'agent ne revend pas en son nom ; le contrat de vente est entre le fournisseur et le client."}
+    ]},
+    {"titre": "Vrai ou faux justifié", "questions": [
+      {"q": "Une marque déposée en France est automatiquement protégée en Chine.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La protection de la marque est territoriale : il faut la déposer en Chine, directement ou via le système de Madrid (OMPI)."},
+      {"q": "Le marquage CE permet de vendre le produit dans tous les pays du monde.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le marquage CE atteste la conformité aux exigences européennes, utile pour l'accès à l'Espace économique européen seulement."},
+      {"q": "Un agent commercial achète la marchandise pour la revendre en son nom.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "L'agent est un mandataire payé à la commission ; c'est le distributeur qui achète pour revendre."},
+      {"q": "Le droit de priorité pour étendre une marque à l'étranger est de 6 mois après le premier dépôt.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le délai de priorité pour les marques est de 6 mois à compter du premier dépôt."},
+      {"q": "Une stratégie de standardisation permet en général des économies d'échelle.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le même marketing mix partout réduit les coûts grâce aux économies d'échelle et renforce l'image cohérente."},
+      {"q": "Le système de Madrid pour la marque internationale est géré par l'EUIPO.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le système de Madrid est géré par l'OMPI ; l'EUIPO gère la marque de l'Union européenne."},
+      {"q": "Dans un circuit court, il n'y a qu'un seul intermédiaire entre l'entreprise et le client final.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Direct : aucun intermédiaire ; court : un intermédiaire ; long : plusieurs intermédiaires."},
+      {"q": "Un positionnement peut être identique d'un pays à l'autre, comme dans le luxe ou la technologie.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le positionnement est identique partout lorsque l'image de marque est globale ; il peut aussi différer selon les pays."},
+      {"q": "Le « Made in France » peut être utilisé librement, sans vérifier la règle d'origine ni le label.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Un label et la règle d'origine encadrent l'usage du « Made in France » : il faut vérifier avant de l'utiliser."},
+      {"q": "Des écarts de prix importants entre deux pays favorisent les importations parallèles.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Un distributeur achète là où c'est moins cher pour revendre là où c'est plus cher, ce qui concurrence le réseau officiel."}
     ]}
   ],
   "cartes": [
@@ -133,6 +145,12 @@
       "enonce": "**Lumia Cosmetics** a déposé sa marque en France en janvier. Elle prévoit de lancer ses produits en Chine et au Japon en octobre.\n\n1. La marque est-elle protégée dans ces pays ?\n2. Quelles démarches conseillez-vous, et dans quel délai ?\n3. Quels autres contrôles faire avant le lancement ?",
       "attendus": ["Protection territoriale", "Marque internationale OMPI ou dépôts nationaux", "Délai de priorité de 6 mois", "Vérifier le sens du nom"],
       "corrige": "1. **Non** : la protection est **territoriale**, le dépôt français ne couvre pas la Chine ni le Japon.\n\n2. Déposer une **marque internationale** via l'**OMPI** (système de Madrid) en désignant ces pays, ou des dépôts nationaux. Le **droit de priorité** de **6 mois** après le dépôt français : il fallait agir avant juillet pour bénéficier de la date de janvier ; passé ce délai, il faut déposer vite car un tiers peut avoir déposé la marque entre-temps.\n\n3. Contrôles : antériorités locales, **sens du nom** et de la traduction, adaptation phonétique, enregistrement de noms de domaine, conformité réglementaire des produits cosmétiques."
+    },
+    {
+      "titre": "Exercice chiffré : la cascade des prix au Japon",
+      "enonce": "La PME **Forge Kusama** (Auvergne) fabrique des poêles en fonte. Elle exporte au Japon via un importateur, qui vend à un grossiste-détaillant.\n\n| Élément | Montant |\n|---|---|\n| Prix départ usine (par poêle) | 60 € |\n| Fret et assurance jusqu'au port japonais | 8 € |\n| Droits de douane (sur la valeur CIF) | 3 % |\n| Marge de l'importateur (sur son prix d'achat, droits inclus) | 30 % |\n| Marge du détaillant (sur son prix d'achat) | 40 % |\n\n1. Calculez la valeur CIF et les droits de douane.\n2. Calculez le prix de vente de l'importateur.\n3. Calculez le prix public en magasin (hors TVA japonaise).\n4. Calculez l'écart, en pourcentage, entre le prix public et le prix départ usine.\n5. Citez deux leviers pour réduire cette cascade.",
+      "attendus": ["Valeur CIF = 68 €", "Droits = 2,04 €", "Prix importateur = 91,05 €", "Prix public = 127,47 €", "Écart d'environ +112 %", "Leviers : circuit plus court, agent, Incoterm"],
+      "corrige": "1. **Valeur CIF** = 60 + 8 = **68 €**. **Droits** = 68 × 3 % = **2,04 €**.\n\n2. Prix d'achat de l'importateur = 68 + 2,04 = 70,04 € ; prix de vente = 70,04 × 1,30 = **91,05 €** (arrondi).\n\n3. Prix d'achat du détaillant = 91,05 € ; prix public = 91,05 × 1,40 = **127,47 €**.\n\n4. Écart = (127,47 − 60) / 60 = 67,47 / 60 = **+112,45 %**. Contrôle : 127,47 / 60 = 2,1245, soit un prix public un peu plus de deux fois le prix départ usine.\n\n5. **Leviers** : supprimer un intermédiaire (vente directe à un importateur qui livre le détaillant, ou recours à un agent commercial payé à la commission) ; négocier un Incoterm qui fait porter le fret au vendeur ou un prix départ plus compétitif ; réduire les marges en fixant un prix public cible dès le départ.\n\nCommentaire : chaque intermédiaire ajoute sa marge sur un prix déjà majoré : c'est l'effet de **cascade**, qui rend le produit moins compétitif que son prix départ ne le laisse croire."
     }
   ]
 }

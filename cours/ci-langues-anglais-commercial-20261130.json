@@ -4,7 +4,7 @@
   "titre": "Anglais commercial international",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-05",
   "resume": "Vocabulaire du commerce international (Incoterms, paiement, transport, douane), correspondance commerciale, négociation, téléphone et faux amis.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -92,6 +92,21 @@
         {"q": "The client wants to cut delivery time. Which sentence expresses a polite request ?", "options": ["Would it be possible to shorten the lead time to three weeks ?", "Shorten now.", "We shorten the lead time.", "Lead time three weeks."], "bonne": 0, "explication": "Would it be possible… est une formule polie et indirecte."},
         {"q": "In the sentence « The meeting was cancelled eventually », the translation is…", "options": ["La réunion a finalement été annulée.", "La réunion a éventuellement été annulée.", "La réunion est annulée actuellement.", "La réunion est sensible."], "bonne": 0, "explication": "Eventually = finalement, pas éventuellement."}
       ]
+    },
+    {
+      "titre": "Vrai ou faux justifié",
+      "questions": [
+        {"q": "« Yours faithfully » se place après « Dear Sir or Madam ».", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Règle britannique : Dear Sir or Madam → Yours faithfully ; Dear Mr Brown → Yours sincerely."},
+        {"q": "« Consignee » désigne l'expéditeur de la marchandise.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Consignee = destinataire ; shipper ou consignor = expéditeur."},
+        {"q": "« Lead time » signifie « délai de livraison ».", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Lead time = délai entre la commande et la livraison."},
+        {"q": "Au pluriel, « information » prend un « s » : on écrit « informations ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Information est indénombrable : pas de pluriel en -s en anglais (a piece of information)."},
+        {"q": "« Actually » signifie « actuellement ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Actually = en fait ; actuellement = currently."},
+        {"q": "Avec un DDP, le vendeur supporte les droits de douane à l'importation.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "DDP = Delivered Duty Paid : le vendeur livre droits payés, jusqu'au lieu convenu."},
+        {"q": "« Could you… ? » est une formule plus polie que « Send us… ».", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le modal could et la forme interrogative adoucissent la demande, ce qui est attendu en registre formel."},
+        {"q": "Avec un FOB, le risque passe à l'acheteur quand la marchandise est chargée à bord au port d'embarquement.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "FOB Free On Board : le transfert des risques a lieu lors du chargement à bord du navire."},
+        {"q": "« To attend a meeting » signifie « attendre une réunion ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "To attend = assister à ; attendre = to wait for."},
+        {"q": "« Eventually » signifie « éventuellement ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Eventually = finalement ; éventuellement = possibly."}
+      ]
     }
   ],
   "cartes": [
@@ -145,6 +160,12 @@
       "enonce": "Partie 1 : **GreenSkin** propose 18,50 € l'unité pour 2 000 pots. Biovia veut 16,50 € et un paiement à 60 jours. Rédigez en anglais la contre-proposition de Biovia (environ 80 mots) : conditionnel, commande de 5 000 unités en échange d'une remise, paiement à 45 jours.\n\nPartie 2 : plus tard, la facture n° 2045 (12 000 €) de GreenSkin est impayée depuis 30 jours. Rédigez la relance ferme (environ 60 mots) avec un délai de 8 jours.",
       "attendus": ["First ou second conditional correct", "Chiffres cohérents", "Contrepartie volume contre prix", "Relance avec délai de 8 jours", "Ton poli mais ferme"],
       "corrige": "**Part 1**\n\nDear Mr Clark,\n\nThank you for your offer of EUR 18.50 per unit. I'm afraid this is above our budget. **If we ordered 5,000 units, would you consider** a price of EUR 16.50? In that case, we **could accept payment at 45 days** instead of 60. Please let us know whether this proposal is acceptable.\n\nKind regards,\nMarie Durand\n\n**Part 2**\n\nDear Sir or Madam,\n\nWe would like to **remind you** that invoice no. 2045 of EUR 12,000, due on 15 November, is **now overdue**. **Unless we receive payment within 8 days**, we will be obliged to **take legal action**.\n\nYours faithfully,\nAccounts Department, GreenSkin Ltd"
+    },
+    {
+      "titre": "Rédiger une offre commerciale (offer)",
+      "enonce": "**GreenSkin Ltd** (Manchester) répond à la demande de renseignements de **Biovia** (voir le sujet précédent). Rédigez en anglais l'offre de GreenSkin (environ 120 mots).\n\n**Conditions à reprendre**\n- prix : **EUR 18.50** par pot, **FCA Manchester** ;\n- quantité minimale pour ce prix : **1 000 pots** ;\n- paiement : **30 %** à la commande, solde par **crédit documentaire irrévocable** ;\n- délai de livraison : **trois semaines** ;\n- offre valable **jusqu'au 30 juin**.\n\n**Consignes** : objet, référence à la demande, prix et Incoterm, conditions de paiement, validité, formule de clôture.",
+      "attendus": ["Objet clair", "Référence à la demande (Further to…)", "Prix, Incoterm et quantité minimale", "Paiement : acompte et L/C irrévocable", "Validité avec « valid until »", "Clôture cohérente avec « Dear Ms Durand »"],
+      "corrige": "**Subject: Offer for organic face creams (ref. GS-OFFER-2027)**\n\nDear Ms Durand,\n\nThank you for your inquiry of 3 June. **Further to** your request, we are pleased to **quote** the following conditions:\n\n- **Price**: EUR 18.50 per jar, **FCA Manchester**;\n- **Minimum order quantity**: 1,000 jars;\n- **Lead time**: three weeks after receipt of your order;\n- **Payment**: 30% in advance, balance by **irrevocable letter of credit**.\n\nThis offer is **valid until 30 June**. Please do not hesitate to contact us if you need further information.\n\nWe look forward to hearing from you.\n\nYours sincerely,\nJames Clark\nSales Director, GreenSkin Ltd"
     }
   ]
 }
