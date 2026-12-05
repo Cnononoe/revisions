@@ -693,5 +693,15 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Les déclarations sociales (grh-s3) : 1 série « Niveau difficile » et 1 sujet (paiement trimestriel, arrêt de travail, PAS) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Les politiques économiques (eco-s3) : 1 série « Vrai ou faux justifiés » et 1 cas pratique chiffré (relance et hausse des taux, dette 110 %) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Mondialisation et commerce international (eco-s3) : 1 série « Niveau difficile » et 1 sujet chiffré (marge textile, relocalisation) ajoutés"
  }
 ]
