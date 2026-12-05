@@ -733,5 +733,15 @@
   "date": "2026-12-05",
   "action": "relu",
   "detail": "Le contrat (ci-cejm) : 0 corrections, 2 points à vérifier"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "La négociation commerciale internationale (ci-relation) : 1 série « Vrai ou faux » et 1 cas pratique (importateur japonais) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Les augmentations de capital (compta-s4) : 1 série « Niveau difficile » et 1 exercice chiffré (apports en nature, Lumen SA) ajoutés"
  }
 ]
