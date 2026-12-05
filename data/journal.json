@@ -668,5 +668,10 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Les techniques de paiement international (ci-operations) : 1 série « Niveau examen » et 1 sujet chiffré ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "Le dédouanement et la réglementation douanière : 5 corrections, 1 point à vérifier"
  }
 ]
