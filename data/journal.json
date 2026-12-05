@@ -743,5 +743,10 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Les augmentations de capital (compta-s4) : 1 série « Niveau difficile » et 1 exercice chiffré (apports en nature, Lumen SA) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "L'entreprise et son marché, la concurrence : 5 corrections, 0 point à vérifier"
  }
 ]
