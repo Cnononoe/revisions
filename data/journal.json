@@ -628,5 +628,15 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "L'affectation du résultat (Comptabilité des sociétés S4) : +1 série de quiz (niveau examen, calculs), +1 exercice chiffré complet (SAS VERTIGO, réserve légale plafonnée, dividendes et report à nouveau)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le choix des investissements (Fin S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré complet (rationnement du capital, Plastiques Ardennes SAS)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Les modes de financement (Fin S4) : +1 série de quiz (niveau difficile, calculs), +1 exercice chiffré complet (autofinancement, emprunt et CMPC, Atelier Sorel SARL)"
  }
 ]
