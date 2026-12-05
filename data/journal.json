@@ -748,5 +748,15 @@
   "date": "2026-12-05",
   "action": "relu",
   "detail": "L'entreprise et son marché, la concurrence : 5 corrections, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le tableur avancé pour la gestion (Outils numériques et SI S3) : +1 série de quiz (vrai ou faux justifiés), +1 exercice chiffré complet (marge et prime, Épicerie fine Garrigue)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le système d'information de l'entreprise (Outils numériques et SI S3) : +1 série de quiz (niveau difficile), +1 exercice chiffré complet (volumes de sauvegarde et restauration, Imprimerie Delorme)"
  }
 ]
