@@ -713,5 +713,10 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "La TVA dans les échanges internationaux (ci-operations) : 1 série « Niveau difficile » et 1 cas pratique chiffré (services, LIC, autoliquidation, TVA nette 1 900 €) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "La veille et l'étude de marché international : 0 corrections, 0 points à vérifier"
  }
 ]
