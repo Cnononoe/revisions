@@ -4,7 +4,7 @@
   "titre": "Les risques à l'international et le risque de change",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-05",
   "resume": "Risques commerciaux, politiques, de transport et de change ; couvertures : assurance-crédit, Bpifrance Assurance Export, change à terme, options, avance en devises ; calculs de couverture.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -83,6 +83,18 @@
       {"q": "Un client allemand non assuré fait faillite avant de payer 60 000 €. Le risque couvert par l'assurance-crédit est :", "options": ["Le risque de change", "L'insolvabilité du client", "Le risque de transport", "Le risque culturel"], "bonne": 1, "explication": "L'assurance-crédit couvre l'insolvabilité et le défaut de paiement."},
       {"q": "Une entreprise fait un contrat de couverture à terme alors que la vente est annulée. Conséquence ?", "options": ["Aucune", "Elle reste engagée et peut perdre", "La banque annule", "L'État rembourse"], "bonne": 1, "explication": "Le terme est ferme : il doit être dénoué au cours du marché."},
       {"q": "Une marchandise est détruite, le transporteur n'indemnise que 8,33 DTS par kg. L'exportateur réclame la valeur réelle. Il :", "options": ["Obtient tout", "Doit avoir assuré la marchandise (ad valorem)", "Ne peut rien faire", "Doit changer d'Incoterm"], "bonne": 1, "explication": "La responsabilité du transporteur est plafonnée ; l'assurance couvre la valeur."}
+    ]},
+    {"titre": "Vrai ou faux justifiés (n° 1)", "questions": [
+      {"q": "Facturer en euros supprime tout risque de change pour l'exportateur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le risque est reporté sur le client, qui peut refuser ou négocier le prix ; il subsiste un risque de perte de compétitivité ou de vente."},
+      {"q": "Le change à terme permet de profiter d'une évolution favorable du cours.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le terme est un contrat ferme : le cours est fixé, donc le gain éventuel est aussi supprimé."},
+      {"q": "L'option de change protège contre une évolution défavorable tout en laissant profiter d'une évolution favorable.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "C'est un droit, non une obligation ; la prime payée est le prix de cette souplesse."},
+      {"q": "Si EUR/USD passe de 1,10 à 1,20, l'euro s'est apprécié.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Il faut plus de dollars pour un euro : l'euro s'apprécie, le dollar se déprécie."},
+      {"q": "Un exportateur qui encaisse des dollars perd si le dollar baisse.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Sa créance en dollars vaut moins d'euros : c'est le risque de l'exportateur en devises."},
+      {"q": "Un importateur qui doit payer en dollars craint la baisse du dollar.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Sa dette en dollars coûte plus cher en euros si le dollar monte : il craint la hausse."},
+      {"q": "L'assurance-crédit couvre en général 100 % de la créance impayée.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La quotité indemnisée est en général de l'ordre de 90 % ; l'entreprise garde une part de la perte."},
+      {"q": "Pour une assurance transport, le montant assuré minimal est de 110 % de la valeur CIF ou CIP.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le montant assuré est au minimum de 110 % de la valeur CIF/CIP (prix majoré de 10 %)."},
+      {"q": "Le cours à terme est une prévision du cours qui sera constaté à l'échéance.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le cours à terme n'est pas une prévision : il résulte de l'écart de taux d'intérêt entre les deux devises (report ou déport)."},
+      {"q": "Un contrat de change à terme peut être annulé sans frais si la vente échoue.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le terme est ferme : l'entreprise reste engagée et doit dénouer l'opération au cours du marché, avec un gain ou une perte."}
     ]}
   ],
   "cartes": [
@@ -133,6 +145,12 @@
       "enonce": "**Vignobles Girondins** vend du vin pour **100 000 USD** payables dans **90 jours**. Cours comptant EUR/USD : **1,1000**. Avance en devises : taux d'emprunt en USD **6 % l'an** ; les euros obtenus sont placés à **3 % l'an**. Change à terme 90 jours : **1,1055**. Année de 360 jours.\n\n1. Calculez le montant à emprunter en USD.\n2. Convertissez en euros et calculez les intérêts de placement sur 90 jours, puis le total disponible.\n3. Calculez le montant avec le change à terme.\n4. Quelle technique est la plus avantageuse et pourquoi ?",
       "attendus": ["Montant emprunté", "Conversion", "Intérêts de placement", "Comparaison avec le terme"],
       "corrige": "1. Emprunt = 100 000 / (1 + 6 % × 90/360) = 100 000 / 1,015 = **98 522,17 USD**.\n\n2. Conversion : 98 522,17 / 1,1000 = **89 565,61 €**. Intérêts : 89 565,61 × 3 % × 90/360 = **671,74 €**. Total = 89 565,61 + 671,74 = **90 237,35 €**. L'entreprise dispose de la trésorerie dès aujourd'hui.\n\n3. À terme : 100 000 / 1,1055 = **90 456,81 €** à 90 jours.\n\n4. Dans ce cas, le **change à terme** donne 219,46 € de plus (90 456,81 − 90 237,35), car l'emprunt en dollars coûte 6 % contre 3 % de placement. L'avance en devises reste préférable si l'entreprise a besoin de **trésorerie immédiate** (les euros sont disponibles tout de suite, ce qui pourrait réduire un découvert plus coûteux)."
+    },
+    {
+      "titre": "Exercice chiffré : assurance-crédit et cours de change",
+      "enonce": "**Plasturb SAS** (Grenoble) vend des pompes à un distributeur au **Mexique** pour **250 000 USD**, payables à **120 jours**. Cours comptant EUR/USD : **1,1000**. La société souscrit une **police d'assurance-crédit** : quotité indemnisée **90 %**, prime égale à **0,8 %** du montant assuré converti en euros au cours comptant.\n\n1. Identifiez les risques auxquels Plasturb est exposée.\n2. Calculez la prime d'assurance-crédit (en euros) et l'indemnité maximale en cas de défaut de paiement du client. Quelle part reste à la charge de Plasturb ?\n3. Le client paie à l'échéance alors que EUR/USD = **1,2500**. Quel montant Plasturb reçoit-elle en euros ? Quel risque cela illustre-t-il ?\n4. Plasturb hésite entre un change à terme et l'assurance. Quelle couverture recommandez-vous pour le risque de change, la vente étant ferme ?",
+      "attendus": ["Risques commercial, politique, de change et de transport", "Contre-valeur au comptant : 227 272,73 €", "Prime : 1 818,18 €", "Indemnité maximale : 204 545,45 €", "Paiement à 1,2500 : 200 000 €", "Change à terme pour le risque de change, assurance pour le défaut"],
+      "corrige": "**1. Risques** : **commercial** (défaut ou insolvabilité du distributeur), **politique** (transferts de devises, situation du pays), **de change** (variation de l'USD avant l'encaissement), **de transport** (pendant l'expédition).\n\n**2.** Contre-valeur de la créance au comptant : 250 000 / 1,1000 = **227 272,73 €**.\nPrime : 227 272,73 × 0,8 % = **1 818,18 €**.\nIndemnité maximale : 250 000 × 90 % / 1,1000 = **204 545,45 €**.\nPart restant à la charge de Plasturb : 10 % de la créance, soit **environ 22 727 €**.\n\n**3.** 250 000 / 1,2500 = **200 000 €**. Par rapport à la contre-valeur au comptant (227 272,73 €), la perte de change est de **27 272,73 €** : le dollar s'est déprécié, ce qui illustre le **risque de change** de l'exportateur.\n\n**4.** La vente est ferme et l'échéance connue : un **change à terme** fixe le cours et supprime le risque de change, mais aussi tout gain possible. L'assurance-crédit, elle, couvre le **défaut du client**, pas la variation du cours : les deux risques sont distincts et se couvrent séparément. On compare le coût du terme (report ou déport) à la prime d'assurance et au risque restant."
     }
   ]
 }

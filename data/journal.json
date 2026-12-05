@@ -703,5 +703,15 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Mondialisation et commerce international (eco-s3) : 1 série « Niveau difficile » et 1 sujet chiffré (marge textile, relocalisation) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Les risques à l'international et le risque de change (ci-operations) : 1 série « Vrai ou faux justifiés » et 1 exercice chiffré (assurance-crédit, change à 1,2500) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "La TVA dans les échanges internationaux (ci-operations) : 1 série « Niveau difficile » et 1 cas pratique chiffré (services, LIC, autoliquidation, TVA nette 1 900 €) ajoutés"
  }
 ]
