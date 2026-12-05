@@ -758,5 +758,10 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Le système d'information de l'entreprise (Outils numériques et SI S3) : +1 série de quiz (niveau difficile), +1 exercice chiffré complet (volumes de sauvegarde et restauration, Imprimerie Delorme)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "La gestion budgétaire : 1 correction (formulation stock/achat), 0 point à vérifier"
  }
 ]
