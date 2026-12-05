@@ -778,5 +778,15 @@
   "date": "2026-12-05",
   "action": "relu",
   "detail": "L'offre commerciale et le prix à l'export : 1 correction, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Les entreprises en difficulté (Droit des affaires et des contrats S4) : +1 série « Vrai ou faux justifiés », +1 cas pratique complet (sauvegarde de la SAS Mécanique Lorrain)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Chapitre 3 · Détermination du résultat fiscal (fisca-s3) : +1 série « Calculs de niveau examen », +1 exercice chiffré complet (SAS Moulin du Val, RF 88 840 €, IS et réduction pour dons)"
  }
 ]
