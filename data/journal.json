@@ -763,5 +763,15 @@
   "date": "2026-12-05",
   "action": "relu",
   "detail": "La gestion budgétaire : 1 correction (formulation stock/achat), 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Chapitre 1 · Imposition des bénéfices (fisca-s3) : +1 série « Vrai ou faux justifiés », +1 exercice chiffré complet (SAS PHARE, participation N-1, dividendes, IS et RNC)"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le droit des contrats (droit-s4) : +1 série « Vrai ou faux justifiés », +1 cas pratique complet (promesse unilatérale de vente du local, dol par réticence, nullité relative)"
  }
 ]
