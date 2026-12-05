@@ -4,7 +4,7 @@
   "titre": "Le transport et la logistique internationale",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": null,
+  "enrichi": "2026-12-05",
   "resume": "Modes de transport (maritime, aérien, routier, ferroviaire, multimodal), documents (connaissement, LTA, CMR), conteneurs, commissionnaire de transport, assurance transport, calcul de fret et cotation.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours.", "[À vérifier] Les plafonds d'indemnisation (DTS par kg) et les tarifs des exemples sont indicatifs : compare avec ton cours."],
   "chapitres": [
@@ -87,6 +87,18 @@
       {"q": "Une entreprise vend en CIF. Qui souscrit l'assurance ?", "options": ["L'acheteur", "Le vendeur", "Le transporteur", "La douane"], "bonne": 1, "explication": "En CIF, le vendeur s'assure pour le compte de l'acheteur (minimum clause C)."},
       {"q": "Un camion franchit la frontière avec un colis perdu de 500 kg bruts. Plafond CMR :", "options": ["2 082,50 DTS", "4 165 DTS", "11 000 DTS", "1 000 DTS"], "bonne": 1, "explication": "500 × 8,33 = 4 165 DTS."},
       {"q": "Pour réduire l'empreinte carbone d'un flux Europe centrale, on envisage :", "options": ["Le tout aérien", "Le rail ou le fluvial", "Le camion partiellement rempli", "L'express"], "bonne": 1, "explication": "Le report modal vers le rail ou le fluvial réduit les émissions."}
+    ]},
+    {"titre": "Vrai ou faux justifiés", "questions": [
+      {"q": "Vrai ou faux : un connaissement « à ordre » peut être transféré par endossement.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le B/L à ordre est négociable et circule par endossement ; la LTA et la lettre de voiture CMR ne le sont pas."},
+      {"q": "Vrai ou faux : la LTA est un titre négociable qui permet de disposer de la marchandise en cours de route.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La LTA est non négociable : le destinataire désigné reçoit la marchandise sans présenter d'original."},
+      {"q": "Vrai ou faux : en transport aérien, le poids taxable est le plus élevé entre le poids réel et le poids volumétrique.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Poids taxable = max(poids réel ; volume en m³ × 167 kg)."},
+      {"q": "Vrai ou faux : un conteneur 40' offre environ 33 m³ de volume utile.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Un 20' offre environ 33 m³ ; un 40' environ 67 m³, soit 2 EVP."},
+      {"q": "Vrai ou faux : selon la convention CMR, l'indemnité est plafonnée à 8,33 DTS par kilo brut manquant.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Plafond CMR : 8,33 DTS/kg brut ; la convention de Montréal (aérien) est à 22 DTS/kg."},
+      {"q": "Vrai ou faux : le LCL désigne un conteneur complet réservé à un seul chargeur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le LCL est le groupage (plusieurs chargeurs) ; le conteneur complet pour un seul chargeur est le FCL."},
+      {"q": "Vrai ou faux : un connaissement « avec réserves » ne pose aucun problème dans un crédit documentaire qui exige un B/L net.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Un B/L avec réserves n'est pas conforme à l'exigence de B/L net : la banque peut refuser les documents."},
+      {"q": "Vrai ou faux : en CIF, c'est l'acheteur qui souscrit l'assurance transport.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "En CIF, le vendeur souscrit l'assurance pour le compte de l'acheteur, avec une couverture minimale (clause C)."},
+      {"q": "Vrai ou faux : le commissionnaire de transport agit en son nom propre, pour le compte du chargeur.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le commissionnaire organise le transport en son nom et répond de son exécution, comme s'il était transporteur."},
+      {"q": "Vrai ou faux : le transitaire agit toujours en son nom propre et jamais comme mandataire.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le transitaire intervient souvent comme mandataire, au nom de son client, pour les formalités douanières et documentaires."}
     ]}
   ],
   "cartes": [
@@ -137,6 +149,12 @@
       "enonce": "**Optilab** (Grenoble) livre des lentilles de précision (valeur élevée, 80 kg, 0,3 m³) à un client à Singapour. Le client veut une livraison sous 5 jours.\n\n1. Quel mode de transport et quel document ?\n2. Calculer le poids taxable.\n3. Quel intermédiaire choisir pour gérer transport et formalités ? Pourquoi ?\n4. Quel Incoterm proposer si Optilab veut maîtriser le transport et l'assurance ?",
       "attendus": ["Aérien et LTA", "Poids volumétrique 50,1 kg", "Commissionnaire-transitaire", "CIP"],
       "corrige": "1. **Aérien** (urgence, valeur élevée, faible volume) ; document : **LTA**.\n2. Poids volumétrique = 0,3 × 167 = 50,1 kg ; poids réel 80 kg : **poids taxable = 80 kg**.\n3. Un **commissionnaire-transitaire** : prix porte à porte, formalités douanières (DAE), responsabilité de l'exécution.\n4. **CIP** (transport et assurance payés par le vendeur, assurance de clause A), ou **DAP** si Optilab veut livrer jusque chez le client sans dédouanement import."
+    },
+    {
+      "titre": "Exercice chiffré : fret aérien, alternative maritime et assurance",
+      "enonce": "La parfumerie **Azur Essences** (Grasse) expédie à Dubaï **5 cartons** de 0,8 × 0,5 × 0,5 m, pesant **30 kg** chacun (poids réel total : 150 kg). Valeur de la marchandise : **12 000 €**. Tarifs : aérien **3,20 €/kg taxable** ; maritime **85 € par unité payante** (volume 1 m³, poids 0,15 t ; délai 30 jours). Vente en **CIF**, taux de prime **0,25 %**.\n\n1. Calculer le volume total, le poids volumétrique et le poids taxable aérien.\n2. Calculer le fret aérien.\n3. Calculer le fret maritime (unité payante) et comparer les deux modes.\n4. Calculer la valeur assurée et la prime d'assurance.",
+      "attendus": ["Volume 1 m³ et poids volumétrique 167 kg", "Poids taxable 167 kg (et non 150 kg)", "Fret aérien 534,40 €", "Unité payante maritime = volume (1 m³), fret 85 €", "Valeur assurée 13 787,84 € et prime 34,47 €"],
+      "corrige": "1. Volume = 5 × (0,8 × 0,5 × 0,5) = 5 × 0,2 = **1,00 m³** ; poids volumétrique = 1 × 167 = **167 kg** ; poids réel = 150 kg.\n2. Poids taxable = max(150 ; 167) = **167 kg** ; fret aérien = 167 × 3,20 = **534,40 €**.\n3. Maritime : volume 1 m³ > poids 0,15 t ; unité payante = **1 m³** ; fret = 1 × 85 = **85 €** (hors surcharges). Comparaison : le maritime coûte environ 6 fois moins cher mais demande 30 jours contre quelques jours en aérien ; le choix dépend de l'urgence de la commande.\n4. Valeur assurée = (12 000 + 534,40) × 110 % = **13 787,84 €** ; prime = 13 787,84 × 0,25 % = **34,47 €** (arrondi). En CIF, c'est le vendeur qui souscrit cette assurance pour le compte de l'acheteur.\n\n*Piège* : sans le poids volumétrique, on aurait retenu 150 kg, soit 480 € de fret : une erreur de 54,40 €, et une cotation sous-évaluée."
     }
   ]
 }

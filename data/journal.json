@@ -718,5 +718,15 @@
   "date": "2026-12-05",
   "action": "relu",
   "detail": "La veille et l'étude de marché international : 0 corrections, 0 points à vérifier"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le transport et la logistique internationale (ci-operations) : 1 série « Vrai ou faux justifiés » et 1 exercice chiffré (fret aérien, maritime, assurance CIF) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "La communication interculturelle (ci-relation) : 1 série « Difficile » et 1 cas pratique (relance d'un importateur sud-coréen) ajoutés"
  }
 ]
