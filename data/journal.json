@@ -683,5 +683,15 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "La constitution des sociétés (compta-s4) : 1 série « Niveau examen » et 1 sujet chiffré (SAS, apports mixtes et prime) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Le bulletin de paie (grh-s3) : 1 série « Vrai ou faux justifiés » et 1 sujet chiffré (heures supplémentaires, absence, net payé) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "enrichi",
+  "detail": "Les déclarations sociales (grh-s3) : 1 série « Niveau difficile » et 1 sujet (paiement trimestriel, arrêt de travail, PAS) ajoutés"
  }
 ]
