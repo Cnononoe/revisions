@@ -728,5 +728,10 @@
   "date": "2026-12-05",
   "action": "enrichi",
   "detail": "La communication interculturelle (ci-relation) : 1 série « Difficile » et 1 cas pratique (relance d'un importateur sud-coréen) ajoutés"
+ },
+ {
+  "date": "2026-12-05",
+  "action": "relu",
+  "detail": "Le contrat (ci-cejm) : 0 corrections, 2 points à vérifier"
  }
 ]
