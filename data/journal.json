@@ -848,5 +848,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "Le choix des investissements (Finance S4) : 1 correction (DR actualisé ≥ DR simple), 0 point à vérifier ; tous les calculs refaits"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Le contrôle budgétaire et les écarts (CDG S4) : +1 série « Vrai ou faux justifié (10 questions) », +1 exercice chiffré complet (Biscuiterie Garnier : CA, matières, main-d'œuvre, marge)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Croissance et fluctuations économiques (Éco S3) : +1 série « Vrai ou faux justifié (10 questions) », +1 exercice chiffré complet (Valdérie : trois optiques, déflateur, multiplicateur)"
  }
 ]
