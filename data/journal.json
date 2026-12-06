@@ -888,5 +888,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "Le transport et la logistique internationale : 0 correction (calculs de fret, prime et plafonds refaits et justes), 1 point à vérifier (plafonds DTS et tarifs indicatifs, déjà signalé)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Le contrôle interne (Contrôle interne et audit S4) : +1 série « Niveau examen » (10 questions), +1 cas pratique (contrôle interne de la paie, SARL Vanier Services)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Les coûts partiels et le seuil de rentabilité (Comptabilité de gestion S3) : +1 série « Niveau examen (calculs) » (10 questions), +1 exercice chiffré complet (charges semi-variables haut-bas, SAS Bernard Mobilier)"
  }
 ]
