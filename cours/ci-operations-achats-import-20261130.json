@@ -5,8 +5,9 @@
   "source": "reference",
   "createdAt": "2026-11-30",
   "enrichi": "2026-12-05",
+  "relu": "2026-12-06",
   "resume": "Sourcing et sélection des fournisseurs étrangers, appel d'offres, coût de revient d'un produit importé (prix, fret, assurance, droits de douane, TVA), suivi des commandes et litiges.",
-  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours.", "[À vérifier] Dans l'exercice « lot importé du Bangladesh », le taux de droits de 12 % est une simplification : le Bangladesh, pays moins avancé, bénéficie en principe du régime « Tout sauf les armes » (droits nuls sous condition d'origine). Le taux réel est à vérifier dans TARIC."],
   "chapitres": [
     {
       "titre": "1. Le sourcing international",

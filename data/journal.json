@@ -928,5 +928,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "La TVA : principes et champ d'application (Fisca S3) : +1 série « Vrai ou faux justifiés » (10 questions), +1 exercice chiffré complet (déclaration CA3 avec AIC et crédit de TVA, SARL Morin)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "Les achats à l'international (import) (CI) : 0 correction, 1 point à vérifier"
  }
 ]
