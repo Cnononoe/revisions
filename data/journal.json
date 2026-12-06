@@ -913,5 +913,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Les amortissements (Compta S3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (camion frigorifique, cession, Transports Rivage SAS)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "Les risques à l'international et le risque de change (CI) : 1 correction, 0 point à vérifier"
  }
 ]
