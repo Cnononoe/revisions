@@ -933,5 +933,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "Les achats à l'international (import) (CI) : 0 correction, 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "enrichi",
+  "detail": "Dépréciations et provisions (Compta S3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (Duval Électronique SAS, stock, machine, créance Lumio, litige)"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "enrichi",
+  "detail": "Cessions d'immobilisations et emprunts (Compta S3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (cession d'une presse et emprunt, Lumen Plast SA)"
  }
 ]
