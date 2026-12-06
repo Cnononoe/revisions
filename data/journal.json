@@ -833,5 +833,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "Les modes de présence à l'étranger : 3 corrections, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "L'analyse par les ratios (Analyse financière S3) : +1 série « Vrai ou faux justifiés (n° 5) », +1 exercice chiffré complet (diagnostic de la SAS Garenne) ; correction de la solvabilité du cas Lumen (1,00 → 1,67, total des dettes hors capitaux propres)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière S3) : +1 série « Niveau examen (n° 5) », +1 exercice chiffré complet (SIG, CAF et autofinancement de la SAS Delorme)"
  }
 ]
