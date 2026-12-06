@@ -898,5 +898,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Les coûts partiels et le seuil de rentabilité (Comptabilité de gestion S3) : +1 série « Niveau examen (calculs) » (10 questions), +1 exercice chiffré complet (charges semi-variables haut-bas, SAS Bernard Mobilier)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "La TVA dans les échanges internationaux : 1 correction, 0 point à vérifier (2 déjà signalés)"
  }
 ]
