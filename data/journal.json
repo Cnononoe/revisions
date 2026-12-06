@@ -818,5 +818,15 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Analyse financière : exercices corrigés (fin-s3) : 1 série (Mini cas pratiques), 1 sujet de redaction (exercice 8, Lune SAS)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Des sociétés (Droit des sociétés, droit-s3) : +1 série « Chiffres, délais et pièges », +1 cas pratique (SARL Garage Lorrain, emprunt du gérant), carte mentale ajoutée"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Droit du travail (droit-s3) : +1 série « Vrai ou faux justifiés », +1 cas pratique (SARL Le Bistrot du Port, CDD poursuivi après le terme), carte mentale ajoutée"
  }
 ]

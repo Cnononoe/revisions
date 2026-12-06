@@ -179,6 +179,18 @@
     {"q": "Une faute de gestion commise par un gérant en mars 2026 est découverte en octobre 2026. Nous sommes le 29 novembre 2026. La société veut agir en responsabilité civile. Que répondre ?", "options": ["Non : l'action est prescrite depuis deux ans", "Oui : l'action se prescrit par 3 ans, elle est encore ouverte", "Oui : le délai est de 10 ans en matière commerciale", "Non : la démission du dirigeant éteint l'action"], "bonne": 1, "explication": "L'action civile contre le dirigeant se prescrit par 3 ans à compter de la faute ou de sa découverte. Ici, les deux dates sont récentes : l'action est encore possible."},
     {"q": "Une SAS au capital de 40 000 € est immatriculée. Les associés ont libéré le minimum légal en numéraire à la constitution. Combien reste-t-il à appeler, et dans quel délai ?", "options": ["0 €, le capital est entièrement libéré", "10 000 €, à libérer dans l'année", "20 000 €, à libérer dans les 5 ans", "30 000 €, à libérer dans les 5 ans"], "bonne": 2, "explication": "En SAS (comme en SA), il faut libérer au moins 1/2 du numéraire à la souscription ; le reste est appelé dans un délai maximum de 5 ans. 1/2 de 40 000 € = 20 000 € restant à libérer."},
     {"q": "Un associé unique détient désormais toutes les parts d'une SARL. Quelle conséquence ?", "options": ["Rien : la société continue automatiquement", "La société peut être dissoute, et tout intéressé peut demander la dissolution dans l'année", "La société est dissoute de plein droit immédiatement, sans délai", "L'associé devient automatiquement gérant unique et la société est transformée en EURL sans formalité"], "bonne": 1, "explication": "La réunion de toutes les parts dans une seule main est une cause volontaire de dissolution : tout intéressé peut la demander pendant un an, ce qui laisse le temps de régulariser."}
+  ]},
+  {"titre": "Chiffres, délais et pièges (n° 1)", "questions": [
+    {"q": "Quel est le capital minimum d'une SA ?", "options": ["7 500 €", "15 000 €", "37 000 €", "150 000 €"], "bonne": 2, "explication": "La SA exige un capital minimum de 37 000 €. La SARL, l'EURL et la SAS n'ont pas de capital minimum."},
+    {"q": "Une SARL est créée avec un apport en numéraire de 6 000 €. Quelle somme doit être libérée à la souscription ?", "options": ["600 €", "1 200 €", "3 000 €", "6 000 €"], "bonne": 1, "explication": "En SARL, il faut libérer au moins 1/5 du numéraire à la constitution : 6 000 € × 1/5 = 1 200 €. Le reste est appelé dans un délai maximum de 5 ans."},
+    {"q": "Une SA reçoit un apport en numéraire de 20 000 €. Quelle somme doit être libérée à la souscription ?", "options": ["5 000 €", "10 000 €", "15 000 €", "20 000 €"], "bonne": 1, "explication": "En SA (comme en SAS), la moitié du numéraire doit être libérée : 20 000 € × 1/2 = 10 000 €. Le reste doit être appelé dans les 5 ans."},
+    {"q": "Une SARL au capital de 40 000 € reçoit un apport en nature de 22 000 € (un seul bien, unanimité des associés). Faut-il un commissaire aux apports ?", "options": ["Non : l'unanimité suffit toujours", "Oui : le total dépasse la moitié du capital (20 000 €)", "Non : le bien est inférieur à 30 000 €", "Oui, seulement si le bien est un immeuble"], "bonne": 1, "explication": "Les trois conditions de dispense sont cumulatives : unanimité, bien ≤ 30 000 €, total ≤ 1/2 du capital. Ici le total (22 000 €) dépasse 20 000 € : le commissaire aux apports est obligatoire."},
+    {"q": "Quel est le délai minimum de convocation d'une assemblée de SARL, en première convocation ?", "options": ["8 jours", "15 jours", "30 jours", "1 mois"], "bonne": 1, "explication": "Il faut 15 jours avant la première convocation, et 6 jours avant la seconde. La convocation est écrite et mentionne l'ordre du jour."},
+    {"q": "Quel est le délai minimum de convocation d'une assemblée en seconde convocation ?", "options": ["3 jours", "6 jours", "10 jours", "15 jours"], "bonne": 1, "explication": "6 jours avant la seconde convocation, contre 15 jours avant la première."},
+    {"q": "Une faute de gestion est commise par le dirigeant. Quel est le délai de prescription de l'action civile contre lui ?", "options": ["1 an", "3 ans", "5 ans", "10 ans"], "bonne": 1, "explication": "L'action civile en responsabilité du dirigeant se prescrit par 3 ans à compter de la faute ou de sa découverte. Ne pas confondre avec les 5 ans de l'abus de biens sociaux, qui sont une peine."},
+    {"q": "Quelle est la peine maximale encourue pour un abus de biens sociaux ?", "options": ["1 an et 15 000 €", "2 ans et 30 000 €", "5 ans d'emprisonnement et 375 000 € d'amende", "10 ans et 1 000 000 €"], "bonne": 2, "explication": "Pour un dirigeant de société à risque limité : 5 ans d'emprisonnement et 375 000 € d'amende, en plus de la responsabilité civile."},
+    {"q": "Toutes les parts d'une SARL sont réunies dans une seule main. Pendant combien de temps tout intéressé peut-il demander la dissolution ?", "options": ["1 mois", "6 mois", "1 an", "3 ans"], "bonne": 2, "explication": "La réunion de toutes les parts dans une seule main est une cause volontaire de dissolution : tout intéressé peut la demander dans l'année, ce qui laisse le temps de régulariser."},
+    {"q": "Combien de mandats d'administrateur une même personne peut-elle détenir au maximum dans une SA ?", "options": ["1", "3", "5", "Aucune limite"], "bonne": 2, "explication": "Une personne ne peut pas détenir plus de 5 mandats d'administrateur de SA. Le directeur général, lui, ne peut avoir qu'un seul mandat."}
   ]}
  ],
  "cartes": [
@@ -307,7 +319,43 @@
    "titre": "Lhermitte (SA) · L'AG est-elle régulière ? Que peut faire Lupo ?",
    "enonce": "Convocation orale lors d'un dîner, ordre du jour discuté à table, bénéfices mis en réserve tous les ans.",
    "corrigeHtml": "<ul><li><b>Convocation irrégulière</b> : elle doit être écrite, 15 jours avant, avec l'ordre du jour, et adressée à tous. La sanction est la nullité, <b>sauf si tous ont participé</b> : c'est le cas ici (Bernard a voté par correspondance), donc l'AG est probablement sauvée.</li><li><b>Lupo</b> invoque l'<b>abus de majorité</b> : la société est prospère, aucun investissement n'est prévu, la mise en réserve est contraire à l'intérêt social et favorise les majoritaires. Il demande l'<b>annulation</b> + des dommages-intérêts.</li></ul>"
+  },
+  {
+   "titre": "Garage Lorrain (SARL) · Le gérant peut-il emprunter pour son bateau ?",
+   "enonce": "**Faits** : la SARL Garage Lorrain (capital 100 000 €) compte quatre associés : Karim, gérant (40 %), Paule (30 %), Yves (20 %) et Zoé (10 %). Les statuts ne limitent pas les pouvoirs du gérant. Le 12 janvier 2026, Karim signe seul, au nom de la société, un emprunt de 80 000 € auprès de la Banque Ouest, sans consulter les associés, et utilise la somme pour acheter son bateau personnel. Le 20 mars 2026, Yves découvre l'opération.\n\n**Questions** :\n1. Le prêt engage-t-il la SARL envers la banque ?\n2. Karim a-t-il commis une infraction ou une faute ?\n3. Yves peut-il agir, et contre qui ?\n4. Paule et Yves peuvent-ils obtenir la révocation de Karim comme gérant ? Avec quelle majorité ?",
+   "attendus": ["Le prêt engage la société : pouvoirs du gérant, objet social respecté, banque de bonne foi.", "Abus de biens sociaux : les 4 conditions (mauvaise foi, biens de la société, intérêt social, fins personnelles), 5 ans et 375 000 €.", "Action sociale ut singuli ou individuelle, prescription de 3 ans.", "Révocation pour juste motif en AGO, majorité absolue des parts en 1re consultation : Paule et Yves (50 %) ne suffisent pas, il faut Zoé."],
+   "corrigeHtml": "<ol><li><b>Le prêt</b> : oui, la société est engagée. Le gérant a les pouvoirs les plus étendus, les statuts ne les limitent pas et l'emprunt relève de la gestion. L'absence d'autorisation des associés est une affaire interne, inopposable à la banque de bonne foi.</li><li><b>Karim</b> : <b>abus de biens sociaux</b> (5 ans + 375 000 €) : mauvaise foi, biens de la société (80 000 €), acte contraire à l'intérêt social, fins personnelles (le bateau). Il commet aussi une faute de gestion, engageant sa responsabilité civile envers la société.</li><li><b>Yves</b> : il peut agir en <b>action sociale</b> (au nom de la société) ou en <b>action individuelle</b> si son préjudice lui est propre. Délai : <b>3 ans</b> à compter de la faute ou de sa découverte (ici, le 20 mars 2026 au plus tôt).</li><li><b>Révocation</b> : pour <b>juste motif</b> (abus de biens sociaux), en AGO, à la <b>majorité absolue des parts</b> en 1re consultation. Paule et Yves ont 50 % : ce n'est pas plus de la moitié. Il leur faut <b>Zoé</b> (10 %), soit 60 %.</li></ol>"
   }
  ],
- "enrichi": "2026-11-29"
+ "carteMentale": {"centre": "Droit des sociétés", "branches": [
+  {"titre": "Constituer la société", "items": [
+    {"t": "Contrat, personnalité à l'immatriculation", "sous": ["Patrimoine propre"]},
+    {"t": "Apports", "sous": ["Numéraire : 1/5 SARL, 1/2 SA-SAS", "Nature : commissaire aux apports", "Industrie : pas en SA"]},
+    {"t": "Société en formation", "sous": ["Liste annexée, mandat spécial, vote"]},
+    "Affectio societatis"
+  ]},
+  {"titre": "Le dirigeant", "items": [
+    {"t": "Gérant de SARL : personne physique", "sous": []},
+    {"t": "Révocation", "sous": ["Juste motif : gérant, DG", "Ad nutum : administrateur"]},
+    {"t": "Pouvoirs : objet et intérêt social", "sous": []},
+    {"t": "Responsabilité", "sous": ["Civile : 3 ans", "Pénale ABS : 5 ans + 375 000 €"]}
+  ]},
+  {"titre": "Associés et assemblées", "items": [
+    {"t": "Convocation : 15 j (6 j en 2e)", "sous": []},
+    {"t": "AGO : comptes, dividendes", "sous": []},
+    {"t": "AGE : statuts, 2/3 en SARL", "sous": []},
+    {"t": "Abus de majorité ou de minorité", "sous": []},
+    {"t": "Cession : agrément double majorité", "sous": []}
+  ]},
+  {"titre": "Risque et forme", "items": [
+    {"t": "Risque limité : SARL, SAS, SA", "sous": []},
+    {"t": "Risque illimité : SNC, société de fait", "sous": []}
+  ]},
+  {"titre": "Dissolution", "items": [
+    {"t": "Volontaire : terme, AGE, parts réunies", "sous": []},
+    {"t": "Judiciaire : justes motifs", "sous": []},
+    {"t": "Liquidation : boni puis radiation", "sous": []}
+  ]}
+ ]},
+ "enrichi": "2026-12-06"
 }

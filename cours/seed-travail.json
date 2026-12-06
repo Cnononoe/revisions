@@ -550,7 +550,19 @@
      "explication": "Seul le 1er mai est obligatoirement chômé ; les autres jours fériés peuvent être travaillés selon les dérogations."
     }
    ]
-  }
+  },
+  {"titre": "Vrai ou faux justifiés (n° 1)", "questions": [
+    {"q": "Un CDI peut être conclu oralement.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le CDI de droit commun n'exige pas d'écrit. L'écrit est obligatoire pour le CDD, le contrat à temps partiel et l'intérim."},
+    {"q": "Un CDD doit être écrit et mentionner son motif.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Sans écrit ou sans motif précis, le CDD est requalifié en CDI. Le contrat doit être transmis au salarié dans les 2 jours ouvrables suivant l'embauche."},
+    {"q": "Un CDD peut être renouvelé sans limite de durée totale, tant que le motif existe.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La durée totale, renouvellement compris, est en principe limitée à 18 mois, sauf exceptions. Au-delà, le contrat est requalifié en CDI."},
+    {"q": "Un contrat à temps partiel doit en principe être écrit et mentionner la durée hebdomadaire et la répartition des horaires.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le contrat à temps partiel doit être écrit (art. L3123-6) : durée, répartition des horaires, modalités de modification. Sans écrit, il est présumé à temps plein."},
+    {"q": "L'employeur peut baisser le salaire d'un salarié sans son accord, dès lors qu'il reste supérieur au SMIC.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Une modification du contrat (salaire, durée du travail) exige l'accord du salarié. La simple modification des conditions de travail relève du pouvoir de direction, pas du contrat."},
+    {"q": "Le lien de subordination se caractérise notamment par le pouvoir de donner des ordres et de contrôler, et de sanctionner l'exécution du travail.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "La subordination est le critère du contrat de travail : l'employeur donne des ordres, en contrôle l'exécution et peut sanctionner."},
+    {"q": "L'employeur peut sanctionner un retard en imposant une amende ou une retenue sur salaire, si le règlement intérieur le prévoit.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Les amendes et sanctions pécuniaires sont interdites, même avec une clause du règlement intérieur. Les sanctions autorisées sont disciplinaires (avertissement, mise à pied, licenciement) et suivent une procédure."},
+    {"q": "Un salarié licencié pour faute grave perçoit l'indemnité légale de licenciement.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La faute grave, comme la faute lourde, prive le salarié de l'indemnité légale de licenciement (art. L1234-9) ainsi que de l'indemnité de préavis."},
+    {"q": "Un employeur peut licencier une salariée en raison de son état de grossesse, si la rupture est motivée par la réorganisation de l'entreprise.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La salariée enceinte est protégée contre le licenciement pendant toute la grossesse et les 10 semaines suivant le retour de congé maternité (art. L1225-4), sauf faute grave ou impossibilité de maintenir le contrat pour un motif étranger à la grossesse."},
+    {"q": "Un employeur peut imposer le travail le 1er mai à un salarié, sans dérogation.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le 1er mai est un jour férié chômé et payé. Le travail n'est possible que dans les cas de dérogation légale (commerces, certains secteurs) ou avec les conditions prévues par le code du travail."}
+  ]}
  ],
  "cartes": [
   {
@@ -623,7 +635,38 @@
    "titre": "Travail · Mme Martin : quel licenciement, quelle procédure ?",
    "enonce": "Retards depuis 3 mois, 3 gros clients perdus, travail non facturé. Le directeur veut aller vite.",
    "corrigeHtml": "<ol><li><b>Faute grave</b> : son maintien est impossible, et elle part sans préavis ni indemnité. Pas de faute lourde, car aucune intention de nuire n'est prouvée.</li><li>Agir dans les <b>2 mois</b> ; mise à pied conservatoire possible. Convocation en LRAR, puis <b>5 jours ouvrables</b> minimum avant l'entretien.</li><li>Lettre en <b>LRAR</b> envoyée entre <b>2 jours ouvrables et 1 mois</b> après l'entretien, avec des motifs précis.</li><li>Si les délais ne sont pas respectés : licenciement irrégulier, <b>1 mois</b> de salaire maximum. Si la faute est prescrite : licenciement injustifié, <b>0,5 à 20 mois</b> de salaire.</li></ol>"
+  },
+  {
+   "titre": "Le Bistrot du Port (SARL) · Le CDD peut-il se poursuivre sans conséquence ?",
+   "enonce": "**Faits** : la SARL Le Bistrot du Port (12 salariés) embauche Inès en CDD du 1er octobre 2025 au 31 mars 2026, pour remplacer un cuisinier absent. Le 1er avril 2026, Inès continue de travailler au même poste, sans nouveau contrat ni avenant. Le 15 avril 2026, le gérant lui notifie par écrit la « fin de sa mission ». Inès n'a jamais été sanctionnée et n'a commis aucune faute.\n\n**Questions** :\n1. Quelle est la nature du contrat à partir du 1er avril 2026 ?\n2. La SARL peut-elle mettre fin à la relation par une simple « fin de mission » ?\n3. Quels droits Inès peut-elle faire valoir ?",
+   "attendus": ["Poursuite au-delà du terme sans nouveau contrat : CDI à compter du 1er avril 2026 (art. L1243-11).", "Rupture d'un CDI : licenciement avec procédure (convocation, entretien, lettre motivée), cause réelle et sérieuse exigée.", "Ancienneté de 6 mois et 14 jours : préavis d'un mois ; pas d'indemnité légale de licenciement (moins de 8 mois d'ancienneté).", "Conclusion chiffrée et méthode faits / problème / règle / application / conclusion."],
+   "corrigeHtml": "<ol><li><b>Nature du contrat</b> : à partir du 1er avril 2026, le contrat est un <b>CDI</b>. Le salarié qui continue de travailler après le terme d'un CDD, sans nouveau contrat, fait passer la relation en CDI (art. L1243-11). Il n'est pas nécessaire que l'employeur le constate.</li><li><b>« Fin de mission »</b> : elle n'existe pas pour un CDI. La SARL doit licencier : convocation à un entretien préalable, entretien, puis lettre de licenciement motivée. Le motif (fin du remplacement) ne peut pas justifier la rupture, car le remplacé n'est plus l'objet du contrat. Le licenciement est donc sans cause réelle et sérieuse.</li><li><b>Droits d'Inès</b> : un <b>préavis d'un mois</b> (ancienneté entre 6 mois et 2 ans, art. L1234-1), sauf dispense. Pas d'<b>indemnité légale de licenciement</b> à 6 mois d'ancienneté, car il faut 8 mois d'ancienneté ininterrompue (art. L1234-9). En revanche, elle peut réclamer des <b>dommages-intérêts</b> pour licenciement sans cause réelle et sérieuse, dans le barème de l'article L1235-3 (qui dépend de son ancienneté et de l'effectif de 12 salariés).</li></ol>"
   }
  ],
- "enrichi": "2026-11-30"
+ "carteMentale": {"centre": "Droit du travail", "branches": [
+  {"titre": "Sources et juges", "items": [
+    {"t": "Ordre des sources : loi, convention, contrat", "sous": ["La règle la plus favorable au salarié s'applique"]},
+    {"t": "Conseil de prud'hommes", "sous": ["Litiges individuels"]},
+    {"t": "Inspection du travail", "sous": []}
+  ]},
+  {"titre": "Formation du contrat", "items": [
+    {"t": "CDI : pas d'écrit obligatoire", "sous": []},
+    {"t": "CDD : écrit, motif, 18 mois max.", "sous": ["Transmis sous 2 jours ouvrables"]},
+    {"t": "Temps partiel : écrit obligatoire", "sous": []},
+    {"t": "Requalification en CDI", "sous": ["CDD irrégulier", "Poursuite après le terme"]}
+  ]},
+  {"titre": "Exécution du contrat", "items": [
+    {"t": "Subordination : ordres et contrôle", "sous": []},
+    {"t": "Modification : accord du salarié", "sous": []},
+    {"t": "Sanctions : pas d'amende ni retenue", "sous": []},
+    {"t": "Heures sup : 8 h à +25 %", "sous": ["Puis +50 %"]}
+  ]},
+  {"titre": "Rupture du contrat", "items": [
+    {"t": "Faute grave : pas d'indemnité légale", "sous": []},
+    {"t": "Licenciement : procédure et motif", "sous": ["Cause réelle et sérieuse"]},
+    {"t": "Protection : grossesse, maladie, élus", "sous": []},
+    {"t": "Préavis : 1 mois (ancienneté 6 mois à 2 ans)", "sous": []}
+  ]}
+ ]},
+ "enrichi": "2026-12-06"
 }
