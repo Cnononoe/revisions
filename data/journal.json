@@ -808,5 +808,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "Les techniques de paiement international (ci-operations) : 0 correction, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Le bilan fonctionnel (fin-s3) : 1 série (Niveau difficile), 1 sujet de redaction (bilan de Tournesol SA)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Analyse financière : exercices corrigés (fin-s3) : 1 série (Mini cas pratiques), 1 sujet de redaction (exercice 8, Lune SAS)"
  }
 ]
