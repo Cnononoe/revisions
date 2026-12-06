@@ -4,7 +4,7 @@
  "titre": "Business English : accounting and finance",
  "source": "reference",
  "createdAt": "2026-11-29",
- "enrichi": "2026-12-02",
+ "enrichi": "2026-12-06",
  "relu": "2026-12-01",
  "resume": "Vocabulaire comptable et financier, états financiers en anglais et e-mails professionnels.",
  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -101,6 +101,18 @@
    {"q": "Le present perfect s'emploie avec « yesterday ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Avec un moment précis passé (yesterday), on utilise le past simple, jamais le present perfect."},
    {"q": "« Overdraft » désigne un découvert bancaire.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Overdraft = découvert ; c'est un crédit à court terme sur le compte bancaire."},
    {"q": "Une « credit note » est émise par le client pour payer sa facture.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La credit note (avoir) est émise par le fournisseur au client, pour réduire ou annuler une facture."}
+  ]},
+  {"titre": "Traduction en contexte", "questions": [
+   {"q": "Traduisez : « Le bénéfice d'exploitation a diminué de 3 %. »", "options": ["Operating profit fell by 3 %.", "Operating profit fell to 3 %.", "Operating profit fell from 3 %.", "Operating profit fell of 3 %."], "bonne": 0, "explication": "Fall by + écart (3 %) ; « to » introduit le résultat, « from » le point de départ."},
+   {"q": "Traduisez : « Nous avons reçu votre paiement hier. »", "options": ["We have received your payment yesterday.", "We received your payment yesterday.", "We receive your payment yesterday.", "We are receiving your payment yesterday."], "bonne": 1, "explication": "Un moment précis passé (yesterday) impose le past simple, jamais le present perfect."},
+   {"q": "Traduisez : « Le chiffre d'affaires est resté stable à 5 millions d'euros. »", "options": ["Turnover remained stable at €5 million.", "Turnover remained stable to €5 million.", "Turnover stayed stable by €5 million.", "Turnover remained stable from €5 million."], "bonne": 0, "explication": "Remain stable + at pour une valeur ; « by » ne sert qu'à marquer un écart."},
+   {"q": "Traduisez : « Veuillez trouver ci-joint notre relevé. »", "options": ["Please find attached our statement.", "Please find in attachment our statement.", "Please attach our statement you.", "We attach you our statement."], "bonne": 0, "explication": "Formule standard : Please find attached… (pas de « in attachment »)."},
+   {"q": "Traduisez : « Je vous serais reconnaissant de bien vouloir confirmer la date. »", "options": ["I would be grateful if you could confirm the date.", "I am grateful if you confirm the date.", "I would be thankful that you confirm the date.", "Grateful if you can confirm the date."], "bonne": 0, "explication": "Formule de politesse : I would be grateful if you could… (modal could pour la politesse)."},
+   {"q": "Traduisez : « Nous ne sommes malheureusement pas en mesure de livrer avant juin. »", "options": ["Unfortunately, we are unable to deliver before June.", "We are not agree to deliver before June.", "We don't can deliver before June.", "Sorry, no delivery in June."], "bonne": 0, "explication": "Unfortunately, we are unable to… est la formule polie pour refuser."},
+   {"q": "Quelle est la traduction de « bilan » ?", "options": ["Balance", "Budget", "Balance sheet", "Trial balance"], "bonne": 2, "explication": "Le bilan se dit balance sheet ; la trial balance est la balance de vérification, et balance seul désigne le solde."},
+   {"q": "Quelle est la traduction de « créances douteuses » ?", "options": ["Bad debts", "Doubtful debts", "Trade payables", "Overdue loans"], "bonne": 1, "explication": "Doubtful debts = créances douteuses ; bad debts = créances irrécouvrables, passées en perte."},
+   {"q": "Quelle est la traduction de « capital social » ?", "options": ["Social capital", "Share capital", "Capital gains", "Equity loan"], "bonne": 1, "explication": "Share capital = capital social. « Social capital » est un faux ami qui désigne le capital social au sens sociologique."},
+   {"q": "Quelle est la traduction de « impôt sur les sociétés » au Royaume-Uni ?", "options": ["Income tax", "Corporation tax", "VAT", "Company tax levy"], "bonne": 1, "explication": "Au Royaume-Uni : corporation tax (aux États-Unis : corporate income tax)."}
   ]}
  ],
  "carteMentale": {"centre": "Business English : accounting and finance", "branches": [
@@ -157,6 +169,12 @@
    "enonce": "You are the financial controller of **Cerisier Foods SAS**, a French food exporter. On **3 March 2026**, your supplier **Alpine Packaging Ltd** (contact: **Mr Tom Hughes**) issued invoice no. **TP-318** for **£4,800**, with payment due in 30 days (**2 April 2026**). Your company paid **£2,000** on **10 April 2026**; the balance of **£2,800** is still unpaid.\n\nWrite a formal e-mail to Mr Hughes (about 120 words):\n1. Write a precise subject line.\n2. Give the facts (invoice, dates, amounts).\n3. Ask for payment within 10 days and offer to check the invoice with him.\n4. Close and sign the e-mail formally.",
    "attendus": ["Objet précis avec référence et montant", "Formule d'appel avec Mr Hughes", "Faits datés : échéance 2 avril, paiement partiel le 10 avril, solde de £2,800", "Demande de paiement sous 10 jours, proposition de vérification", "Clôture formelle : Yours sincerely"],
    "corrige": "**Subject:** Invoice TP-318 – outstanding balance of £2,800\n\nDear Mr Hughes,\n\nI am writing about invoice no. TP-318, issued on 3 March 2026 for £4,800. We received your payment of £2,000 on 10 April 2026, but the balance of £2,800 was due on 2 April 2026 and remains unpaid.\n\nCould you please arrange the transfer within the next 10 days? If you have any question regarding the invoice, I would be happy to check it with you.\n\nThank you for your understanding. I look forward to hearing from you.\n\nYours sincerely,\n\nFinancial Controller, Cerisier Foods SAS"
+  },
+  {
+   "titre": "Writing a request for an increase in an overdraft facility",
+   "enonce": "You are the financial controller of **Atelier Lumière SAS**, a London-based furniture maker. Your bank is **Northbank plc** and your relationship manager is **Ms Diane Okafor**. Your overdraft facility is **£50,000**. Each spring, a seasonal rise in inventories requires a temporary increase of your overdraft. Turnover rose by **12 %** in 2026, and you have always repaid previous overdrafts on time.\n\nWrite a formal e-mail (about 100 words) to Ms Okafor:\n1. Write a precise subject line with the account reference.\n2. Request an increase from **£50,000** to **£75,000** from **1 March to 31 August 2027**.\n3. Justify the request with facts and ask for a decision **before 15 February 2027**.\n4. Close and sign the e-mail formally.",
+   "attendus": ["Objet précis avec référence du compte", "Formule d'appel avec Ms Okafor", "Montants et dates exacts : £50,000 → £75,000 ; 1 mars – 31 août 2027", "Justification : pic saisonnier des stocks, historique de remboursement, croissance de 12 %", "Demande de réponse avant le 15 février 2027", "Clôture formelle : Yours sincerely"],
+   "corrige": "**Subject:** Request for an increase in overdraft facility – account ref. AL-4471\n\nDear Ms Okafor,\n\nI am writing to request an increase of our overdraft facility from £50,000 to £75,000 for a period of six months, from 1 March to 31 August 2027. This temporary increase would cover the seasonal rise in our inventories, which usually peaks in February.\n\nOur turnover rose by 12 % in 2026, and we have always repaid our previous overdrafts on time. I would be grateful if you could let me know your decision before 15 February 2027.\n\nPlease do not hesitate to contact me if you need any further information.\n\nYours sincerely,\n\nFinancial Controller, Atelier Lumière SAS"
   }
  ]
 }

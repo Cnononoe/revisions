@@ -858,5 +858,15 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Croissance et fluctuations économiques (Éco S3) : +1 série « Vrai ou faux justifié (10 questions) », +1 exercice chiffré complet (Valdérie : trois optiques, déflateur, multiplicateur)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Les coûts complets (CDG S3) : +1 série « Vrai ou faux justifiés (10 questions) », +1 exercice chiffré complet (Confiserie Morvan : répartition, UO, CUMP, production, résultat analytique)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Business English : accounting and finance (Ang S3) : +1 série « Traduction en contexte (10 questions) », +1 sujet de rédaction (demande de hausse de découvert bancaire)"
  }
 ]
