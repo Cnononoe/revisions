@@ -843,5 +843,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière S3) : +1 série « Niveau examen (n° 5) », +1 exercice chiffré complet (SIG, CAF et autofinancement de la SAS Delorme)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "Le choix des investissements (Finance S4) : 1 correction (DR actualisé ≥ DR simple), 0 point à vérifier ; tous les calculs refaits"
  }
 ]
