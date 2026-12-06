@@ -873,5 +873,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "La prospection à l'international : 0 correction (tous les calculs refaits et justes), 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Business English : corporate and financial communication (Ang S4) : +1 série « Niveau difficile (n° 1) », +1 sujet de rédaction (oral sur l'écart budgétaire du Q3, Delta Packaging)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "L'audit légal et le commissaire aux comptes (Audit S4) : +1 série « Niveau difficile (n° 1) », +1 cas pratique chiffré (seuil de signification et opinion, SA Carrère)"
  }
 ]

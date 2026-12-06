@@ -4,7 +4,7 @@
   "titre": "Business English : corporate and financial communication",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": "2026-12-02",
+  "enrichi": "2026-12-06",
   "relu": "2026-12-04",
   "resume": "Présenter des résultats, décrire des tendances, conduire et suivre une réunion, rédiger un reporting et un e-mail financier en anglais.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -108,6 +108,21 @@
         {"q": "« To level off » signifie se stabiliser après une évolution. Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Vrai : to level off (ou to plateau) = se stabiliser."},
         {"q": "Pour une date précise passée, on emploie le present perfect : « Sales have increased in 2025 ». Vrai ou faux ?", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Faux : un fait daté se met au prétérit : Sales increased in 2025."}
       ]
+    },
+    {
+      "titre": "Niveau difficile (n° 1)",
+      "questions": [
+        {"q": "The company's turnover fell ___ 4 % ___ €8.2 million. Choisissez les prépositions correctes :", "options": ["by … to", "to … by", "of … at", "from … by"], "bonne": 0, "explication": "By + écart (baisse de 4 %) ; to + niveau atteint (8,2 M€)."},
+        {"q": "Which sentence is correct?", "options": ["Sales have risen since 2024.", "Sales have risen in 2024.", "Sales risen since 2024.", "Sales has risen since 2024."], "bonne": 0, "explication": "Since + point de départ : present perfect (have risen). Avec une date précise close (in 2024), on emploie le prétérit : sales rose in 2024."},
+        {"q": "« Gearing » désigne dans un rapport financier :", "options": ["Le taux de marge brute", "Le ratio d'endettement (dette rapportée aux capitaux propres)", "Le rythme de production", "Le délai moyen de paiement clients"], "bonne": 1, "explication": "Gearing = endettement (dette / capitaux propres) : le sigle à retenir est debt / gearing, pas la marge."},
+        {"q": "Quel sigle désigne le bénéfice par action ?", "options": ["EBIT", "EPS", "CFO", "YTD"], "bonne": 1, "explication": "EPS = earnings per share. EBIT = résultat d'exploitation ; CFO = directeur financier ; YTD = depuis le début de l'année."},
+        {"q": "« Overheads » désigne :", "options": ["Les heures supplémentaires", "Les frais généraux", "Les charges directes de production", "Les réserves de change"], "bonne": 1, "explication": "Overheads = frais généraux (charges indirectes). Les charges directes ne sont pas des overheads."},
+        {"q": "Dans un rapport, « results were in line with forecasts » signifie :", "options": ["Les résultats ont dépassé les prévisions", "Les résultats étaient conformes aux prévisions", "Les résultats étaient inférieurs aux prévisions", "Les résultats n'ont pas été publiés"], "bonne": 1, "explication": "In line with = conforme à, en accord avec. Above / below expectations = au-dessus / en dessous des attentes."},
+        {"q": "« The figures were below expectations » se traduit par :", "options": ["Les chiffres étaient décevants, sous les attentes", "Les chiffres dépassaient les attentes", "Les chiffres étaient inconnus", "Les chiffres étaient exacts"], "bonne": 0, "explication": "Below expectations = en dessous des attentes, donc résultats décevants."},
+        {"q": "Pour conclure une réunion, quelle formule convient ?", "options": ["Let's wrap up here.", "Let's get started.", "Shall we stick to the agenda?", "I think you are wrong."], "bonne": 0, "explication": "To wrap up = conclure. « Let's get started » sert à ouvrir la réunion."},
+        {"q": "« If the company ___ costs, margins would improve. » Quelle forme complète la phrase (type 2) ?", "options": ["will cut", "would cut", "cut", "had cut"], "bonne": 2, "explication": "Type 2 (hypothèse irréelle) : If + prétérit (cut), would + base verbale dans la principale. « Will cut » relève du type 1 et ne convient pas ici."},
+        {"q": "« Two and a half million » s'écrit en chiffres :", "options": ["2 500 000", "250 000", "2 050 000", "25 000 000"], "bonne": 0, "explication": "Two and a half million = 2,5 million = 2 500 000 ; à l'oral, « a half » vaut 0,5 et « million » 10⁶."}
+      ]
     }
   ],
   "cartes": [
@@ -167,6 +182,12 @@
       "enonce": "You work in the sales department of **Delta Packaging**. Here are the quarterly turnover figures for 2026 (in € million):\n\n| | Q1 | Q2 | Q3 | Q4 |\n|---|---|---|---|---|\n| Turnover | 2.4 | 2.9 | 2.7 | 3.5 |\n\nWrite a **paragraph of 90 to 120 words** for the annual report. Describe the trend quarter by quarter, give the full-year turnover, use the correct prepositions (*by, to, from … to*), and end with one forecast for 2027 (*we expect…*).",
       "attendus": ["Hausse de Q1 à Q2 : +0,5 M€ (à 2,9)", "Baisse légère en Q3 (2,7)", "Forte hausse en Q4 (+0,8 M€, environ +30 %)", "Total annuel : 11,5 M€", "Prépositions correctes et prévision (we expect)"],
       "corrige": "Sales started the year at €2.4 million in Q1 and rose by €0.5 million in Q2, to reach €2.9 million. They then fell slightly to €2.7 million in Q3, before climbing sharply to €3.5 million in Q4, an increase of about 30 % over the quarter. Overall, turnover reached €11.5 million for the year. The strong fourth quarter was driven by seasonal demand at year end. We expect quarterly sales to remain above €3 million in 2027.\n\nContrôles : 2,4 + 2,9 + 2,7 + 3,5 = 11,5 ; 0,8 / 2,7 ≈ 30 % ; 0,5 / 2,4 ≈ 21 %."
+    },
+    {
+      "titre": "Writing 5: oral script for a budget variance (Q3 results)",
+      "enonce": "You are presenting the Q3 results of **Delta Packaging** to the board. Figures (in € million):\n\n| | Budget | Actual |\n|---|---|---|\n| Turnover | 11.0 | 10.6 |\n| Net profit | 1.8 | 1.5 |\n\nThe gap is mainly due to higher raw material prices. Write an **oral script of 120 to 150 words** with: an opening, the purpose, the key figures (use *by, to, from … to, below budget*), the cause (*due to*), a forecast (*we expect…*), and a closing with questions.",
+      "attendus": ["Opening et purpose", "Turnover : 0,4 M€ sous budget (environ 4 %)", "Net profit : 0,3 M€ sous budget (environ 17 %)", "Cause avec due to", "Forecast avec we expect et conclusion avec to sum up"],
+      "corrige": "*Good morning everyone. Thank you for joining us. Today I would like to present our Q3 results.*\n\n*As you can see on this slide, turnover came in at €10.6 million, €0.4 million below budget, which is a decline of about 4 %. Net profit reached €1.5 million, against a budget of €1.8 million, that is €0.3 million or roughly 17 % below forecast.*\n\n*This is mainly due to higher raw material prices, which compressed our gross margin. We expect the fourth quarter to be more favourable, and we are on track to recover part of the gap by year end, subject to market conditions.*\n\n*To sum up, the quarter was below expectations, and our priority is to protect margins. I'd be happy to take any questions.*\n\nContrôles : 11,0 − 10,6 = 0,4 ; 0,4 / 11,0 ≈ 3,6 % (≈ 4 %) ; 1,8 − 1,5 = 0,3 ; 0,3 / 1,8 ≈ 16,7 % (≈ 17 %)."
     }
   ]
 }
