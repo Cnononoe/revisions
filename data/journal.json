@@ -883,5 +883,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "L'audit légal et le commissaire aux comptes (Audit S4) : +1 série « Niveau difficile (n° 1) », +1 cas pratique chiffré (seuil de signification et opinion, SA Carrère)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "Le transport et la logistique internationale : 0 correction (calculs de fret, prime et plafonds refaits et justes), 1 point à vérifier (plafonds DTS et tarifs indicatifs, déjà signalé)"
  }
 ]
