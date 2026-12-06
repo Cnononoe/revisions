@@ -868,5 +868,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Business English : accounting and finance (Ang S3) : +1 série « Traduction en contexte (10 questions) », +1 sujet de rédaction (demande de hausse de découvert bancaire)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "La prospection à l'international : 0 correction (tous les calculs refaits et justes), 1 point à vérifier"
  }
 ]
