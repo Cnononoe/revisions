@@ -798,5 +798,10 @@
   "date": "2026-12-06",
   "action": "enrichi",
   "detail": "Les autres impôts de l'entreprise (Fiscalité des entreprises S4) : +1 série « Vrai ou faux justifiés », +1 exercice chiffré complet (taxes sur salaires, SAS Océane Services)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "relu",
+  "detail": "Management et stratégie de l'entreprise (ci-cejm) : 3 corrections, 0 point à vérifier"
  }
 ]
