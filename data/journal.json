@@ -918,5 +918,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "Les risques à l'international et le risque de change (CI) : 1 correction, 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "La gestion budgétaire (CDG S4) : +1 série « Niveau examen » (10 questions), +1 exercice chiffré complet (budget flexible et écarts, Ateliers Roux)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "La TVA : principes et champ d'application (Fisca S3) : +1 série « Vrai ou faux justifiés » (10 questions), +1 exercice chiffré complet (déclaration CA3 avec AIC et crédit de TVA, SARL Morin)"
  }
 ]
