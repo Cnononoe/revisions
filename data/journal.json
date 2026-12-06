@@ -903,5 +903,15 @@
   "date": "2026-12-06",
   "action": "relu",
   "detail": "La TVA dans les échanges internationaux : 1 correction, 0 point à vérifier (2 déjà signalés)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "La méthode ABC (CDG S3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (centres et ABC, Fabrique Lumen SAS)"
+ },
+ {
+  "date": "2026-12-06",
+  "action": "enrichi",
+  "detail": "Les amortissements (Compta S3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (camion frigorifique, cession, Transports Rivage SAS)"
  }
 ]
