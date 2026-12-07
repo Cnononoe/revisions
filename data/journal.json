@@ -973,5 +973,10 @@
   "date": "2026-12-07",
   "action": "relu",
   "detail": "Le marketing international (CI Développement) : 1 correction (énoncé de la question sur la cascade des marges), 0 point à vérifier ; calculs refaits et justes"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "relu",
+  "detail": "Le contrôle interne (Audit S4) : 0 correction, 0 point à vérifier ; AMF, COSO, calculs (risque résiduel, écart d'inventaire 1 700 € = 3,5 %) contrôlés"
  }
 ]
