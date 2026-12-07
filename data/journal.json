@@ -943,5 +943,15 @@
   "date": "2026-12-07",
   "action": "enrichi",
   "detail": "Cessions d'immobilisations et emprunts (Compta S3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (cession d'une presse et emprunt, Lumen Plast SA)"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "enrichi",
+  "detail": "Les Incoterms 2020 (CI Opérations) : +1 série « Niveau examen (n° 1) » (10 questions), +1 exercice chiffré complet (Ateliers Dumont, conteneur, CPT/CIP)"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "enrichi",
+  "detail": "La TVA : déductions et déclarations (Fisca S3) : +1 série « Niveau examen (n° 1) » (10 questions), +1 exercice chiffré complet (Boulangerie Moreau, acomptes et solde du réel simplifié)"
  }
 ]
