@@ -5,6 +5,7 @@
   "source": "reference",
   "createdAt": "2026-11-30",
   "enrichi": "2026-12-05",
+  "relu": "2026-12-07",
   "resume": "Standardisation ou adaptation du marketing mix (produit, prix, distribution, communication), positionnement, marque à l'international et exemples de PME exportatrices.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -66,7 +67,7 @@
       {"q": "Un produit coûte 50 € de revient et la marge cible est de 20 % du prix de vente. Prix de vente ?", "options": ["60,00 €", "62,50 €", "70,00 €", "55,00 €"], "bonne": 1, "explication": "Marge sur prix de vente : 50 / 0,80 = 62,50 €. Piège : 50 × 1,2 = 60 € (marge sur coût)."},
       {"q": "Le marquage CE concerne :", "options": ["Tous les pays du monde", "L'accès au marché de l'Espace économique européen", "Uniquement la France", "Les services uniquement"], "bonne": 1, "explication": "Il atteste la conformité aux exigences européennes pour certains produits."},
       {"q": "Une traduction littérale d'un slogan est :", "options": ["Toujours suffisante", "Un risque de contresens", "Obligatoire", "Interdite par l'OMC"], "bonne": 1, "explication": "Elle peut déformer le sens ou choquer : il faut adapter et valider localement."},
-      {"q": "Un distributeur exclusif en cascade fait payer trop cher le consommateur. Quel phénomène ?", "options": ["Effet de cascade des marges", "Dumping", "Embargo", "Contingentement"], "bonne": 0, "explication": "Chaque intermédiaire ajoute sa marge, ce qui renchérit le prix final."},
+      {"q": "Plusieurs intermédiaires ajoutent chacun leur marge, ce qui renchérit le prix final payé par le consommateur. Quel phénomène ?", "options": ["Effet de cascade des marges", "Dumping", "Embargo", "Contingentement"], "bonne": 0, "explication": "Chaque intermédiaire ajoute sa marge, ce qui renchérit le prix final."},
       {"q": "Sur une carte perceptuelle, on représente :", "options": ["Le chiffre d'affaires par pays", "Deux axes de perception (ex. prix / qualité)", "Les routes de transport", "Les droits de douane"], "bonne": 1, "explication": "Elle positionne les marques selon deux critères de perception."},
       {"q": "Le marché choisi doit être évalué sur :", "options": ["La seule taille", "Taille, croissance, accessibilité et risque", "Le seul prix", "La couleur du drapeau"], "bonne": 1, "explication": "Plusieurs critères combinés : taille, croissance, accessibilité, risque."},
       {"q": "Quel élément fait varier le prix export d'un pays à l'autre ?", "options": ["Incoterm, douane, marges, change", "Uniquement la langue", "Le nombre de salariés", "Le logo"], "bonne": 0, "explication": "Incoterm, droits de douane, marges des intermédiaires et change jouent tous."},

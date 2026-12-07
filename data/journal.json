@@ -968,5 +968,10 @@
   "date": "2026-12-07",
   "action": "relu",
   "detail": "Le résultat fiscal approfondi (Fisca S4) : 0 correction, 3 points à vérifier"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "relu",
+  "detail": "Le marketing international (CI Développement) : 1 correction (énoncé de la question sur la cascade des marges), 0 point à vérifier ; calculs refaits et justes"
  }
 ]
