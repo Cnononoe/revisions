@@ -983,5 +983,10 @@
   "date": "2026-12-07",
   "action": "relu",
   "detail": "La négociation commerciale internationale (CI Relation) : 2 corrections (Maroc non partie à la CVIM ; Norvège partie), 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "relu",
+  "detail": "Les autres impôts de l'entreprise (Fiscalité S4) : 2 corrections (compte de contrepartie CFE/CVAE ; FNAL et PEEC sous 50 salariés), 4 points à vérifier conservés ; calculs refaits et justes"
  }
 ]
