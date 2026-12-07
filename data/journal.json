@@ -953,5 +953,15 @@
   "date": "2026-12-07",
   "action": "enrichi",
   "detail": "La TVA : déductions et déclarations (Fisca S3) : +1 série « Niveau examen (n° 1) » (10 questions), +1 exercice chiffré complet (Boulangerie Moreau, acomptes et solde du réel simplifié)"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "enrichi",
+  "detail": "Le résultat fiscal approfondi (Fisca S4) : +1 série « Niveau examen (n° 1) » (10 questions), +1 exercice chiffré complet (SAS Delorme Logistique, IS et solde)"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "enrichi",
+  "detail": "Le contrat (CI CEJM) : +1 série « Niveau examen (n° 1) » (10 questions), +1 cas pratique (Menuiserie Ferrand, clause résolutoire et force majeure)"
  }
 ]
