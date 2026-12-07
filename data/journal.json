@@ -963,5 +963,10 @@
   "date": "2026-12-07",
   "action": "enrichi",
   "detail": "Le contrat (CI CEJM) : +1 série « Niveau examen (n° 1) » (10 questions), +1 cas pratique (Menuiserie Ferrand, clause résolutoire et force majeure)"
+ },
+ {
+  "date": "2026-12-07",
+  "action": "relu",
+  "detail": "Le résultat fiscal approfondi (Fisca S4) : 0 correction, 3 points à vérifier"
  }
 ]
