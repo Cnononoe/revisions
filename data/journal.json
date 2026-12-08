@@ -988,5 +988,15 @@
   "date": "2026-12-07",
   "action": "relu",
   "detail": "Les autres impôts de l'entreprise (Fiscalité S4) : 2 corrections (compte de contrepartie CFE/CVAE ; FNAL et PEEC sous 50 salariés), 4 points à vérifier conservés ; calculs refaits et justes"
+ },
+ {
+  "date": "2026-12-08",
+  "action": "enrichi",
+  "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle (ci-cg) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 sujet de synthèse (consommation locale, tableau, plan, introduction)"
+ },
+ {
+  "date": "2026-12-08",
+  "action": "enrichi",
+  "detail": "L'entreprise et son marché, la concurrence (ci-cejm) : +1 série « Niveau difficile (n° 1) » (10 questions, calculs HHI, équilibre, élasticité, amendes), +1 cas pratique (prix prédateur, Rapido Express)"
  }
 ]
