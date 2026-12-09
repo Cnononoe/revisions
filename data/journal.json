@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-11-29",
-  "action": "création",
-  "detail": "Site créé avec le cours de droit (sociétés et travail)."
- },
- {
-  "date": "2026-11-29",
-  "action": "nouveau cours",
-  "detail": "Les coûts complets (Contrôle de gestion) : 7 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-29",
-  "action": "nouveau cours",
-  "detail": "Business English : accounting and finance (Anglais) : 7 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-29",
   "action": "demande",
   "detail": "Les sociétés (Droit des sociétés) : nouvelle série « Les essentiels (n° 2) », 10 questions"
  },
@@ -1008,5 +993,10 @@
   "date": "2026-12-08",
   "action": "enrichi",
   "detail": "Les modes de présence à l'étranger (ci-developpement) : +1 série « Niveau examen (difficile) » (10 questions, commission, seuil agent-filiale, franchise), +1 cas pratique chiffré (Cosmétiques Azur, agent ou distributeur)"
+ },
+ {
+  "date": "2026-12-09",
+  "action": "relu",
+  "detail": "Les modes de financement : 0 correction, 0 point à vérifier (tous les calculs refaits)"
  }
 ]
