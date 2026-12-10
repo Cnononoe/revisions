@@ -5,6 +5,7 @@
   "source": "reference",
   "createdAt": "2026-12-01",
   "enrichi": "2026-12-05",
+  "relu": "2026-12-10",
   "resume": "Construction du plan de financement, équilibre emplois-ressources, financement complémentaire et budget de trésorerie prévisionnel.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
   "chapitres": [
@@ -91,7 +92,7 @@
       {"q": "Trésorerie initiale de 8 000 € et solde annuel de − 12 000 €. Quelle est la trésorerie finale ?", "options": ["20 000 €", "4 000 €", "− 4 000 €", "− 20 000 €"], "bonne": 2, "explication": "8 000 − 12 000 = − 4 000 € : un découvert à couvrir par un financement court terme ou un ajustement du plan."},
       {"q": "Un plan affiche un solde annuel positif de 15 000 € et pourtant une trésorerie finale négative. Comment est-ce possible ?", "options": ["C'est impossible", "La trésorerie initiale était inférieure à − 15 000 €", "Le solde est toujours égal à la trésorerie finale", "Il y a forcément une erreur de signe sur la CAF"], "bonne": 1, "explication": "Trésorerie finale = trésorerie initiale + solde. Si la trésorerie initiale est inférieure à − 15 000 €, un solde de + 15 000 € ne suffit pas à la rendre positive."},
       {"q": "Vrai ou faux : une baisse des délais de paiement clients libère de la trésorerie et figure en ressource dans le plan.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Une baisse du BFR est une ressource (elle libère de la trésorerie) ; une hausse du BFR est un emploi."},
-      {"q": "Un emprunt est remboursé cette année : 40 000 € de capital et 3 000 € d'intérêts payés. Quel emploi figure dans le plan ?", "options": ["40 000 €", "43 000 €", "37 000 €", "3 000 €"], "bonne": 2, "explication": "Seul le capital remboursé (37 000 €) est un emploi du plan ; les intérêts sont déjà déduits dans la CAF."},
+      {"q": "Un emprunt est remboursé cette année : 40 000 € de capital et 3 000 € d'intérêts payés. Quel emploi figure dans le plan ?", "options": ["40 000 €", "43 000 €", "37 000 €", "3 000 €"], "bonne": 0, "explication": "Seul le capital remboursé (40 000 €) est un emploi du plan ; les 3 000 € d'intérêts sont déjà déduits dans la CAF."},
       {"q": "Un investissement de 200 000 € est financé à 60 % par emprunt et 40 % par capital. Quel est le montant de l'emprunt ?", "options": ["80 000 €", "100 000 €", "120 000 €", "160 000 €"], "bonne": 2, "explication": "60 % × 200 000 = 120 000 € d'emprunt ; le capital apporté est de 80 000 €."},
       {"q": "CAF de 45 000 € et annuité de remboursement de 12 000 €. Quelle est la couverture de l'annuité ?", "options": ["0,27", "3,00", "3,75", "1,33"], "bonne": 2, "explication": "CAF / annuité = 45 000 / 12 000 = 3,75 : supérieure à 1, l'annuité est largement couverte."},
       {"q": "Trésorerie initiale de 10 000 € ; soldes : année 1 + 5 000 €, année 2 − 18 000 €, année 3 + 9 000 €. Seuil de sécurité : 4 000 €. Première année où la trésorerie passe sous le seuil ?", "options": ["Année 1", "Année 2", "Année 3", "Aucune"], "bonne": 1, "explication": "Année 1 : 15 000 € ; année 2 : 15 000 − 18 000 = − 3 000 € (sous le seuil de 4 000 €) ; année 3 : 6 000 €. La première année est l'année 2."}

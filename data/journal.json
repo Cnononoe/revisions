@@ -998,5 +998,10 @@
   "date": "2026-12-09",
   "action": "relu",
   "detail": "La constitution des sociétés : 1 correction (question sur le commissaire aux apports : apports incohérents avec le capital), 0 point à vérifier"
+ },
+ {
+  "date": "2026-12-10",
+  "action": "relu",
+  "detail": "Le plan de financement : 1 correction (question sur l'emploi lié au remboursement d'emprunt : capital de 40 000 € et non 37 000 €), 0 point à vérifier"
  }
 ]
