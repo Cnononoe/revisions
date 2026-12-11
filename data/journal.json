@@ -998,5 +998,10 @@
   "date": "2026-12-10",
   "action": "enrichi",
   "detail": "La veille et l'étude de marché international : série « Niveau difficile » (10 questions) et exercice 5 (choix de marché et robustesse) ; La prospection à l'international : série « Niveau difficile » (10 questions) et exercice chiffré (comparaison de deux actions)"
+ },
+ {
+  "date": "2026-12-11",
+  "action": "relu",
+  "detail": "Anglais commercial international : 1 correction (explication de « sensible »), 0 point à vérifier"
  }
 ]
