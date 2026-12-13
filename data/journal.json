@@ -1013,5 +1013,15 @@
   "date": "2026-12-12",
   "action": "relu",
   "detail": "L'affectation du résultat : 1 correction (reprise du prélèvement de la réserve légale), 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-13",
+  "action": "enrichi",
+  "detail": "Le dédouanement et la réglementation douanière (ci-operations) : +1 série « Niveau examen » (10 questions), +1 exercice chiffré complet (lampes Lumi'Deco, valeur en douane, TVA et coût de revient)"
+ },
+ {
+  "date": "2026-12-13",
+  "action": "enrichi",
+  "detail": "L'offre commerciale et le prix à l'export (ci-developpement) : +1 série « Niveau examen » (10 questions), +1 exercice chiffré complet (prix DDP d'une machine pour le Sénégal, Soudex)"
  }
 ]
