@@ -1,45 +1,5 @@
 [
  {
-  "date": "2026-11-29",
-  "action": "nouveau cours",
-  "detail": "La méthode ABC (Contrôle de gestion) : 6 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-29",
-  "action": "demande",
-  "detail": "Droit du travail (Environnement juridique) : nouvelle série « Mini cas pratiques (n° 1) », 10 questions"
- },
- {
-  "date": "2026-11-29",
-  "action": "demande",
-  "detail": "Droit des sociétés (Droit des sociétés) : nouvelle série « Mini cas pratiques (n° 1) », 10 questions"
- },
- {
-  "date": "2026-11-29",
-  "action": "correction",
-  "detail": "Droit du travail : signalement vérifié (série 1, question 1), réponse « lien de subordination » confirmée, explication précisée"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Les amortissements (Comptabilité approfondie) : 6 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Dépréciations et provisions (Comptabilité approfondie) : 6 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Les régularisations de fin d'exercice (Comptabilité approfondie) : 6 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Cessions d'immobilisations et emprunts (Comptabilité approfondie) : 6 chapitres, 30 questions"
- },
- {
   "date": "2026-11-30",
   "action": "nouveau cours",
   "detail": "Croissance et fluctuations économiques (Économie) : 5 chapitres, 30 questions"
@@ -1028,5 +988,15 @@
   "date": "2026-12-14",
   "action": "relu",
   "detail": "Les augmentations de capital : 0 corrections, 1 point à vérifier"
+ },
+ {
+  "date": "2026-12-14",
+  "action": "enrichi",
+  "detail": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement (fisca-s3) : +1 série « Vrai ou faux (n° 1) » (10 questions), +1 exercice chiffré complet (SA TOURNESOL, non PME)"
+ },
+ {
+  "date": "2026-12-14",
+  "action": "enrichi",
+  "detail": "Le choix des investissements (fin-s4) : +1 série « Niveau examen (difficile) » (10 questions), +1 exercice chiffré complet (extension d'atelier : CMPC, VAN, TRI, délai de récupération)"
  }
 ]
