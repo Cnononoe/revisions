@@ -5,8 +5,9 @@
   "source": "reference",
   "createdAt": "2026-12-01",
   "enrichi": "2026-12-05",
+  "relu": "2026-12-14",
   "resume": "Apports nouveaux (numéraire, nature, créances), prime d'émission, droit préférentiel de souscription, incorporation de réserves et écritures comptables.",
-  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
+  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours.", "[À vérifier] Seuils de dispense du commissaire aux apports (30 000 € par apport, moitié du capital) : ils dépendent de la forme de société (SARL, SA, SAS) ; confirme avec ton cours."],
   "chapitres": [
     {
       "titre": "1. Les modalités d'une augmentation de capital",

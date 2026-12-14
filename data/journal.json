@@ -1023,5 +1023,10 @@
   "date": "2026-12-13",
   "action": "enrichi",
   "detail": "L'offre commerciale et le prix à l'export (ci-developpement) : +1 série « Niveau examen » (10 questions), +1 exercice chiffré complet (prix DDP d'une machine pour le Sénégal, Soudex)"
+ },
+ {
+  "date": "2026-12-14",
+  "action": "relu",
+  "detail": "Les augmentations de capital : 0 corrections, 1 point à vérifier"
  }
 ]
