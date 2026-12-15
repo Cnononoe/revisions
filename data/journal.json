@@ -2,11 +2,6 @@
  {
   "date": "2026-11-30",
   "action": "nouveau cours",
-  "detail": "Croissance et fluctuations économiques (Économie) : 5 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
   "detail": "Les politiques économiques (Économie) : 6 chapitres, 30 questions"
  },
  {
@@ -998,5 +993,10 @@
   "date": "2026-12-14",
   "action": "enrichi",
   "detail": "Le choix des investissements (fin-s4) : +1 série « Niveau examen (difficile) » (10 questions), +1 exercice chiffré complet (extension d'atelier : CMPC, VAN, TRI, délai de récupération)"
+ },
+ {
+  "date": "2026-12-15",
+  "action": "relu",
+  "detail": "Le contrôle budgétaire et les écarts : 0 corrections, 0 points à vérifier"
  }
 ]
