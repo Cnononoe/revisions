@@ -4,7 +4,7 @@
   "titre": "Anglais commercial international",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": "2026-12-05",
+  "enrichi": "2026-12-16",
   "relu": "2026-12-11",
   "resume": "Vocabulaire du commerce international (Incoterms, paiement, transport, douane), correspondance commerciale, négociation, téléphone et faux amis.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -108,6 +108,21 @@
         {"q": "« To attend a meeting » signifie « attendre une réunion ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "To attend = assister à ; attendre = to wait for."},
         {"q": "« Eventually » signifie « éventuellement ».", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Eventually = finalement ; éventuellement = possibly."}
       ]
+    },
+    {
+      "titre": "Niveau difficile (n° 1)",
+      "questions": [
+        {"q": "Quelle traduction rend correctement « Nous vous serions reconnaissants de bien vouloir confirmer la date » ?", "options": ["We would be grateful if you could confirm the date.", "We are grateful that you confirm the date.", "We thank you to confirm the date.", "We would be thankful you confirm the date."], "bonne": 0, "explication": "Formule polie : would be grateful if you could + base verbale. Les autres phrases sont des calques ou des fautes de construction."},
+        {"q": "Which sentence is correct ?", "options": ["We sent the invoice last week.", "We have sent the invoice last week.", "We are sending the invoice last week.", "We had sent the invoice since last week."], "bonne": 0, "explication": "Un moment précis du passé (last week) s'emploie avec le prétérit, pas avec le present perfect."},
+        {"q": "Which sentence correctly uses the first conditional ?", "options": ["If you will order 1,000 units, we will give you 5 % off.", "If you order 1,000 units, we will give you 5 % off.", "If you ordered 1,000 units, we will give you 5 % off.", "If you order 1,000 units, we would give you 5 % off."], "bonne": 1, "explication": "First conditional : if + présent simple, will + base verbale. « will » ne se met pas après if."},
+        {"q": "« Outstanding » in a finance email most likely means :", "options": ["en suspens, impayé", "exceptionnel", "en attente de livraison", "remarquable"], "bonne": 0, "explication": "« Outstanding invoices » = factures impayées. Le sens « remarquable » existe, mais ne convient pas ici."},
+        {"q": "« To chase a customer for payment » means :", "options": ["relancer un client pour le paiement", "poursuivre un client en justice", "rencontrer un client", "chasser un client de la liste"], "bonne": 0, "explication": "To chase = relancer. La poursuite judiciaire se dit « to sue »."},
+        {"q": "Which term means « fret aérien » ?", "options": ["air freight", "airfare", "air mail", "airport fee"], "bonne": 0, "explication": "Air freight = fret aérien. Airfare = prix d'un billet d'avion ; air mail = courrier aérien."},
+        {"q": "A « bulk shipment » is :", "options": ["une cargaison en vrac", "un envoi groupé en petits colis", "une commande urgente", "un échantillon gratuit"], "bonne": 0, "explication": "Bulk = en vrac : marchandises transportées sans conditionnement individuel, en grande quantité."},
+        {"q": "Which of these is NOT a payment term ?", "options": ["Net 30 days", "Cash on delivery", "2/10 net 30", "FOB Le Havre"], "bonne": 3, "explication": "FOB est un Incoterm qui fixe le transfert des frais et des risques, pas une modalité de paiement."},
+        {"q": "« Within the next fortnight » means :", "options": ["dans deux semaines", "dans la semaine", "dans deux mois", "dans quatorze mois"], "bonne": 0, "explication": "A fortnight = deux semaines, soit 14 jours."},
+        {"q": "Complete : « Please find ___ our revised price list. »", "options": ["attached", "attaching", "attache", "attach it"], "bonne": 0, "explication": "« Please find attached » est la formule usuelle pour joindre un document à un e-mail."}
+      ]
     }
   ],
   "cartes": [
@@ -167,6 +182,12 @@
       "enonce": "**GreenSkin Ltd** (Manchester) répond à la demande de renseignements de **Biovia** (voir le sujet précédent). Rédigez en anglais l'offre de GreenSkin (environ 120 mots).\n\n**Conditions à reprendre**\n- prix : **EUR 18.50** par pot, **FCA Manchester** ;\n- quantité minimale pour ce prix : **1 000 pots** ;\n- paiement : **30 %** à la commande, solde par **crédit documentaire irrévocable** ;\n- délai de livraison : **trois semaines** ;\n- offre valable **jusqu'au 30 juin**.\n\n**Consignes** : objet, référence à la demande, prix et Incoterm, conditions de paiement, validité, formule de clôture.",
       "attendus": ["Objet clair", "Référence à la demande (Further to…)", "Prix, Incoterm et quantité minimale", "Paiement : acompte et L/C irrévocable", "Validité avec « valid until »", "Clôture cohérente avec « Dear Ms Durand »"],
       "corrige": "**Subject: Offer for organic face creams (ref. GS-OFFER-2027)**\n\nDear Ms Durand,\n\nThank you for your inquiry of 3 June. **Further to** your request, we are pleased to **quote** the following conditions:\n\n- **Price**: EUR 18.50 per jar, **FCA Manchester**;\n- **Minimum order quantity**: 1,000 jars;\n- **Lead time**: three weeks after receipt of your order;\n- **Payment**: 30% in advance, balance by **irrevocable letter of credit**.\n\nThis offer is **valid until 30 June**. Please do not hesitate to contact us if you need further information.\n\nWe look forward to hearing from you.\n\nYours sincerely,\nJames Clark\nSales Director, GreenSkin Ltd"
+    },
+    {
+      "titre": "Confirmer une commande et les conditions de paiement",
+      "enonce": "Biovia accepte l'offre de **GreenSkin Ltd** : commande de **1 000 pots** au prix de **EUR 18.50** l'unité, Incoterm **FCA Manchester**. Paiement : **30 %** à la commande (virement), solde par **crédit documentaire irrévocable**. Livraison demandée au plus tard le **15 septembre**.\n\nRédigez en anglais l'e-mail de confirmation de **GreenSkin** (environ 100 mots) :\n1. accusé de réception de la commande, avec référence à l'offre ;\n2. récapitulatif chiffré : montant total HT, acompte et solde ;\n3. date de livraison et prochaine étape (facture pro forma) ;\n4. formule de clôture adaptée à « Dear Ms Durand ».",
+      "attendus": ["Objet clair", "Accusé de réception et référence à l'offre", "Montant total, acompte et solde cohérents", "Date de livraison et prochaine étape", "Clôture « Yours sincerely »"],
+      "corrige": "**Subject: Confirmation of your order**\n\nDear Ms Durand,\n\nThank you for your order of 1,000 jars at EUR 18.50 per jar, **FCA Manchester**, further to our offer. We are pleased to **confirm** the following terms:\n\n- **Total amount**: EUR 18,500.00 (excluding VAT);\n- **Advance payment**: 30% on order, i.e. EUR 5,550.00, by bank transfer;\n- **Balance**: EUR 12,950.00, by **irrevocable letter of credit**;\n- **Delivery**: ready for collection in Manchester by 15 September at the latest.\n\nWe will send you a **pro forma invoice** within two working days. Please **let us know** if you need to change the delivery date.\n\nKind regards,\nJames Clark\nSales Director, GreenSkin Ltd"
     }
   ]
 }
