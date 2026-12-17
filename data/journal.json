@@ -998,5 +998,10 @@
   "date": "2026-12-17",
   "action": "enrichi",
   "detail": "Les régularisations de fin d'exercice (compta-s3) : +1 série « Niveau examen (n° 1) » (10 questions), +1 exercice chiffré complet (SARL Duval Services)"
+ },
+ {
+  "date": "2026-12-17",
+  "action": "relu",
+  "detail": "Les entreprises en difficulté : 7 corrections (faillite personnelle / interdiction de gérer L. 653-8, délais de grâce, arrêt des intérêts, sauvegarde accélérée, hypothèque incohérente avec l'énoncé), 0 points à vérifier"
  }
 ]
