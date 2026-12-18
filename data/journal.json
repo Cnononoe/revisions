@@ -1003,5 +1003,15 @@
   "date": "2026-12-17",
   "action": "enrichi",
   "detail": "Les techniques de paiement international (ci-operations) : +1 série « Vrai ou faux justifiés » (10 questions), +1 exercice chiffré complet (Vins du Lot)"
+ },
+ {
+  "date": "2026-12-18",
+  "action": "enrichi",
+  "detail": "Les risques à l'international et le risque de change (ci-operations) : +1 série « Niveau difficile (n° 1) » (10 questions, change, options, netting, calculs), +1 exercice chiffré complet (vente en livres sterling, Céramique Lambert)"
+ },
+ {
+  "date": "2026-12-18",
+  "action": "enrichi",
+  "detail": "Le transport et la logistique internationale (ci-operations) : +1 série « Niveau difficile (n° 1) » (10 questions, fret, poids taxable, CMR, assurance), +1 exercice chiffré complet (maritime LCL ou FCL, Mécanique Rhône)"
  }
 ]
