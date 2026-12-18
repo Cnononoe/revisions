@@ -1,31 +1,6 @@
 [
  {
   "date": "2026-11-30",
-  "action": "relu",
-  "detail": "Le bilan fonctionnel : 1 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-11-30",
-  "action": "relu",
-  "detail": "L'analyse par les ratios : 2 corrections, 0 point à vérifier"
- },
- {
-  "date": "2026-11-30",
-  "action": "relu",
-  "detail": "Soldes intermédiaires de gestion et CAF : 1 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "L'impôt sur les sociétés (Fiscalité) : 6 chapitres, 30 questions, 3 exercices chiffrés"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Le tableur avancé pour la gestion (Outils numériques et SI) : 6 chapitres, 30 questions, 3 exercices chiffrés"
- },
- {
-  "date": "2026-11-30",
   "action": "nouveau cours",
   "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle (BTS CI) : 6 chapitres, 30 questions"
  },
@@ -1013,5 +988,15 @@
   "date": "2026-12-18",
   "action": "enrichi",
   "detail": "Le transport et la logistique internationale (ci-operations) : +1 série « Niveau difficile (n° 1) » (10 questions, fret, poids taxable, CMR, assurance), +1 exercice chiffré complet (maritime LCL ou FCL, Mécanique Rhône)"
+ },
+ {
+  "date": "2026-12-18",
+  "action": "enrichi",
+  "detail": "La TVA dans les échanges internationaux (ci-operations) : +1 série « Vrai ou faux (n° 1) » (10 questions, LIC, AIC, export, importation, services, triangulaire), +1 exercice chiffré complet (Lumiflex SAS : importation, LIC, vente à distance, CA3)"
+ },
+ {
+  "date": "2026-12-18",
+  "action": "enrichi",
+  "detail": "Les augmentations de capital (compta-s4) : +1 série « Vrai ou faux (n° 1) » (10 questions, prime, DPS, incorporation, compensation, réserve légale), +1 exercice chiffré complet (Nordest SA : prime nette, frais imputés, valeur mathématique, dilution)"
  }
 ]
