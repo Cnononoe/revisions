@@ -2,16 +2,6 @@
  {
   "date": "2026-11-30",
   "action": "nouveau cours",
-  "detail": "La prospection à l'international (BTS CI, développement) : 7 chapitres, 30 questions"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "L'offre commerciale et le prix à l'export (BTS CI, développement) : 6 chapitres, 30 questions, 3 exercices chiffrés"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
   "detail": "Le marketing international (BTS CI, développement) : 6 chapitres, 30 questions"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-19",
   "action": "enrichi",
   "detail": "Le bulletin de paie (grh-s3) : +1 série « Niveau difficile (n° 1) » (10 questions, HS, absences, PAS, coût employeur), +1 exercice chiffré complet (Garage Morvan SARL)"
+ },
+ {
+  "date": "2026-12-19",
+  "action": "enrichi",
+  "detail": "Mondialisation et commerce international (eco-s3) : +1 série « Vrai ou faux justifiés » (10 questions), +1 cas chiffré (balance des paiements et ouverture du pays Beta)"
+ },
+ {
+  "date": "2026-12-19",
+  "action": "enrichi",
+  "detail": "Les politiques économiques (eco-s3) : +1 série « Niveau difficile » (10 questions, multiplicateurs, Fisher, Maastricht, emploi), +1 cas chiffré (dette, déficit et chômage du pays Gamma)"
  }
 ]
