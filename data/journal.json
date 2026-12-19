@@ -2,16 +2,6 @@
  {
   "date": "2026-11-30",
   "action": "nouveau cours",
-  "detail": "Les techniques de paiement international (BTS CI, opérations) : 6 chapitres, 30 questions, 2 exercices chiffrés"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Les risques à l'international et le risque de change (BTS CI, opérations) : 6 chapitres, 30 questions, 3 exercices chiffrés"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
   "detail": "Le dédouanement et la réglementation douanière (BTS CI, opérations) : 7 chapitres, 30 questions, 3 exercices chiffrés"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-19",
   "action": "enrichi",
   "detail": "Les déclarations sociales (grh-s3) : +1 série « Vrai ou faux justifiés » (10 questions), +1 cas pratique chiffré complet (DSN, PAS et date limite, Maison Brunet SARL)"
+ },
+ {
+  "date": "2026-12-19",
+  "action": "enrichi",
+  "detail": "Le système d'information de l'entreprise (sid-s3) : +1 série « Vrai ou faux justifiés » (10 questions), +1 exercice chiffré complet (ERP à saisie unique, Quincaillerie Pradel SARL)"
+ },
+ {
+  "date": "2026-12-19",
+  "action": "enrichi",
+  "detail": "Les entreprises en difficulté (droit-s4) : +1 série « Niveau difficile » (10 questions), +1 cas pratique complet (rétablissement professionnel, M. Étienne Marchal)"
  }
 ]
