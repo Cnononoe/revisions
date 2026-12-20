@@ -4,7 +4,7 @@
  "titre": "Business English : accounting and finance",
  "source": "reference",
  "createdAt": "2026-11-29",
- "enrichi": "2026-12-06",
+ "enrichi": "2026-12-20",
  "relu": "2026-12-01",
  "resume": "Vocabulaire comptable et financier, états financiers en anglais et e-mails professionnels.",
  "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -113,6 +113,18 @@
    {"q": "Quelle est la traduction de « créances douteuses » ?", "options": ["Bad debts", "Doubtful debts", "Trade payables", "Overdue loans"], "bonne": 1, "explication": "Doubtful debts = créances douteuses ; bad debts = créances irrécouvrables, passées en perte."},
    {"q": "Quelle est la traduction de « capital social » ?", "options": ["Social capital", "Share capital", "Capital gains", "Equity loan"], "bonne": 1, "explication": "Share capital = capital social. « Social capital » est un faux ami qui désigne le capital social au sens sociologique."},
    {"q": "Quelle est la traduction de « impôt sur les sociétés » au Royaume-Uni ?", "options": ["Income tax", "Corporation tax", "VAT", "Company tax levy"], "bonne": 1, "explication": "Au Royaume-Uni : corporation tax (aux États-Unis : corporate income tax)."}
+  ]},
+  {"titre": "Niveau difficile (n° 1)", "questions": [
+   {"q": "Une société annonce un bénéfice net en baisse de 12 %, à 340 000 €. Quelle phrase est correcte ?", "options": ["Net profit fell by 12 % to €340,000.", "Net profit fell to 12 % by €340,000.", "Net profit fell from 12 % of €340,000.", "Net profit fell at 12 % to €340,000."], "bonne": 0, "explication": "Fall by + écart (12 %) ; to + niveau atteint (340 000 €)."},
+   {"q": "« Non-current assets » désigne :", "options": ["Les actifs circulants", "Les actifs immobilisés", "Les dettes à court terme", "Les capitaux propres"], "bonne": 1, "explication": "Non-current assets = actifs immobilisés (long terme) ; current assets = actifs circulants."},
+   {"q": "Quelle phrase est correcte ?", "options": ["Profit has risen since 2025.", "Profit rose since 2025.", "Profit has rise since 2025.", "Profit rising since 2025 has."], "bonne": 0, "explication": "Since + point de départ non clos : present perfect (has risen). Avec une date close, on utilise le prétérit."},
+   {"q": "L'entreprise poursuivra son activité dans un avenir prévisible. Quel principe comptable est illustré ?", "options": ["Prudence", "Going concern", "Consistency", "Accruals"], "bonne": 1, "explication": "Going concern = continuité d'exploitation : hypothèse de base des comptes annuels."},
+   {"q": "Quel principe impose de ne pas changer de méthodes comptables d'un exercice à l'autre ?", "options": ["Consistency (permanence des méthodes)", "Prudence", "Accruals (indépendance des exercices)", "Going concern"], "bonne": 0, "explication": "Consistency = permanence des méthodes ; accruals concerne le rattachement des charges et produits à l'exercice."},
+   {"q": "Total assets: €1.2 m ; total liabilities: €0.7 m. What are the equity?", "options": ["€0.5 million", "€1.9 million", "€0.7 million", "€0.2 million"], "bonne": 0, "explication": "Assets = liabilities + equity : equity = 1,2 − 0,7 = 0,5 million d'euros."},
+   {"q": "Revenue: €850,000 ; cost of sales: €510,000. The gross margin rate (on revenue) is:", "options": ["40 %", "60 %", "66.7 %", "35 %"], "bonne": 0, "explication": "Gross profit = 850 000 − 510 000 = 340 000 ; 340 000 / 850 000 = 40 %. 60 % est le ratio des coûts d'achat, 66,7 % est un taux calculé sur le coût."},
+   {"q": "Une facilité de découvert passe de £50,000 à £75,000. En pourcentage, la hausse est de :", "options": ["25 %", "50 %", "33 %", "150 %"], "bonne": 1, "explication": "Hausse = 25 000 / 50 000 = 50 % : le calcul se fait sur l'ancien montant. 33 % serait faux (25 000 / 75 000)."},
+   {"q": "« Bond » en finance désigne :", "options": ["Une obligation", "Une action", "Un dividende", "Un prêt bancaire"], "bonne": 0, "explication": "Bond = obligation (titre de dette) ; share = action ; dividend = dividende ; loan = prêt."},
+   {"q": "« Tax return » désigne :", "options": ["Une déclaration fiscale", "Un remboursement de TVA", "Un avoir fiscal", "Un contrôle fiscal"], "bonne": 0, "explication": "Tax return = déclaration fiscale (déclaration de résultats ou de TVA)."}
   ]}
  ],
  "carteMentale": {"centre": "Business English : accounting and finance", "branches": [
@@ -175,6 +187,12 @@
    "enonce": "You are the financial controller of **Atelier Lumière SAS**, a London-based furniture maker. Your bank is **Northbank plc** and your relationship manager is **Ms Diane Okafor**. Your overdraft facility is **£50,000**. Each spring, a seasonal rise in inventories requires a temporary increase of your overdraft. Turnover rose by **12 %** in 2026, and you have always repaid previous overdrafts on time.\n\nWrite a formal e-mail (about 100 words) to Ms Okafor:\n1. Write a precise subject line with the account reference.\n2. Request an increase from **£50,000** to **£75,000** from **1 March to 31 August 2027**.\n3. Justify the request with facts and ask for a decision **before 15 February 2027**.\n4. Close and sign the e-mail formally.",
    "attendus": ["Objet précis avec référence du compte", "Formule d'appel avec Ms Okafor", "Montants et dates exacts : £50,000 → £75,000 ; 1 mars – 31 août 2027", "Justification : pic saisonnier des stocks, historique de remboursement, croissance de 12 %", "Demande de réponse avant le 15 février 2027", "Clôture formelle : Yours sincerely"],
    "corrige": "**Subject:** Request for an increase in overdraft facility – account ref. AL-4471\n\nDear Ms Okafor,\n\nI am writing to request an increase of our overdraft facility from £50,000 to £75,000 for a period of six months, from 1 March to 31 August 2027. This temporary increase would cover the seasonal rise in our inventories, which usually peaks in February.\n\nOur turnover rose by 12 % in 2026, and we have always repaid our previous overdrafts on time. I would be grateful if you could let me know your decision before 15 February 2027.\n\nPlease do not hesitate to contact me if you need any further information.\n\nYours sincerely,\n\nFinancial Controller, Atelier Lumière SAS"
+  },
+  {
+   "titre": "Writing an e-mail announcing a credit note",
+   "enonce": "You work in the accounts department of **Sorel Textiles SAS**, a French fabric supplier. On **5 November 2026**, your customer **Harcourt Retail Ltd** (contact: **Mr James Reid**) received invoice no. **1187** for **£2,400**. Part of the goods (**£600**) was damaged in transit. On **20 November 2026**, Sorel Textiles issued a **credit note** for **£600**; the new balance due is **£1,800**, payable by **20 December 2026**.\n\nWrite a formal e-mail (about 100 words) to Mr Reid:\n1. Write a precise subject line.\n2. Give the facts (invoice, damaged goods, credit note).\n3. State the new amount and the due date.\n4. Close and sign the e-mail formally.",
+   "attendus": ["Objet précis avec n° de facture et avoir", "Formule d'appel avec Mr Reid", "Faits datés : facture du 5 novembre, avoir de £600 du 20 novembre", "Nouveau solde : £1,800, échéance 20 décembre 2026", "Clôture formelle : Yours sincerely"],
+   "corrige": "**Subject:** Invoice no. 1187 – credit note for £600 and revised balance\n\nDear Mr Reid,\n\nI am writing about invoice no. 1187, issued on 5 November 2026 for £2,400. As some of the goods were damaged in transit, we issued a credit note for £600 on 20 November 2026.\n\nThe revised balance due is therefore **£1,800**. Could you please arrange payment by **20 December 2026**? Please do not hesitate to contact me if you have any question.\n\nI look forward to hearing from you.\n\nYours sincerely,\n\nAccounts Department, Sorel Textiles SAS"
   }
  ]
 }

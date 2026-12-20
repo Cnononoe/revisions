@@ -2,16 +2,6 @@
  {
   "date": "2026-11-30",
   "action": "nouveau cours",
-  "detail": "La négociation commerciale internationale (BTS CI, relation) : 5 chapitres, 30 questions, 3 sujets de rédaction"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
-  "detail": "Le bulletin de paie (Droit social et paie S3) : 5 chapitres, 30 questions, 3 sujets de rédaction"
- },
- {
-  "date": "2026-11-30",
-  "action": "nouveau cours",
   "detail": "Les déclarations sociales (Droit social et paie S3) : 5 chapitres, 30 questions, 3 sujets de rédaction"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-20",
   "action": "enrichi",
   "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière S3) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 cas pratique complet (SARL Fromagerie Aubert : marge, VA, EBE, taux)"
+ },
+ {
+  "date": "2026-12-20",
+  "action": "enrichi",
+  "detail": "Business English : accounting and finance (ang-s3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 sujet de rédaction (avis d'avoir, Sorel Textiles)"
+ },
+ {
+  "date": "2026-12-20",
+  "action": "enrichi",
+  "detail": "Business English : corporate and financial communication (ang-s4) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 sujet de rédaction (bilan intermédiaire, Verdant Tools)"
  }
 ]
