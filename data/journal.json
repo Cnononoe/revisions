@@ -1008,5 +1008,15 @@
   "date": "2026-12-19",
   "action": "enrichi",
   "detail": "Chapitre 3 · Détermination du résultat fiscal (fisca-s3) : +1 série « Vrai ou faux justifiés » (10 questions), +1 exercice chiffré complet (SAS ORMIDE : RF 61 500 €, IS 11 125 €, RNC 52 875 €, réduction pour dons 1 200 €)"
+ },
+ {
+  "date": "2026-12-20",
+  "action": "enrichi",
+  "detail": "Les autres impôts de l'entreprise (fisca-s4) : +1 série « Niveau examen » (10 questions), +1 exercice chiffré complet (EI Studio Harmonie : micro ou réel, CFE et acomptes)"
+ },
+ {
+  "date": "2026-12-20",
+  "action": "enrichi",
+  "detail": "La TVA : principes et champ d'application (fisca-s3) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (Atelier Garance : franchise en base, renonciation, TVA de la machine)"
  }
 ]
