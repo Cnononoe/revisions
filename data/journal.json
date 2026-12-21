@@ -2,11 +2,6 @@
  {
   "date": "2026-12-01",
   "action": "nouveau cours",
-  "detail": "Le contrôle budgétaire et les écarts (Gestion budgétaire S4) : 6 chapitres, 30 questions, 3 exercices chiffrés"
- },
- {
-  "date": "2026-12-01",
-  "action": "nouveau cours",
   "detail": "Les augmentations de capital (Comptabilité des sociétés S4) : 6 chapitres, 30 questions, 3 exercices chiffrés"
  },
  {
@@ -998,5 +993,15 @@
   "date": "2026-12-21",
   "action": "enrichi",
   "detail": "La gestion budgétaire (cdg-s4) : +1 série « Mini cas pratiques (n° 6) » (10 questions), +1 exercice chiffré (Papeterie Lambert SAS, production, achats, trésorerie)"
+ },
+ {
+  "date": "2026-12-21",
+  "action": "enrichi",
+  "detail": "Le contrôle interne (audit-s4) : +1 série « Classer et associer » (10 questions), +1 cas pratique (caisse et rapprochement bancaire, SAS Garnier Optique)"
+ },
+ {
+  "date": "2026-12-21",
+  "action": "enrichi",
+  "detail": "L'audit légal et le commissaire aux comptes (audit-s4) : +1 série « Classer et associer » (10 questions), +1 cas pratique (caution accordée au DG, SA Lemoine Hôtels, conventions réglementées)"
  }
 ]
