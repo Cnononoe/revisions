@@ -2,21 +2,6 @@
  {
   "date": "2026-12-01",
   "action": "nouveau cours",
-  "detail": "Le choix des investissements (Politique de financement S4) : 6 chapitres, 30 questions, 3 exercices"
- },
- {
-  "date": "2026-12-01",
-  "action": "nouveau cours",
-  "detail": "Les modes de financement (Politique de financement S4) : 6 chapitres, 30 questions, 3 exercices"
- },
- {
-  "date": "2026-12-01",
-  "action": "nouveau cours",
-  "detail": "Le plan de financement (Politique de financement S4) : 6 chapitres, 30 questions, 3 exercices"
- },
- {
-  "date": "2026-12-01",
-  "action": "nouveau cours",
   "detail": "Le résultat fiscal approfondi (Fiscalité des entreprises S4) : 6 chapitres, 30 questions, 3 exercices"
  },
  {
@@ -1003,5 +988,15 @@
   "date": "2026-12-22",
   "action": "enrichi",
   "detail": "Les Incoterms 2020 (ci-operations) : +1 série « Définitions et associations (n° 1) » (10 questions), +1 exercice chiffré complet (Maroquinerie Garonne : FCA, CIP, DDP vers Dubaï)"
+ },
+ {
+  "date": "2026-12-22",
+  "action": "enrichi",
+  "detail": "Le contrat (CI CEJM) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 cas pratique (contre-offre et acceptation, Atelier Morin SAS)"
+ },
+ {
+  "date": "2026-12-22",
+  "action": "enrichi",
+  "detail": "Cessions d'immobilisations et emprunts (Compta S3) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (tour à commande numérique, Ateliers Dumas SAS)"
  }
 ]
