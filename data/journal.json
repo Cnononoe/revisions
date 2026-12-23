@@ -2,11 +2,6 @@
  {
   "date": "2026-12-01",
   "action": "enrichi",
-  "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 exercice complet"
- },
- {
-  "date": "2026-12-01",
-  "action": "enrichi",
   "detail": "L'analyse par les ratios (Analyse financière S3) : +1 série de quiz (niveau examen), +1 diagnostic chiffré complet"
  },
  {
@@ -998,5 +993,10 @@
   "date": "2026-12-23",
   "action": "enrichi",
   "detail": "La TVA : déductions et déclarations (Fiscalité S3) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (SARL Lemaire Négoce, CA3 de juin)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "Le résultat fiscal approfondi (Fiscalité S4) : +1 série « Niveau examen (n° 2) » (10 questions), +1 exercice chiffré complet (SAS Cavaillès Services)"
  }
 ]
