@@ -1,11 +1,6 @@
 [
  {
   "date": "2026-12-01",
-  "action": "enrichi",
-  "detail": "L'analyse par les ratios (Analyse financière S3) : +1 série de quiz (niveau examen), +1 diagnostic chiffré complet"
- },
- {
-  "date": "2026-12-01",
   "action": "relu",
   "detail": "Les coûts complets : 0 correction, 0 point à vérifier"
  },
@@ -998,5 +993,15 @@
   "date": "2026-12-23",
   "action": "enrichi",
   "detail": "Le résultat fiscal approfondi (Fiscalité S4) : +1 série « Niveau examen (n° 2) » (10 questions), +1 exercice chiffré complet (SAS Cavaillès Services)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "Les modes de présence à l'étranger (CI développement) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 cas pratique chiffré (Confiserie Alpine, agent ou filiale en Belgique)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "L'entreprise et son marché, la concurrence (CI CEJM) : +1 série « Questions de cours (n° 2) » (10 questions), +1 cas pratique (publicité comparative et dénigrement, Cosmo-Bio)"
  }
 ]
