@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-01",
-  "action": "nouveau cours",
-  "detail": "Le résultat fiscal approfondi (Fiscalité des entreprises S4) : 6 chapitres, 30 questions, 3 exercices"
- },
- {
-  "date": "2026-12-01",
-  "action": "nouveau cours",
-  "detail": "Les autres impôts de l'entreprise (Fiscalité des entreprises S4) : 6 chapitres, 30 questions, 3 exercices"
- },
- {
-  "date": "2026-12-01",
   "action": "enrichi",
   "detail": "Soldes intermédiaires de gestion et CAF (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 exercice complet"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-22",
   "action": "enrichi",
   "detail": "Cessions d'immobilisations et emprunts (Compta S3) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (tour à commande numérique, Ateliers Dumas SAS)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "Dépréciations et provisions (Compta S3) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 cas pratique chiffré (SARL Verdier Textiles)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "La TVA : déductions et déclarations (Fiscalité S3) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (SARL Lemaire Négoce, CA3 de juin)"
  }
 ]
