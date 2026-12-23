@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-12-01",
-  "action": "relu",
-  "detail": "Les coûts complets : 0 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-12-01",
-  "action": "relu",
-  "detail": "Business English : accounting and finance : 0 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-12-01",
-  "action": "enrichi",
-  "detail": "Le bilan fonctionnel (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 cas pratique complet"
- },
- {
-  "date": "2026-12-01",
   "action": "enrichi",
   "detail": "Analyse financière : exercices corrigés (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (SIG, CAF, remboursement)"
  },
@@ -1003,5 +988,15 @@
   "date": "2026-12-23",
   "action": "enrichi",
   "detail": "L'entreprise et son marché, la concurrence (CI CEJM) : +1 série « Questions de cours (n° 2) » (10 questions), +1 cas pratique (publicité comparative et dénigrement, Cosmo-Bio)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "Management et stratégie de l'entreprise (CI CEJM) : +1 série « Questions de cours (n° 2) » (10 questions), +1 cas pratique (Vinicole Loire Export, mode d'entrée au Canada)"
+ },
+ {
+  "date": "2026-12-23",
+  "action": "enrichi",
+  "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle (CI Culture générale) : +1 série « Vrai ou faux justifiés (n° 2) » (10 questions), +1 sujet de synthèse (intelligence artificielle au travail)"
  }
 ]
