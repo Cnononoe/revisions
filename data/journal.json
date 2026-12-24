@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-01",
-  "action": "enrichi",
-  "detail": "Analyse financière : exercices corrigés (Analyse financière S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (SIG, CAF, remboursement)"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "Business English : accounting and finance (Business English S3) : +1 série de quiz (vrai ou faux), +1 sujet de rédaction, carte mentale"
- },
- {
   "date": "2026-12-02",
   "action": "enrichi",
   "detail": "Les coûts complets (Comptabilité de gestion S3) : +1 série de quiz (niveau difficile), +1 exercice complet (coût de revient, stock, résultat), carte mentale"
@@ -998,5 +988,15 @@
   "date": "2026-12-23",
   "action": "enrichi",
   "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle (CI Culture générale) : +1 série « Vrai ou faux justifiés (n° 2) » (10 questions), +1 sujet de synthèse (intelligence artificielle au travail)"
+ },
+ {
+  "date": "2026-12-24",
+  "action": "enrichi",
+  "detail": "La prospection à l'international (CI Développement) : +1 série « Acteurs, outils et vocabulaire » (10 questions), +1 exercice chiffré (salon Copenhague, coût net, transformation, ROI)"
+ },
+ {
+  "date": "2026-12-24",
+  "action": "enrichi",
+  "detail": "La veille et l'étude de marché international (CI Développement) : +1 série « Sources, méthode et erreurs classiques » (10 questions), +1 exercice chiffré (marché suédois, budget d'enquête)"
  }
 ]
