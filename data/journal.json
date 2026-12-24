@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "Les coûts partiels et le seuil de rentabilité (Comptabilité de gestion S3) : +1 série de quiz (vrai ou faux), +1 cas pratique complet (lampes Lumen), carte mentale"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "La méthode ABC (Comptabilité de gestion S3) : +1 série de quiz (vrai ou faux), +1 cas pratique complet (menuiserie Arcadia), carte mentale"
- },
- {
-  "date": "2026-12-02",
   "action": "relu",
   "detail": "La méthode ABC : 1 correction (attendus du cas Cartonor), 0 point à vérifier"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-24",
   "action": "enrichi",
   "detail": "L'offre commerciale et le prix à l'export (CI Développement) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (cotation FCA puis DAP, Conserves Armorique)"
+ },
+ {
+  "date": "2026-12-24",
+  "action": "enrichi",
+  "detail": "Le choix des investissements (Finance S4) : +1 série « Cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (laboratoire Le Fournil : DR, VAN, IP, TRI, DR actualisé)"
+ },
+ {
+  "date": "2026-12-24",
+  "action": "enrichi",
+  "detail": "Le calcul de l'IS et le paiement (IS S3) : +1 série « Cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (SAS GENTIANE, PME, RNC)"
  }
 ]
