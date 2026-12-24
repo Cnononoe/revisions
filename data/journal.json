@@ -2,16 +2,6 @@
  {
   "date": "2026-12-02",
   "action": "enrichi",
-  "detail": "Les coûts complets (Comptabilité de gestion S3) : +1 série de quiz (niveau difficile), +1 exercice complet (coût de revient, stock, résultat), carte mentale"
- },
- {
-  "date": "2026-12-02",
-  "action": "relu",
-  "detail": "Les coûts partiels et le seuil de rentabilité : 0 corrections, 0 points à vérifier"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
   "detail": "Les coûts partiels et le seuil de rentabilité (Comptabilité de gestion S3) : +1 série de quiz (vrai ou faux), +1 cas pratique complet (lampes Lumen), carte mentale"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-24",
   "action": "enrichi",
   "detail": "La veille et l'étude de marché international (CI Développement) : +1 série « Sources, méthode et erreurs classiques » (10 questions), +1 exercice chiffré (marché suédois, budget d'enquête)"
+ },
+ {
+  "date": "2026-12-24",
+  "action": "enrichi",
+  "detail": "Le dédouanement et la réglementation douanière (CI Opérations) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (café vert, Café Ferrand, droit nul et TVA)"
+ },
+ {
+  "date": "2026-12-24",
+  "action": "enrichi",
+  "detail": "L'offre commerciale et le prix à l'export (CI Développement) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (cotation FCA puis DAP, Conserves Armorique)"
  }
 ]
