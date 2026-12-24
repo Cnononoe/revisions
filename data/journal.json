@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "action": "relu",
-  "detail": "La méthode ABC : 1 correction (attendus du cas Cartonor), 0 point à vérifier"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "Les amortissements (Comptabilité approfondie S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (presse industrielle, prorata et cession)"
- },
- {
-  "date": "2026-12-02",
   "action": "enrichi",
   "detail": "L'impôt sur les sociétés (Fiscalité S3) : +1 série de quiz (vrai ou faux), +1 exercice complet (résultat fiscal, IS et solde)"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-24",
   "action": "enrichi",
   "detail": "Le calcul de l'IS et le paiement (IS S3) : +1 série « Cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (SAS GENTIANE, PME, RNC)"
+ },
+ {
+  "date": "2026-12-25",
+  "action": "enrichi",
+  "detail": "Le marketing international (CI Développement) : +1 série « Définitions et associations » (10 questions), +1 cas pratique (couteaux de cuisine au Brésil, Forges Lacombe)"
+ },
+ {
+  "date": "2026-12-25",
+  "action": "enrichi",
+  "detail": "Anglais commercial international (CI Langues) : +1 série « Définitions et associations » (10 questions), +1 sujet de rédaction (avis d'expédition, GreenSkin Ltd)"
  }
 ]

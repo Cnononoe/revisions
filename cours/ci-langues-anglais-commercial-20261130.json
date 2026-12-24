@@ -4,7 +4,7 @@
   "titre": "Anglais commercial international",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": "2026-12-16",
+  "enrichi": "2026-12-25",
   "relu": "2026-12-11",
   "resume": "Vocabulaire du commerce international (Incoterms, paiement, transport, douane), correspondance commerciale, négociation, téléphone et faux amis.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -123,6 +123,21 @@
         {"q": "« Within the next fortnight » means :", "options": ["dans deux semaines", "dans la semaine", "dans deux mois", "dans quatorze mois"], "bonne": 0, "explication": "A fortnight = deux semaines, soit 14 jours."},
         {"q": "Complete : « Please find ___ our revised price list. »", "options": ["attached", "attaching", "attache", "attach it"], "bonne": 0, "explication": "« Please find attached » est la formule usuelle pour joindre un document à un e-mail."}
       ]
+    },
+    {
+      "titre": "Définitions et associations",
+      "questions": [
+        {"q": "« Quotation » désigne :", "options": ["Un quota d'importation", "Un devis", "Un quotient", "Une quittance"], "bonne": 1, "explication": "Quotation (ou quote) = devis, cotation. Attention au faux ami visuel : quota = quota."},
+        {"q": "« Remittance » désigne :", "options": ["Une remise commerciale", "Une marge bénéficiaire", "Un envoi d'échantillons", "Un règlement ou une remise de fonds"], "bonne": 3, "explication": "Remittance = règlement, remise de fonds. La remise commerciale se dit discount."},
+        {"q": "« Freight forwarder » désigne :", "options": ["Le destinataire des marchandises", "Le transporteur maritime", "Le commissionnaire de transport", "Le fabricant"], "bonne": 2, "explication": "Le freight forwarder organise le transport pour le compte de l'expéditeur ; le carrier, lui, transporte."},
+        {"q": "« Bonded warehouse » désigne :", "options": ["Un entrepôt frigorifique", "Un magasin de détail", "Une plateforme de groupage", "Un entrepôt sous douane"], "bonne": 3, "explication": "Bonded warehouse = entrepôt sous douane, où les marchandises sont stockées droits non acquittés."},
+        {"q": "« Pro forma invoice » désigne :", "options": ["Une facture définitive", "Un avoir", "Une facture pro forma, qui annonce les conditions sans valeur comptable définitive", "Un reçu de paiement"], "bonne": 2, "explication": "La pro forma annonce les conditions et sert souvent à organiser le paiement ; ce n'est pas une facture comptable définitive."},
+        {"q": "« MOQ » désigne :", "options": ["Le montant des droits de douane", "La date limite de paiement", "Le mode de transport maritime", "La quantité minimale de commande"], "bonne": 3, "explication": "MOQ = minimum order quantity, quantité minimale de commande."},
+        {"q": "« Certificate of origin » est :", "options": ["Un certificat d'assurance", "Un certificat de poids", "Un certificat de conformité CE", "Un certificat d'origine"], "bonne": 3, "explication": "Le certificat d'origine atteste le pays d'origine des marchandises ; il sert au traitement tarifaire et aux douanes."},
+        {"q": "« Overdue » qualifie :", "options": ["Une facture en retard de paiement", "Une facture avancée", "Une commande annulée", "Un produit neuf"], "bonne": 0, "explication": "Overdue = en retard (de paiement). Outstanding peut aussi signifier impayé."},
+        {"q": "« Consignor » désigne :", "options": ["Le destinataire", "Le transporteur", "L'expéditeur", "Le banquier"], "bonne": 2, "explication": "Consignor = shipper = expéditeur ; consignee = destinataire."},
+        {"q": "« Packing list » désigne :", "options": ["La liste des prix", "La liste de colisage", "La liste des clients", "La liste des contrôles qualité"], "bonne": 1, "explication": "Packing list = liste de colisage, qui détaille le contenu de chaque colis."}
+      ]
     }
   ],
   "cartes": [
@@ -188,6 +203,12 @@
       "enonce": "Biovia accepte l'offre de **GreenSkin Ltd** : commande de **1 000 pots** au prix de **EUR 18.50** l'unité, Incoterm **FCA Manchester**. Paiement : **30 %** à la commande (virement), solde par **crédit documentaire irrévocable**. Livraison demandée au plus tard le **15 septembre**.\n\nRédigez en anglais l'e-mail de confirmation de **GreenSkin** (environ 100 mots) :\n1. accusé de réception de la commande, avec référence à l'offre ;\n2. récapitulatif chiffré : montant total HT, acompte et solde ;\n3. date de livraison et prochaine étape (facture pro forma) ;\n4. formule de clôture adaptée à « Dear Ms Durand ».",
       "attendus": ["Objet clair", "Accusé de réception et référence à l'offre", "Montant total, acompte et solde cohérents", "Date de livraison et prochaine étape", "Clôture « Yours sincerely »"],
       "corrige": "**Subject: Confirmation of your order**\n\nDear Ms Durand,\n\nThank you for your order of 1,000 jars at EUR 18.50 per jar, **FCA Manchester**, further to our offer. We are pleased to **confirm** the following terms:\n\n- **Total amount**: EUR 18,500.00 (excluding VAT);\n- **Advance payment**: 30% on order, i.e. EUR 5,550.00, by bank transfer;\n- **Balance**: EUR 12,950.00, by **irrevocable letter of credit**;\n- **Delivery**: ready for collection in Manchester by 15 September at the latest.\n\nWe will send you a **pro forma invoice** within two working days. Please **let us know** if you need to change the delivery date.\n\nKind regards,\nJames Clark\nSales Director, GreenSkin Ltd"
+    },
+    {
+      "titre": "Annoncer l'expédition et joindre les documents",
+      "enonce": "**GreenSkin Ltd** (Manchester) informe **Biovia** de l'expédition de la commande de **1 000 pots** (ref. GS-OFFER-2027), livrés en **FCA Manchester**. Le transporteur de Biovia a pris la marchandise à l'entrepôt de GreenSkin le **8 septembre**, soit **20 palettes**. Livraison prévue à Lyon le **13 septembre**.\n\nRédigez en anglais un e-mail d'environ 100 mots : objet, référence, date d'enlèvement, nombre de palettes, documents joints (**packing list** et **commercial invoice**), date d'arrivée prévue, demande de confirmation de réception. Clôture adaptée à « Dear Ms Durand ».",
+      "attendus": ["Objet clair avec la référence", "Date d'enlèvement et nombre de palettes", "Documents joints nommés en anglais", "Date d'arrivée prévue (13 septembre)", "Clôture « Yours sincerely »"],
+      "corrige": "**Subject: Shipment notification – order GS-OFFER-2027**\n\nDear Ms Durand,\n\nFurther to our order confirmation, we are pleased to inform you that your order of 1,000 jars was **collected by your carrier** at our Manchester warehouse on 8 September. The goods are shipped on **20 pallets**.\n\nPlease find attached the **packing list** and the **commercial invoice**. According to the schedule, delivery in Lyon is expected on 13 September.\n\nKindly **confirm receipt** once the goods have arrived, and let us know if you need any further documents for **customs clearance**.\n\nYours sincerely,\nJames Clark\nSales Director, GreenSkin Ltd"
     }
   ]
 }
