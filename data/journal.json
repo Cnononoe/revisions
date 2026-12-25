@@ -2,16 +2,6 @@
  {
   "date": "2026-12-02",
   "action": "enrichi",
-  "detail": "Business English : corporate and financial communication (Anglais S4) : +1 série de quiz (vrai ou faux), +1 sujet de rédaction chiffré"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "L'audit légal et le commissaire aux comptes (Contrôle interne et audit S4) : +1 série de quiz (vrai ou faux), +1 cas pratique (indépendance du CAC)"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
   "detail": "Le contrôle interne (Contrôle interne et audit S4) : +1 série de quiz (vrai ou faux), +1 cas pratique (inventaire de la SAS Mercure Distribution)"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-25",
   "action": "enrichi",
   "detail": "Les techniques de paiement international (CI Opérations) : +1 série « Définitions et associations » (10 questions), +1 exercice chiffré complet (presses hydrauliques, acompte et crédit documentaire différé, Atelier Morvan)"
+ },
+ {
+  "date": "2026-12-25",
+  "action": "enrichi",
+  "detail": "Les régularisations de fin d'exercice (Comptabilité S3) : +1 série « Niveau examen (n° 2) » (10 questions chiffrées), +1 cas pratique chiffré (SAS Ferrand Négoce)"
+ },
+ {
+  "date": "2026-12-25",
+  "action": "enrichi",
+  "detail": "L'affectation du résultat (Comptabilité S4) : +1 série « Niveau examen (n° 2) » (10 questions chiffrées), +1 exercice chiffré complet (SARL HORIZON Conseil)"
  }
 ]
