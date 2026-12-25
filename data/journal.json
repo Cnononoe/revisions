@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "Le contrôle interne (Contrôle interne et audit S4) : +1 série de quiz (vrai ou faux), +1 cas pratique (inventaire de la SAS Mercure Distribution)"
- },
- {
-  "date": "2026-12-02",
-  "action": "enrichi",
-  "detail": "La gestion budgétaire (Gestion budgétaire S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré complet (budgets de l'Atelier Morvan)"
- },
- {
-  "date": "2026-12-02",
   "action": "relu",
   "detail": "La TVA : principes et champ d'application : 0 correction, 1 point à vérifier (seuils de franchise en base, déjà signalé)"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-25",
   "action": "enrichi",
   "detail": "L'affectation du résultat (Comptabilité S4) : +1 série « Niveau examen (n° 2) » (10 questions chiffrées), +1 exercice chiffré complet (SARL HORIZON Conseil)"
+ },
+ {
+  "date": "2026-12-25",
+  "action": "enrichi",
+  "detail": "Le plan de financement (Plan de financement S4) : +1 série « Mini cas pratiques (n° 2) », +1 exercice chiffré complet (SARL Aubé, plan sur 3 ans et seuil de sécurité)"
+ },
+ {
+  "date": "2026-12-25",
+  "action": "enrichi",
+  "detail": "Imposition des bénéfices (Chapitre 1, fisca-s3) : +1 série « Mises en situation (n° 2) », +1 exercice chiffré complet (SAS ÉOLE, corrections et déficit reportable)"
  }
 ]
