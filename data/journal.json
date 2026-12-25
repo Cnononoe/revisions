@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "action": "relu",
-  "detail": "La TVA : principes et champ d'application : 0 correction, 1 point à vérifier (seuils de franchise en base, déjà signalé)"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "La TVA : déductions et déclarations (Fiscalité S3) : +1 série de quiz (vrai ou faux), +1 exercice chiffré complet (CA3 de la SAS Atelier Lumen)"
- },
- {
   "date": "2026-12-03",
   "action": "enrichi",
   "detail": "Le contrôle budgétaire et les écarts (Contrôle budgétaire S4) : +1 série de quiz (niveau examen, calculs), +1 exercice chiffré complet (marge et mix de l'Ébénisterie Roux)"
@@ -998,5 +988,15 @@
   "date": "2026-12-25",
   "action": "enrichi",
   "detail": "Imposition des bénéfices (Chapitre 1, fisca-s3) : +1 série « Mises en situation (n° 2) », +1 exercice chiffré complet (SAS ÉOLE, corrections et déficit reportable)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "Les risques à l'international et le risque de change (Commerce international, ci-operations) : +1 série « Chiffres, délais et pièges (n° 2) », +1 exercice chiffré complet (Mistral Outillage, change à terme et option put)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "Le transport et la logistique internationale (Commerce international, ci-operations) : +1 série « Mises en situation (n° 2) », +1 cas pratique chiffré (Cosmétiques Hérault, aérien ou routier, DAP, assurance)"
  }
 ]
