@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "L'entreprise et son marché, la concurrence (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (refus de référencement et abus de dépendance économique)"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "Croissance et fluctuations économiques (Économie S3) : +1 série de quiz (niveau examen, calculs et pièges), +1 étude de cas chiffrée (emploi, inflation et relance)"
- },
- {
-  "date": "2026-12-03",
   "action": "relu",
   "detail": "La TVA : déductions et déclarations : 3 corrections, 1 point à vérifier"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-26",
   "action": "enrichi",
   "detail": "La communication interculturelle (ci-relation) : +1 série « Définitions et associations (n° 1) » (10 questions), +1 cas pratique (réunion à Göteborg, Lorin Industries)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "La négociation commerciale internationale (ci-relation) : +1 série « Définitions et associations (n° 1) » (10 questions), +1 cas pratique chiffré (Kerbrat Emballages, acheteur indonésien, seuil de 2,25 €)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "Les augmentations de capital (compta-s4) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (conversion d'obligations, Confiserie Lebeau SA)"
  }
 ]
