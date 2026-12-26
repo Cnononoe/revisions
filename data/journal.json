@@ -2,16 +2,6 @@
  {
   "date": "2026-12-03",
   "action": "enrichi",
-  "detail": "Management et stratégie de l'entreprise (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (structure et RSE d'Aurore Cosmétiques)"
- },
- {
-  "date": "2026-12-03",
-  "action": "relu",
-  "detail": "Les régularisations de fin d'exercice : 0 corrections, 0 points à vérifier"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
   "detail": "Cessions d'immobilisations et emprunts (compta S3) : +1 série de quiz (vrai ou faux), +1 cas pratique (cession d'un camion et emprunt, Brisson SAS)"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-26",
   "action": "enrichi",
   "detail": "Le droit des contrats (droit-s4) : +1 série « Questions de cours (n° 1) » (10 questions), +1 cas pratique (bon de commande signé par un commercial sans pouvoir, SAS Vitrerie Gomez)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "Les politiques économiques (eco-s3) : +1 série « Quelle notion ? » (10 questions), +1 cas pratique (récession et chômage du pays Delta)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "Mondialisation et commerce international (eco-s3) : +1 série « Quelle notion ? » (10 questions), +1 cas chiffré (PME Vignes Atlantic : appréciation de l'euro et droit de douane)"
  }
 ]
