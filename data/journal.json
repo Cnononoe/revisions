@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-03",
-  "action": "relu",
-  "detail": "La TVA : déductions et déclarations : 3 corrections, 1 point à vérifier"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "Le contrat (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (erreur ou dol, clause limitative)"
- },
- {
-  "date": "2026-12-03",
   "action": "enrichi",
   "detail": "Management et stratégie de l'entreprise (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (structure et RSE d'Aurore Cosmétiques)"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-26",
   "action": "enrichi",
   "detail": "Les augmentations de capital (compta-s4) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (conversion d'obligations, Confiserie Lebeau SA)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "La constitution des sociétés (compta-s4) : +1 série « Niveau difficile (n° 1) » (10 questions chiffrées), +1 exercice chiffré complet (SARL Fabrique Alvar : apports mixtes, libération, frais de constitution)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "Le droit des contrats (droit-s4) : +1 série « Questions de cours (n° 1) » (10 questions), +1 cas pratique (bon de commande signé par un commercial sans pouvoir, SAS Vitrerie Gomez)"
  }
 ]
