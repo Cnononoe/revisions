@@ -2,16 +2,6 @@
  {
   "date": "2026-12-03",
   "action": "enrichi",
-  "detail": "Le contrôle budgétaire et les écarts (Contrôle budgétaire S4) : +1 série de quiz (niveau examen, calculs), +1 exercice chiffré complet (marge et mix de l'Ébénisterie Roux)"
- },
- {
-  "date": "2026-12-03",
-  "action": "relu",
-  "detail": "Dépréciations et provisions : 4 corrections (compte 1512 garanties clients, 1582, reprise 7815), 1 point à vérifier"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
   "detail": "L'entreprise et son marché, la concurrence (BTS CI, CEJM) : +1 série de quiz (vrai ou faux), +1 cas pratique (refus de référencement et abus de dépendance économique)"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-26",
   "action": "enrichi",
   "detail": "Le transport et la logistique internationale (Commerce international, ci-operations) : +1 série « Mises en situation (n° 2) », +1 cas pratique chiffré (Cosmétiques Hérault, aérien ou routier, DAP, assurance)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "La TVA dans les échanges internationaux (ci-operations) : +1 série « Chiffres, délais et pièges (n° 2) » (10 questions), +1 exercice chiffré complet (Aquavalve SAS : LIC, export, seuil, importation, TVA nette 3 420 €)"
+ },
+ {
+  "date": "2026-12-26",
+  "action": "enrichi",
+  "detail": "La communication interculturelle (ci-relation) : +1 série « Définitions et associations (n° 1) » (10 questions), +1 cas pratique (réunion à Göteborg, Lorin Industries)"
  }
 ]
