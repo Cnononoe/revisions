@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "Le résultat fiscal approfondi (fisca S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (SAS Brenner Outillage, réintégrations, mécénat, déficit et solde d'IS)"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle (BTS CI, culture générale) : +1 série de quiz (vrai ou faux), +1 sujet (plan et introduction, PME exportatrices)"
- },
- {
   "date": "2026-12-04",
   "action": "enrichi",
   "detail": "La veille et l'étude de marché international (CI développement) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (grille multicritère, Confiturerie Bergère)"
@@ -998,5 +988,15 @@
   "date": "2026-12-27",
   "action": "enrichi",
   "detail": "L'inexécution du contrat (droit-s4) : +1 série « Qualification : quelle sanction ou quelle règle ? » (10 questions), +1 cas pratique (Hôtel Les Dunes : retard causé par le créancier, calcul de pénalités)"
+ },
+ {
+  "date": "2026-12-27",
+  "action": "enrichi",
+  "detail": "Les modes de financement (fin-s4) : +1 série « Définitions et associations » (10 questions), +1 exercice chiffré complet (Chaudronnerie Vidal SARL : autofinancement, emprunt, CMPC 8,80 %)"
+ },
+ {
+  "date": "2026-12-27",
+  "action": "enrichi",
+  "detail": "Chapitre 3 · Détermination du résultat fiscal (fisca-s3) : +1 série « Repérer l'erreur » (10 questions), +1 exercice chiffré complet (SAS Prairie : RF 72 735 €, IS PME 13 933,75 €, réduction pour dons 1 500 €)"
  }
 ]
