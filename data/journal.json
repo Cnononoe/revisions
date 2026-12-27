@@ -2,16 +2,6 @@
  {
   "date": "2026-12-03",
   "action": "enrichi",
-  "detail": "Les Incoterms 2020 (CI opérations) : +1 série de quiz (vrai ou faux), +1 cas pratique (Biscuiterie Lacroix, du prix EXW au CIP)"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
-  "detail": "La TVA : principes et champ d'application (fisca S3) : +1 série de quiz (niveau examen), +1 cas pratique (Boulangerie Ferrand, TVA à payer)"
- },
- {
-  "date": "2026-12-03",
-  "action": "enrichi",
   "detail": "Le résultat fiscal approfondi (fisca S4) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (SAS Brenner Outillage, réintégrations, mécénat, déficit et solde d'IS)"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-27",
   "action": "enrichi",
   "detail": "Le bulletin de paie (grh-s3) : +1 série « Définitions et associations (n° 1) » (10 questions), +1 exercice complet (Ferme Solane SAS : prime d'ancienneté, heures supplémentaires, PAS et coût employeur)"
+ },
+ {
+  "date": "2026-12-27",
+  "action": "enrichi",
+  "detail": "Les entreprises en difficulté (droit-s4) : +1 série « Acteurs, sanctions et pièges » (10 questions), +1 cas pratique (Verreries du Marais : conciliation, new money, créancier refusant l'accord)"
+ },
+ {
+  "date": "2026-12-27",
+  "action": "enrichi",
+  "detail": "L'inexécution du contrat (droit-s4) : +1 série « Qualification : quelle sanction ou quelle règle ? » (10 questions), +1 cas pratique (Hôtel Les Dunes : retard causé par le créancier, calcul de pénalités)"
  }
 ]
