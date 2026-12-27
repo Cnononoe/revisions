@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "action": "enrichi",
-  "detail": "La veille et l'étude de marché international (CI développement) : +1 série de quiz (vrai ou faux), +1 exercice chiffré (grille multicritère, Confiturerie Bergère)"
- },
- {
-  "date": "2026-12-04",
-  "action": "enrichi",
-  "detail": "Les modes de présence à l'étranger (CI développement) : +1 série de quiz (vrai ou faux), +1 cas pratique (négoce ou agent, Maison Delorme au Japon)"
- },
- {
-  "date": "2026-12-04",
   "action": "relu",
   "detail": "Cessions d'immobilisations et emprunts (compta-s3) : 1 correction, 0 point à vérifier"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-27",
   "action": "enrichi",
   "detail": "Chapitre 3 · Détermination du résultat fiscal (fisca-s3) : +1 série « Repérer l'erreur » (10 questions), +1 exercice chiffré complet (SAS Prairie : RF 72 735 €, IS PME 13 933,75 €, réduction pour dons 1 500 €)"
+ },
+ {
+  "date": "2026-12-27",
+  "action": "enrichi",
+  "detail": "Les déclarations sociales (grh-s3) : +1 série « Quelle affirmation est fausse ? (n° 2) » (10 questions), +1 cas pratique (Brasserie Lenoir SARL : fin de contrat, PAS 118,40 €, net 1 391,60 €)"
+ },
+ {
+  "date": "2026-12-27",
+  "action": "enrichi",
+  "detail": "Le système d'information de l'entreprise (sid-s3) : +1 série « Quelle affirmation est fausse ? (n° 2) » (10 questions), +1 exercice chiffré complet (Laiterie Perrot SAS : disponibilité 98,33 %, marge perdue 9 600 €, gain PRA 5 600 €)"
  }
 ]
