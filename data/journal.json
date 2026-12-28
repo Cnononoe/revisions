@@ -2,16 +2,6 @@
  {
   "date": "2026-12-04",
   "action": "relu",
-  "detail": "L'impôt sur les sociétés (fisca-s3) : 4 corrections, 3 points à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
-  "detail": "Le bulletin de paie (grh-s3) : 1 correction, 1 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
   "detail": "Les déclarations sociales (grh-s3) : 2 corrections, 2 points à vérifier"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-28",
   "action": "enrichi",
   "detail": "Les coûts partiels et le seuil de rentabilité (cdg-s3) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (Confiserie Ardoise SARL : SR 360 000 €, point mort 240 jours, levier 3)"
+ },
+ {
+  "date": "2026-12-28",
+  "action": "enrichi",
+  "detail": "Analyse financière : SIG et CAF (fin-s3) : +1 série « Chiffres, délais et pièges (n° 2) » (10 questions), +1 exercice chiffré complet (SARL Vitrerie Lambert : marge 180 000 €, VA 280 000 €, CAF 83 000 €)"
+ },
+ {
+  "date": "2026-12-28",
+  "action": "enrichi",
+  "detail": "Les coûts complets (cdg-s3) : +1 série « Mini cas pratiques (n° 3) » (10 questions), +1 exercice chiffré complet (SARL Tissage Roux : coût de production 107 200 €, coût de revient 77 €/pièce, RA 25 200 €)"
  }
 ]
