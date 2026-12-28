@@ -2,16 +2,6 @@
  {
   "date": "2026-12-04",
   "action": "relu",
-  "detail": "Cessions d'immobilisations et emprunts (compta-s3) : 1 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
-  "detail": "Croissance et fluctuations économiques (eco-s3) : 1 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
   "detail": "L'impôt sur les sociétés (fisca-s3) : 4 corrections, 3 points à vérifier"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-27",
   "action": "enrichi",
   "detail": "Le système d'information de l'entreprise (sid-s3) : +1 série « Quelle affirmation est fausse ? (n° 2) » (10 questions), +1 exercice chiffré complet (Laiterie Perrot SAS : disponibilité 98,33 %, marge perdue 9 600 €, gain PRA 5 600 €)"
+ },
+ {
+  "date": "2026-12-28",
+  "action": "enrichi",
+  "detail": "Les autres impôts de l'entreprise (fisca-s4) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (SAS Vallée Fromages : CFE 11 000 €, acompte 4 600 €, charges totales 17 384 €)"
+ },
+ {
+  "date": "2026-12-28",
+  "action": "enrichi",
+  "detail": "Les coûts partiels et le seuil de rentabilité (cdg-s3) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (Confiserie Ardoise SARL : SR 360 000 €, point mort 240 jours, levier 3)"
  }
 ]
