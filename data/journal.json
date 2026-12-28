@@ -2,11 +2,6 @@
  {
   "date": "2026-12-04",
   "action": "relu",
-  "detail": "Les déclarations sociales (grh-s3) : 2 corrections, 2 points à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
   "detail": "Les politiques économiques (eco-s3) : 1 correction (multiplicateur avec importations), 1 point à vérifier"
  },
  {
@@ -998,5 +993,15 @@
   "date": "2026-12-28",
   "action": "enrichi",
   "detail": "Les coûts complets (cdg-s3) : +1 série « Mini cas pratiques (n° 3) » (10 questions), +1 exercice chiffré complet (SARL Tissage Roux : coût de production 107 200 €, coût de revient 77 €/pièce, RA 25 200 €)"
+ },
+ {
+  "date": "2026-12-28",
+  "action": "enrichi",
+  "detail": "La TVA : principes et champ d'application (fisca-s3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (SARL Épicerie Lumière : TVA collectée 3 900 €, déductible 9 040 €, crédit 5 140 €)"
+ },
+ {
+  "date": "2026-12-28",
+  "action": "enrichi",
+  "detail": "La méthode ABC (cdg-s3) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (Confiserie Vallée SAS : centres 36 €/3,60 €, ABC 30 €/4,80 €, marges 15 €/1,20 €)"
  }
 ]
