@@ -4,7 +4,7 @@
   "titre": "Business English : corporate and financial communication",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": "2026-12-20",
+  "enrichi": "2026-12-29",
   "relu": "2026-12-04",
   "resume": "Présenter des résultats, décrire des tendances, conduire et suivre une réunion, rédiger un reporting et un e-mail financier en anglais.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -138,6 +138,21 @@
         {"q": "Quel objet d'e-mail convient pour relancer une facture impayée n° 118 ?", "options": ["Subject: Invoice no. 118 – overdue payment reminder", "Subject: Hello!!", "Subject: Money now", "Subject: Re: stuff"], "bonne": 0, "explication": "Un objet professionnel précise la référence et l'objet de l'e-mail (relance, retard de paiement)."},
         {"q": "Quel mot complète correctement la phrase : « Net debt fell ___ from £2.0 m to £1.5 m. » ?", "options": ["sharply", "sharp", "sharpness", "sharpen"], "bonne": 0, "explication": "Un verbe est modifié par un adverbe : fell sharply (adverbe en -ly). Sharp est un adjectif ; sharpness est un nom ; sharpen est un verbe (affûter, aiguiser)."}
       ]
+    },
+    {
+      "titre": "Traduction en contexte (n° 1)",
+      "questions": [
+        {"q": "Traduisez : « Le résultat d'exploitation a progressé de 6 % pour atteindre 2,1 M€. »", "options": ["Operating profit rose to 6 % by €2.1 million.", "Operating profit rose from 6 % of €2.1 million.", "Operating profit rose at 6 % to €2.1 million.", "Operating profit rose by 6 % to €2.1 million."], "bonne": 3, "explication": "By + écart (6 %) ; to + niveau atteint (2,1 M€)."},
+        {"q": "Traduisez : « Nous avons réalisé un bénéfice avant impôt de 800 000 € cette année. »", "options": ["We made a profit before tax of €800,000 this year.", "We did a benefit before taxes of €800,000 this year.", "We earned a gain before tax of 800 000 € this year.", "We made a profit before tax of €800.000 this year."], "bonne": 0, "explication": "Profit before tax = résultat avant impôt. En anglais, la virgule sépare les milliers et le point marque la décimale."},
+        {"q": "Traduisez : « Nous sommes en bonne voie d'atteindre notre objectif. »", "options": ["We are on the road to target.", "We are on track to reach our target.", "We are in track to reach target.", "We track to reach our target."], "bonne": 1, "explication": "To be on track to = être en bonne voie de ; on track = conforme au plan."},
+        {"q": "Traduisez : « Les coûts fixes sont restés stables à 1,4 M€. »", "options": ["Fixed costs stayed stable to €1.4 million.", "Fixed costs remained stable by €1.4 million.", "Fixed costs remained stable from €1.4 million.", "Fixed costs remained stable at €1.4 million."], "bonne": 3, "explication": "Remain stable at + niveau : « at » introduit une valeur stable ; « by » marque un écart, « from » un point de départ."},
+        {"q": "Traduisez : « Le bénéfice par action a doublé. »", "options": ["Earnings per action doubled.", "Income per share doubled in profit.", "Earnings per share doubled.", "Share earnings were doubling profit."], "bonne": 2, "explication": "Earnings per share (EPS) = bénéfice par action ; double = to double, prétérit doubled."},
+        {"q": "Traduisez : « Le compte rendu doit être envoyé avant vendredi. »", "options": ["The minutes must be sent by Friday.", "The minutes must be send by Friday.", "The minutes must sent by Friday.", "The minutes are must be sent by Friday."], "bonne": 0, "explication": "Modal must + base verbale ; passif avec be + participe passé (sent). Par la date limite = by Friday."},
+        {"q": "Traduisez : « La société a enregistré une perte de 300 000 € au deuxième trimestre. »", "options": ["The company suffered a benefit of €300,000 in the second quarter.", "The company made a loss of €300,000 in the second quarter.", "The company made a win of €300,000 in Q2.", "The company had a loss of 300.000 € in the second quarter."], "bonne": 1, "explication": "A loss = une perte ; to make a loss = enregistrer une perte. Le montant s'écrit €300,000 (virgule des milliers)."},
+        {"q": "Traduisez : « Les frais généraux ont augmenté de 10 %. »", "options": ["Overheads rose to 10 %.", "Overheads rose at 10 %.", "Overheads rose by 10 %.", "Overheads grew of 10 %."], "bonne": 2, "explication": "Une hausse en pourcentage s'exprime avec by (écart) : rose by 10 %. « Grew of » n'existe pas."},
+        {"q": "Traduisez : « Le chiffre d'affaires du groupe a diminué de 3 % par rapport à l'an dernier. »", "options": ["Group turnover fell from 3 % year-on-year.", "Group turnover fell by 3 % year-on-year.", "Group turnover fell to 3 % year-on-year.", "Group turnover decreased 3 % of year-on-year."], "bonne": 1, "explication": "Fall by + écart (3 %) ; year-on-year (YoY) = par rapport à l'an dernier."},
+        {"q": "Traduisez : « Le conseil d'administration a approuvé les comptes. »", "options": ["The board of directors approved the accounts.", "The board of directors approved the accounts by.", "The board of directors have approve the accounts.", "The board of directors approves the accounts yesterday."], "bonne": 0, "explication": "Une action achevée se met au prétérit (approved) ; board of directors = conseil d'administration."}
+      ]
     }
   ],
   "cartes": [
@@ -209,6 +224,12 @@
       "enonce": "You are the management accountant of **Verdant Tools Ltd**. The board asks you for a short paragraph (90 to 110 words) on year-to-date performance (January to September 2026). Figures (in £ million):\n\n| | Budget YTD | Actual YTD |\n|---|---|---|\n| Revenue | 42.0 | 39.6 |\n| Operating profit | 4.2 | 3.5 |\n\nThe shortfall is mainly due to delayed deliveries to the largest customer. Use **YTD**, the prepositions **by / to / below budget**, a cause (*due to*) and a forecast (*we expect…*).",
       "attendus": ["Revenue 39.6 vs 42.0 : £2.4 m below budget (≈ 6 %)", "Operating profit 3.5 vs 4.2 : £0.7 m below budget (≈ 17 %)", "Cause avec due to", "Prévision avec we expect", "Prépositions correctes (below budget, to, by)"],
       "corrige": "Year to date, Verdant Tools' **revenue reached £39.6 million**, which is **£2.4 million below budget**, a shortfall of about 6 %. **Operating profit** amounted to **£3.5 million**, **£0.7 million (about 17 %) below forecast**. The gap is mainly due to delayed deliveries to our largest customer. We expect the fourth quarter to narrow the gap, and we are aiming to recover part of the shortfall by year end.\n\nContrôles : 42,0 − 39,6 = 2,4 ; 2,4 / 42,0 ≈ 5,7 % (≈ 6 %) ; 4,2 − 3,5 = 0,7 ; 0,7 / 4,2 ≈ 16,7 % (≈ 17 %)."
+    },
+    {
+      "titre": "Writing an e-mail about a delayed shipment and a commercial gesture",
+      "enonce": "You are the sales administrator of **Delta Packaging**. On **2 February 2027**, your distributor **Nordic Hardware AB** (contact: **Mr Lars Eriksson**) placed order no. **3307** for **240 units** at **€85 each**. Delivery was promised for **15 March 2027**, but the goods will arrive **three weeks late**, on **5 April 2027**. As a gesture, you offer a **5 % discount** on the order.\n\nWrite a formal e-mail (about 100 words) to Mr Eriksson:\n1. Write a precise subject line with the order number.\n2. Apologise and explain the delay (*due to*).\n3. Give the amounts: order value, discount, new total.\n4. Ask him to confirm his acceptance before 20 March 2027.\n5. Close and sign formally.",
+      "attendus": ["Objet avec n° de commande 3307", "Formule d'appel Dear Mr Eriksson / clôture Yours sincerely", "Dates : livraison prévue 15 mars, arrivée 5 avril (trois semaines de retard)", "Montants : 240 × 85 = 20 400 € ; remise 5 % = 1 020 € ; nouveau total 19 380 €", "Demande de confirmation avant une date précise"],
+      "corrige": "**Subject:** Order no. 3307 – delayed delivery and 5 % discount\n\nDear Mr Eriksson,\n\nI am writing about your order no. 3307 for 240 units. We apologise for the delay: the goods, initially due on 15 March 2027, will arrive on 5 April 2027, due to a production issue on our side.\n\nTo compensate for this inconvenience, we would like to offer you a discount of 5 %. The order value of €20,400 (240 × €85) is therefore reduced by €1,020, to a new total of **€19,380**.\n\nWould you please confirm your acceptance before 20 March 2027? Please do not hesitate to contact me if you have any question.\n\nThank you for your understanding. I look forward to hearing from you.\n\nYours sincerely,\n\nSales Administration, Delta Packaging"
     }
   ]
 }

@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "action": "remplace",
-  "detail": "L'impôt sur les sociétés → Chapitre 2 · L'impôt sur les sociétés : calcul et paiement"
- },
- {
-  "date": "2026-12-04",
-  "action": "nouveau cours",
-  "detail": "Chapitre 3 · Détermination du résultat fiscal (sociétés soumises à IS) (fisca-s3) : 8 chapitres, 30 questions"
- },
- {
-  "date": "2026-12-04",
   "action": "relu",
   "detail": "Le tableur avancé pour la gestion : 2 corrections, 0 point à vérifier"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-29",
   "action": "enrichi",
   "detail": "Droit du travail (droit-s3) : +1 série « Les essentiels (n° 2) » (10 questions), +1 cas pratique (Atelier Vallon : heures complémentaires, rappel de salaire et prescription)"
+ },
+ {
+  "date": "2026-12-29",
+  "action": "enrichi",
+  "detail": "Business English : accounting and finance (ang-s3) : +1 série « Mini cas pratiques (n° 1) » (10 questions), +1 sujet de rédaction (Harbour Foods Ltd : current ratio)"
+ },
+ {
+  "date": "2026-12-29",
+  "action": "enrichi",
+  "detail": "Business English : corporate and financial communication (ang-s4) : +1 série « Traduction en contexte (n° 1) » (10 questions), +1 sujet de rédaction (Nordic Hardware AB : e-mail de retard de livraison et remise de 5 %)"
  }
 ]
