@@ -1,21 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "action": "relu",
-  "detail": "Les politiques économiques (eco-s3) : 1 correction (multiplicateur avec importations), 1 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "nouveau cours",
-  "detail": "Chapitre 1 · Imposition des bénéfices (fisca-s3) : 7 chapitres, 30 questions"
- },
- {
-  "date": "2026-12-04",
-  "action": "nouveau cours",
-  "detail": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement (fisca-s3) : 7 chapitres, 30 questions"
- },
- {
-  "date": "2026-12-04",
   "action": "remplace",
   "detail": "L'impôt sur les sociétés → Chapitre 2 · L'impôt sur les sociétés : calcul et paiement"
  },
@@ -1003,5 +988,15 @@
   "date": "2026-12-28",
   "action": "enrichi",
   "detail": "La méthode ABC (cdg-s3) : +1 série « Mini cas pratiques (n° 2) » (10 questions), +1 exercice chiffré complet (Confiserie Vallée SAS : centres 36 €/3,60 €, ABC 30 €/4,80 €, marges 15 €/1,20 €)"
+ },
+ {
+  "date": "2026-12-29",
+  "action": "enrichi",
+  "detail": "Droit des sociétés (droit-s3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 cas pratique (Les Délices de Léa : bail signé avant les statuts, dirigeant de fait, commande de farine)"
+ },
+ {
+  "date": "2026-12-29",
+  "action": "enrichi",
+  "detail": "Droit du travail (droit-s3) : +1 série « Les essentiels (n° 2) » (10 questions), +1 cas pratique (Atelier Vallon : heures complémentaires, rappel de salaire et prescription)"
  }
 ]
