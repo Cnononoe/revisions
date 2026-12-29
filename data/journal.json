@@ -2,16 +2,6 @@
  {
   "date": "2026-12-04",
   "action": "relu",
-  "detail": "Le tableur avancé pour la gestion : 2 corrections, 0 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
-  "detail": "Le système d'information de l'entreprise : 2 corrections, 0 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "relu",
   "detail": "Mondialisation et commerce international : 1 correction, 0 point à vérifier"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2026-12-29",
   "action": "enrichi",
   "detail": "Business English : corporate and financial communication (ang-s4) : +1 série « Traduction en contexte (n° 1) » (10 questions), +1 sujet de rédaction (Nordic Hardware AB : e-mail de retard de livraison et remise de 5 %)"
+ },
+ {
+  "date": "2026-12-29",
+  "action": "enrichi",
+  "detail": "L'analyse par les ratios (fin-s3) : +1 série « Niveau difficile (n° 1) » (10 questions), +1 exercice chiffré complet (SAS Marbre Lys : délais 42/60/48 jours, CAF 306 000 €, levier positif)"
+ },
+ {
+  "date": "2026-12-29",
+  "action": "enrichi",
+  "detail": "Les amortissements (compta-s3) : +1 série « Mises en situation (n° 2) » (10 questions), +1 exercice chiffré complet (Atelier Brumes SARL : logiciel 2 000 € puis 6 000 €, machine cédée avec moins-value de 3 000 €)"
  }
 ]
