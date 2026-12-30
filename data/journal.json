@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-04",
-  "action": "relu",
-  "detail": "Mondialisation et commerce international : 1 correction, 0 point à vérifier"
- },
- {
-  "date": "2026-12-04",
-  "action": "enrichi",
-  "detail": "Le dédouanement et la réglementation douanière (BTS CI, opérations) : +1 série de quiz (vrai ou faux), +1 exercice chiffré complet (vélos Cycle Ouest, valeur en douane et TVA)"
- },
- {
-  "date": "2026-12-04",
   "action": "enrichi",
   "detail": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement (fisca-s3) : +1 série de quiz (niveau examen, difficile), +1 exercice chiffré complet (SA ORCHIDEE, non PME et déficit reportable)"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-29",
   "action": "enrichi",
   "detail": "Les amortissements (compta-s3) : +1 série « Mises en situation (n° 2) » (10 questions), +1 exercice chiffré complet (Atelier Brumes SARL : logiciel 2 000 € puis 6 000 €, machine cédée avec moins-value de 3 000 €)"
+ },
+ {
+  "date": "2026-12-30",
+  "action": "enrichi",
+  "detail": "Le bilan fonctionnel (fin-s3) : +1 série « Niveau difficile (n° 2) » (10 questions), +1 cas pratique complet (Garenne SAS : FRNG, BFR, TN, camion financé par emprunt)"
+ },
+ {
+  "date": "2026-12-30",
+  "action": "enrichi",
+  "detail": "La gestion budgétaire (cdg-s4) : +1 série « Niveau examen (n° 2) » (10 questions), +1 exercice chiffré complet (Savonnerie Azur : production, achats de glycérine, trésorerie de janvier et février)"
  }
 ]
