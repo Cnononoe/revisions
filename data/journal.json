@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "action": "relu",
-  "detail": "Les Incoterms 2020 : 0 corrections, 0 points à vérifier"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Les régularisations de fin d'exercice (Comptabilité approfondie S3) : +1 série de quiz (vrai ou faux), +1 cas pratique chiffré complet (SARL Garnier Éclairage, CCA, PCA, FNP et intérêts courus)"
- },
- {
-  "date": "2026-12-05",
   "action": "enrichi",
   "detail": "L'affectation du résultat (Comptabilité des sociétés S4) : +1 série de quiz (niveau examen, calculs), +1 exercice chiffré complet (SAS VERTIGO, réserve légale plafonnée, dividendes et report à nouveau)"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-30",
   "action": "enrichi",
   "detail": "Le contrat (CI CEJM) : +1 série de quiz « Confusions à éviter (n° 1) » (10 questions), +1 cas pratique (rupture des pourparlers, Vinoble et Bodegas Serrano)"
+ },
+ {
+  "date": "2026-12-30",
+  "action": "enrichi",
+  "detail": "Les Incoterms 2020 (CI opérations) : +1 série de quiz « Erreurs à repérer (n° 1) » (10 questions), +1 exercice chiffré complet (Céramiques Aubry : FCA, CPT, CIP, DDP vers Osaka)"
+ },
+ {
+  "date": "2026-12-30",
+  "action": "enrichi",
+  "detail": "Cessions d'immobilisations et emprunts (Comptabilité S3) : +1 série de quiz « Écritures et comptes (n° 1) » (10 questions), +1 cas pratique chiffré complet (Pâtisserie Fontaine SAS : cession d'un four, emprunt, intérêts courus)"
  }
 ]
