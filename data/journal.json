@@ -998,5 +998,15 @@
   "date": "2026-12-30",
   "action": "enrichi",
   "detail": "La gestion budgétaire (cdg-s4) : +1 série « Niveau examen (n° 2) » (10 questions), +1 exercice chiffré complet (Savonnerie Azur : production, achats de glycérine, trésorerie de janvier et février)"
+ },
+ {
+  "date": "2026-12-30",
+  "action": "enrichi",
+  "detail": "Le contrôle interne (audit-s4) : +1 série « Repérer l'erreur » (10 questions), +1 cas pratique (trésorerie de la SARL Brume Services)"
+ },
+ {
+  "date": "2026-12-30",
+  "action": "enrichi",
+  "detail": "L'audit légal et le commissaire aux comptes (audit-s4) : +1 série « Affirmation fausse à repérer » (10 questions), +1 cas pratique (audit demandé par la banque, SAS Ruisseau Bois)"
  }
 ]
