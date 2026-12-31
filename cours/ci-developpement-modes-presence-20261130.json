@@ -4,7 +4,7 @@
   "titre": "Les modes de présence à l'étranger",
   "source": "reference",
   "createdAt": "2026-11-30",
-  "enrichi": "2026-12-23",
+  "enrichi": "2026-12-31",
   "relu": "2026-12-06",
   "resume": "Exportation directe, indirecte et concertée, agent commercial, importateur-distributeur, bureau, succursale, filiale, franchise, licence, joint-venture : avantages, inconvénients et critères de choix.",
   "divergences": ["[À vérifier] Cours rédigé sans photo : compare-le avec ton cours."],
@@ -122,6 +122,18 @@
       {"q": "Dans une licence, quel est le principal avantage pour le concédant ?", "options": ["Un contrôle total du marché local", "Des redevances sans investissement lourd sur place", "L'absence totale de risque de copie", "Le partage des frais fixes avec le licencié"], "bonne": 1, "explication": "Le concédant perçoit des redevances sans investir sur place ; il perd en contrepartie une partie du contrôle."},
       {"q": "Dans l'export indirect par commissionnaire, qui signe avec le client étranger ?", "options": ["Le fabricant lui-même", "Le commissionnaire, en son nom propre, pour le compte du fabricant", "Le client étranger seul, sans intermédiaire", "Le franchisé local"], "bonne": 1, "explication": "Le commissionnaire agit en son nom propre mais pour le compte du fabricant, contre commission."},
       {"q": "Une marque de cosmétiques s'installe en Chine via une société détenue à parts égales (50/50) avec un distributeur local. Qualification la plus juste ?", "options": ["Une filiale", "Une joint-venture", "Une succursale", "Un bureau de représentation"], "bonne": 1, "explication": "Une société détenue à deux partenaires, sans que l'un dépasse 50 %, est une entreprise commune (joint-venture), pas une filiale."}
+    ]},
+    {"titre": "Vrai ou faux justifiés (n° 2)", "questions": [
+      {"q": "Le commissionnaire à l'exportation achète la marchandise pour son propre compte avant de la revendre.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le commissionnaire agit en son nom mais pour le compte du fabricant, contre commission. C'est le négociant qui achète pour son propre compte."},
+      {"q": "Une succursale peut conclure des contrats au nom de la société mère, sans personnalité juridique distincte.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Sans personnalité distincte, la succursale engage la mère, qui répond de tous ses engagements."},
+      {"q": "Une franchise n'implique aucune redevance pour le franchiseur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le franchisé verse un droit d'entrée et des redevances (pourcentage du CA) au franchiseur."},
+      {"q": "Un agent commercial peut représenter plusieurs fabricants à la fois.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "L'agent peut être multicarte, ce qui crée un risque de conflit d'intérêts pour chaque mandant."},
+      {"q": "Une société détenue à 50/50 par deux partenaires est une filiale de l'un d'eux.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Une filiale est détenue à plus de 50 %. À 50/50, il s'agit d'une joint-venture (entreprise commune)."},
+      {"q": "Le portage permet à une PME d'exporter grâce au réseau d'une grande entreprise, contre rémunération.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Le porteur met son réseau à disposition du porté, moyennant rémunération."},
+      {"q": "Dans une licence, le concédant garde un contrôle total de la qualité fabriquée à l'étranger.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "La licence entraîne une perte de contrôle de la qualité et du savoir-faire : il faut donc encadrer le contrat (contrôles, territoire, durée)."},
+      {"q": "Un bureau de représentation qui conclut des ventes dans le pays peut être requalifié en établissement stable.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "Une activité commerciale qui dépasse la simple prospection expose à une requalification en établissement stable, donc à une imposition locale."},
+      {"q": "L'exportation directe conserve la marge de l'entreprise, mais expose à l'impayé et au risque de change.", "options": ["Vrai", "Faux"], "bonne": 0, "explication": "En export direct, l'entreprise garde sa marge et son contact client, mais porte les risques de crédit et de change."},
+      {"q": "Le piggy-back suppose que les produits distribués soient concurrents de ceux du porteur.", "options": ["Vrai", "Faux"], "bonne": 1, "explication": "Le piggy-back repose sur des produits complémentaires, et non concurrents, de ceux du porteur."}
     ]}
   ],
   "cartes": [
@@ -190,6 +202,12 @@
       "enonce": "**Confiserie Alpine SAS** (CA France 5 M€) veut vendre en Belgique. Prévision : CA de **800 000 €**, marge brute **40 %** (avant commission ou frais fixes).\n\n- Option A : agent à **8 %** de commission, aucun frais fixe.\n- Option B : filiale avec **150 000 €** de frais fixes annuels.\n\n1. Calculez le résultat de chaque option au CA prévu.\n2. Calculez le CA à partir duquel B devient plus rentable.\n3. Recommandez un mode et justifiez.",
       "attendus": ["A = 256 000 €, B = 170 000 €", "CA seuil 150 000 / 0,08 = 1 875 000 €", "Recommandation de l'agent avec perspective d'évolution vers une filiale"],
       "corrige": "**1.** A : 800 000 × (40 % − 8 %) = 800 000 × 0,32 = **256 000 €**. B : 800 000 × 0,40 − 150 000 = 320 000 − 150 000 = **170 000 €**.\n\n**2.** L'écart de taux est de 8 %. 0,08 × CA = 150 000, donc CA = **1 875 000 €**. Au-delà, la filiale est plus rentable.\n\n**3.** À 800 000 €, l'agent rapporte 86 000 € de plus (256 000 € contre 170 000 €) et ne mobilise aucun capital. On recommande l'**agent**, avec une clause d'évolution : une filiale si le CA belge dépasse durablement 1,9 M€. Contrat à encadrer : objectifs minimum, zone définie, indemnité de fin de contrat."
+    },
+    {
+      "titre": "Cas : filiale, agent ou entreprise commune pour Ateliers Morel au Mexique",
+      "enonce": "**Ateliers Morel** SAS (Saint-Étienne, 28 salariés) fabrique des outils de coupe industriels. CA 2026 : **5 M€**. Un fabricant mexicain demande une présence commerciale et technique locale. Le dirigeant prévoit un CA de **1 M€ par an** au Mexique, avec une marge brute de **30 %** avant commission ou frais fixes. Trois options :\n\n- Option A : agent commercial à **9 %** de commission, sans frais fixes ;\n- Option B : entreprise commune détenue **50/50** avec un partenaire local ;\n- Option C : filiale à **100 %**, avec **180 000 €** de frais fixes par an.\n\n1. Calculez le résultat annuel des options A et C au CA prévu.\n2. Qualifiez l'option B et justifiez.\n3. Calculez le CA à partir duquel la filiale (C) devient plus rentable que l'agent (A).\n4. Recommandez une option en justifiant par l'engagement, le capital et le risque.",
+      "attendus": ["A = 210 000 €, C = 120 000 €", "B = joint-venture (détenue à deux, sans majorité)", "Seuil de 2 000 000 €", "Recommandation argumentée (agent, puis filiale si le CA dépasse durablement 2 M€)"],
+      "corrige": "**1.** Option A : marge brute 300 000 € (1 M€ × 30 %) − commission 90 000 € (9 % × 1 M€) = **210 000 €**. Option C : 300 000 − 180 000 = **120 000 €**.\n\n**2.** Détenue à deux partenaires, sans majorité, c'est une **joint-venture** (entreprise commune) : une filiale suppose plus de 50 % du capital pour une seule société.\n\n**3.** Égalité : 0,30 × CA − 180 000 = (0,30 − 0,09) × CA, soit 0,09 × CA = 180 000, donc CA = **2 000 000 €**. Au-delà, les frais fixes de la filiale sont absorbés par le CA.\n\n**4.** Avec 1 M€ prévu, l'agent rapporte 90 000 € de plus que la filiale et n'exige aucun capital. Recommandation : **option A**, avec un contrat encadré (zone, objectifs minimum, indemnité de fin de contrat). Une filiale (C) se justifiera si le CA dépasse durablement 2 M€."
     }
   ]
 }

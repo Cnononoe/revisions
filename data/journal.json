@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Anglais commercial international (CI Langues) : +1 série de quiz (vrai ou faux justifié), +1 sujet de rédaction (offre commerciale, GreenSkin Ltd)"
- },
- {
-  "date": "2026-12-05",
-  "action": "relu",
-  "detail": "L'audit légal et le commissaire aux comptes : 6 corrections, 2 points à vérifier"
- },
- {
-  "date": "2026-12-05",
   "action": "relu",
   "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle : 1 correction, 2 points à vérifier"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-31",
   "action": "enrichi",
   "detail": "L'entreprise et son marché, la concurrence (CI CEJM) : +1 série de quiz « Mini cas pratiques (n° 1) » (10 questions), +1 exercice chiffré complet (Huilerie Provence SAS : équilibre, élasticité, CA, part de marché)"
+ },
+ {
+  "date": "2026-12-31",
+  "action": "enrichi",
+  "detail": "Management et stratégie de l'entreprise (CI CEJM) : +1 série de quiz « Chiffres, délais et pièges (n° 2) » (10 questions), +1 cas pratique (Conserverie Atlantique : taux d'exportation, croissance externe ou conjointe, emprunt, Ansoff, recommandation)"
+ },
+ {
+  "date": "2026-12-31",
+  "action": "enrichi",
+  "detail": "Les modes de présence à l'étranger (CI Développement) : +1 série de quiz « Vrai ou faux justifiés (n° 2) » (10 questions), +1 cas pratique chiffré (Ateliers Morel au Mexique : agent, entreprise commune, filiale, seuil de 2 M€)"
  }
 ]
