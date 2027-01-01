@@ -485,5 +485,29 @@
   "resume": "Réintégrations et déductions courantes (somptuaires, véhicules, non-cumul, jetons, taxes, provisions, participation, comptes courants, dons, mère-filiale), corrigé complet SOMECA (RF, IS, RNC) et imprimé 2058-A.",
   "source": "fusion",
   "date": "2026-12-04"
+ },
+ {
+  "id": "cj-obligations-droit-obligations-20270101",
+  "matiere": "cj-obligations",
+  "titre": "Droit des obligations",
+  "resume": "Sources, contrat, vices du consentement, inexécution, responsabilité civile, clauses limitatives et abusives.",
+  "source": "fusion",
+  "date": "2027-01-01"
+ },
+ {
+  "id": "cj-obligations-droit-des-baux-20270101",
+  "matiere": "cj-obligations",
+  "titre": "Droit des baux",
+  "resume": "Bail commercial, location nue et meublée : durée, loyer, congé, renouvellement, sous-location.",
+  "source": "fusion",
+  "date": "2027-01-01"
+ },
+ {
+  "id": "cj-obligations-devis-facture-20270101",
+  "matiere": "cj-obligations",
+  "titre": "Devis, facture et recouvrement des impayés",
+  "resume": "Formation du contrat, prix, preuve, facture, refus de payer et injonction de payer.",
+  "source": "fusion",
+  "date": "2027-01-01"
  }
 ]

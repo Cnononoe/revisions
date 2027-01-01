@@ -2,21 +2,6 @@
  {
   "date": "2026-12-05",
   "action": "enrichi",
-  "detail": "La constitution des sociétés (compta-s4) : 1 série « Niveau examen » et 1 sujet chiffré (SAS, apports mixtes et prime) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Le bulletin de paie (grh-s3) : 1 série « Vrai ou faux justifiés » et 1 sujet chiffré (heures supplémentaires, absence, net payé) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Les déclarations sociales (grh-s3) : 1 série « Niveau difficile » et 1 sujet (paiement trimestriel, arrêt de travail, PAS) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
   "detail": "Les politiques économiques (eco-s3) : 1 série « Vrai ou faux justifiés » et 1 cas pratique chiffré (relance et hausse des taux, dette 110 %) ajoutés"
  },
  {
@@ -998,5 +983,20 @@
   "date": "2027-01-01",
   "action": "enrichi",
   "detail": "Le choix des investissements (Fin S4) : +1 série de quiz « Erreurs à repérer (n° 1) » (10 questions), +1 cas pratique chiffré (Imprimerie Lorraine SAS : renouvellement d'une machine, cession, VAN, IP, DR, TRI, sensibilité)"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "nouveau cours",
+  "detail": "Droit des obligations (Droit des obligations et des contrats, BUT CJ) : 7 chapitres, 30 questions"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "nouveau cours",
+  "detail": "Droit des baux (Droit des obligations et des contrats, BUT CJ) : 6 chapitres, 30 questions"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "nouveau cours",
+  "detail": "Devis, facture et recouvrement des impayés (Droit des obligations et des contrats, BUT CJ) : 7 chapitres, 30 questions"
  }
 ]
