@@ -130,5 +130,11 @@
   "nom": "Langues vivantes",
   "sem": "BTS CI",
   "c": "t"
+ },
+ {
+  "id": "cj-obligations",
+  "nom": "Droit des obligations et des contrats",
+  "sem": "BUT CJ",
+  "c": "r"
  }
 ]
