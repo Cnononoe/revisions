@@ -195,7 +195,7 @@ function etatNote(full){const e=S.etat;if(!e)return '';if(e.ok===false)return `<
 let semF=null;
 const parc=id=>String(id).startsWith('ci-')?'ci':String(id).startsWith('cj-')?'cj':'gea';
 const parcSem=x=>x==='BTS CI'?'ci':x==='BUT CJ'?'cj':'gea';
-const LEADS={gea:'BUT GEA, parcours GC2F, 2e année en alternance.',ci:'BTS Commerce international.',cj:'BUT Carrières juridiques.'};
+const LEADS={gea:'BUT GEA, parcours GC2F, 2e année en alternance.',ci:'BTS Commerce international.',cj:'BUT Carrières juridiques, 3e année.'};
 function vHome(){
  const sems=[...new Set(S.matieres.map(m=>m.sem))];if(!sems.includes(semF))semF=LS.get('rev_sem')||sems[0];if(!sems.includes(semF))semF=sems[0];
  const ms=S.matieres.filter(m=>m.sem===semF);
