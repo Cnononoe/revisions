@@ -2,11 +2,6 @@
  {
   "date": "2026-12-05",
   "action": "enrichi",
-  "detail": "Le plan de financement (fin-s4) : 1 série « Niveau examen » et 1 sujet chiffré (plan sur 3 ans, solutions) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
   "detail": "La constitution des sociétés (compta-s4) : 1 série « Niveau examen » et 1 sujet chiffré (SAS, apports mixtes et prime) ajoutés"
  },
  {
@@ -998,5 +993,10 @@
   "date": "2027-01-01",
   "action": "enrichi",
   "detail": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement (Fisca S3) : +1 série de quiz « Erreurs à repérer (n° 1) » (10 questions), +1 cas pratique chiffré (SARL Erable : RF, IS, RNC et hypothèse de détention à 74 %)"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "enrichi",
+  "detail": "Le choix des investissements (Fin S4) : +1 série de quiz « Erreurs à repérer (n° 1) » (10 questions), +1 cas pratique chiffré (Imprimerie Lorraine SAS : renouvellement d'une machine, cession, VAN, IP, DR, TRI, sensibilité)"
  }
 ]
