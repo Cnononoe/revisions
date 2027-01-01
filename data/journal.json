@@ -998,5 +998,15 @@
   "date": "2027-01-01",
   "action": "nouveau cours",
   "detail": "Devis, facture et recouvrement des impayés (Droit des obligations et des contrats, BUT CJ) : 7 chapitres, 30 questions"
+ },
+ {
+  "date": "2027-01-02",
+  "action": "enrichi",
+  "detail": "Droit des obligations (cj-obligations) : +1 série « Vrai ou faux justifiés » (10 questions), +1 cas pratique (SAS Cofrabec, violence par abus de dépendance, délai de 5 ans)"
+ },
+ {
+  "date": "2027-01-02",
+  "action": "enrichi",
+  "detail": "Droit des baux (cj-obligations) : +1 série « Vrai ou faux justifiés » (10 questions), +1 cas pratique (congé pour vente de Mme Dias, délai de 6 mois et offre de vente)"
  }
 ]
