@@ -1,16 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "action": "relu",
-  "detail": "Culture générale : méthode de la synthèse et de l'écriture personnelle : 1 correction, 2 points à vérifier"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Les achats à l'international (import) (ci-operations) : 1 série « Vrai ou faux justifiés » et 1 sujet chiffré ajoutés"
- },
- {
-  "date": "2026-12-05",
   "action": "enrichi",
   "detail": "Les techniques de paiement international (ci-operations) : 1 série « Niveau examen » et 1 sujet chiffré ajoutés"
  },
@@ -998,5 +988,15 @@
   "date": "2026-12-31",
   "action": "enrichi",
   "detail": "Les modes de présence à l'étranger (CI Développement) : +1 série de quiz « Vrai ou faux justifiés (n° 2) » (10 questions), +1 cas pratique chiffré (Ateliers Morel au Mexique : agent, entreprise commune, filiale, seuil de 2 M€)"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "enrichi",
+  "detail": "Dépréciations et provisions (Compta S3) : +1 série de quiz « Niveau difficile (n° 2) » (10 questions), +1 cas pratique chiffré (SAS Orchis : titres, stock, garantie, créance, N et N+1)"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "enrichi",
+  "detail": "La TVA : déductions et déclarations (Fisca S3) : +1 série de quiz « Niveau examen (n° 2) » (10 questions), +1 cas pratique chiffré (SARL Gestelec : CA3 avec LIC, AIC et véhicule de tourisme)"
  }
 ]
