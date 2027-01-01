@@ -2,16 +2,6 @@
  {
   "date": "2026-12-05",
   "action": "enrichi",
-  "detail": "Les techniques de paiement international (ci-operations) : 1 série « Niveau examen » et 1 sujet chiffré ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "relu",
-  "detail": "Le dédouanement et la réglementation douanière : 5 corrections, 1 point à vérifier"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
   "detail": "Le plan de financement (fin-s4) : 1 série « Niveau examen » et 1 sujet chiffré (plan sur 3 ans, solutions) ajoutés"
  },
  {
@@ -998,5 +988,15 @@
   "date": "2027-01-01",
   "action": "enrichi",
   "detail": "La TVA : déductions et déclarations (Fisca S3) : +1 série de quiz « Niveau examen (n° 2) » (10 questions), +1 cas pratique chiffré (SARL Gestelec : CA3 avec LIC, AIC et véhicule de tourisme)"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "enrichi",
+  "detail": "Le résultat fiscal approfondi (Fisca S4) : +1 série de quiz « Cas pratiques (n° 1) » (10 questions), +1 cas pratique chiffré (SAS Nectar : réintégrations, mécénat, CIR et créance d'IS)"
+ },
+ {
+  "date": "2027-01-01",
+  "action": "enrichi",
+  "detail": "Chapitre 2 · L'impôt sur les sociétés : calcul et paiement (Fisca S3) : +1 série de quiz « Erreurs à repérer (n° 1) » (10 questions), +1 cas pratique chiffré (SARL Erable : RF, IS, RNC et hypothèse de détention à 74 %)"
  }
 ]
