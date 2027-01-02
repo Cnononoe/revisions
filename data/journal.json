@@ -1,26 +1,6 @@
 [
  {
   "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Les politiques économiques (eco-s3) : 1 série « Vrai ou faux justifiés » et 1 cas pratique chiffré (relance et hausse des taux, dette 110 %) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Mondialisation et commerce international (eco-s3) : 1 série « Niveau difficile » et 1 sujet chiffré (marge textile, relocalisation) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "Les risques à l'international et le risque de change (ci-operations) : 1 série « Vrai ou faux justifiés » et 1 exercice chiffré (assurance-crédit, change à 1,2500) ajoutés"
- },
- {
-  "date": "2026-12-05",
-  "action": "enrichi",
-  "detail": "La TVA dans les échanges internationaux (ci-operations) : 1 série « Niveau difficile » et 1 cas pratique chiffré (services, LIC, autoliquidation, TVA nette 1 900 €) ajoutés"
- },
- {
-  "date": "2026-12-05",
   "action": "relu",
   "detail": "La veille et l'étude de marché international : 0 corrections, 0 points à vérifier"
  },
@@ -1008,5 +988,15 @@
   "date": "2027-01-02",
   "action": "enrichi",
   "detail": "Droit des baux (cj-obligations) : +1 série « Vrai ou faux justifiés » (10 questions), +1 cas pratique (congé pour vente de Mme Dias, délai de 6 mois et offre de vente)"
+ },
+ {
+  "date": "2027-01-02",
+  "action": "enrichi",
+  "detail": "Devis, facture et recouvrement des impayés (cj-obligations) : +1 série « Vrai ou faux justifiés » (10 questions), +1 cas pratique (site web de la SARL Roux Traiteur, retard et défaut, procédure d'injonction)"
+ },
+ {
+  "date": "2027-01-02",
+  "action": "enrichi",
+  "detail": "L'offre commerciale et le prix à l'export (ci-developpement) : +1 série « Documents et vocabulaire » (10 questions), +1 exercice chiffré (cotation EXW, FOB, CFR et CIF d'un lot de pompes vers Alger)"
  }
 ]
